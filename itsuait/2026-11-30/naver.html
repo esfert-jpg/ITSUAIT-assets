@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>네이버 원고 · itsuait</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2127;--sub:#6b7280;--line:#e3e6ea;--acc:#03c75a;--acc-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1f2226;--ink:#e8eaed;--sub:#9aa0a6;--line:#30343a;--acc:#1ec26b;--acc-ink:#0b1a10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:15px;color:var(--sub);font-weight:600;margin:4px 0 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.head b{font-size:14px;color:var(--sub)}
+.hint{font-size:12px;color:var(--sub);text-align:right}
+.btn{appearance:none;border:0;border-radius:10px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:14px;padding:8px 12px}
+.box{white-space:pre-wrap;word-break:break-all}
+#body p{margin:0}
+.title{font-size:18px;font-weight:700}
+figure{margin:0 0 12px}figure img{display:block;max-width:100%;border-radius:8px;margin-bottom:6px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+.steps{font-size:14px;color:var(--sub);margin:0;padding-left:18px}
+</style></head><body><main>
+<h1>네이버 블로그 원고 · itsuait</h1>
+<section><div class="head"><b>① 제목</b><button class="btn" data-copy="title">제목 복사</button></div><div class="box title" id="title">텐센트 DFly2 오픈소스 가속기, 처리량 81%까지 올려요</div></section>
+<section><div class="head"><b>② 사진</b><span class="hint">저장 → 공유 시트에서 '이미지 저장'. 또는 사진을 길게 눌러 '사진에 추가'</span></div><figure><img src="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-11-30/080108/blog-cover.png" alt="사진 1"><a class="btn ghost" data-img="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-11-30/080108/blog-cover.png" href="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-11-30/080108/blog-cover.png" download="itsuait-1">사진 1 저장</a></figure></section>
+<section><div class="head"><b>③ 본문 (태그 포함)</b><button class="btn" data-copy="body">본문 복사</button></div><div id="body"><p>텐센트가 AI 모델 추론 속도를 높이는 DFly2 기술을 오픈소스로 공개했어요. AI 연구자와 개발자에게 문맥 길이와 GPU 메모리 부담을 줄이는 데 도움이 되는 도구예요.</p><p><br></p><p>▶ DFly2 기술, 무엇이 다른가요</p><p>DFly2는 보조 모델이 주 모델의 KV 캐시와 토큰 위치 정보를 공유하는 구조로 설계됐어요. 기존 투기적 디코딩에서는 보조 모델이 별도의 KV 캐시를 유지해 GPU 메모리를 더 많이 썼는데, DFly2는 보조 모델이 자체 KV 캐시 없이 작동해 메모리 부담을 덜어요.</p><p><br></p><p>이 덕분에 문맥이 길어져도 토큰 예측에 드는 비용이 일정하게 유지되어 추론 속도가 크게 빨라져요. 또, 희소 어텐션 구조에 특화돼 전체 문맥 중 필요한 토큰만 골라서 연산하기 때문에 처리 효율이 아주 높아요.</p><p><br></p><p>▶ 적용 가능한 환경과 호환성은 어떻게 되나요</p><p>DFly2는 오픈소스로 누구나 자유롭게 쓸 수 있어요. 추론 프레임워크인 vLLM과 SGLang도 지원해서 다양한 개발 환경에 적용할 수 있어요.</p><p><br></p><p>엔비디아 H20 GPU 환경에서 성능 검증이 진행됐고, 코드가 깃허브와 허깅페이스에 공개돼 필요하면 쉽게 받아 쓸 수 있어요. 다만 희소 어텐션을 사용하는 모델에 적합하고 전체 문맥을 참조하는 모델에는 바로 적용하기 어려워요.</p><p><br></p><p>▶ DFly2 적용 후 성능과 효율 개선 수치는 어떻게 되나요</p><p>딥시크-V4.1-플래시 모델에 DFly2를 쓰면 6만4000토큰의 긴 문맥에서 서버 전체 처리량이 최대 81%까지 늘어나요. 기존 투기적 디코딩을 쓰지 않았을 때보다 추론 속도는 딥시크-V4.1-플래시에서 평균 2.97배, GLM-5.3-플래시에서는 2.36배 빨라졌어요.</p><p><br></p><p>한편, Hy4 플래시 에이전트 작업에서는 최대 4.2배 빠른 추론 속도를 보였고, 오픈소스 DSpark보다 약 30% 더 효율적이에요. DSpark 대비 한 번에 통과하는 토큰 수도 10.4% 많아 추가 작업 효율이 좋아졌어요.</p><p><br></p><p>▶ GPU 메모리 사용량과 요청 처리량 변화는 어떻게 되나요</p><p>DFly2는 보조 모델 KV 캐시를 없애 메모리 용량을 절약해요. 같은 메모리 양으로 최대 1.73배 더 많은 요청을 처리할 수 있어요.</p><p><br></p><p>이로 인해 GPU 한 대에서 더 많은 사용자 요청을 받는 데 유리하며, 긴 문맥에서도 효율을 유지하면서 빠른 추론이 가능해요.</p><p><br></p><p>출처: AI타임스</p><p><br></p><p>👉 표와 원문 링크까지 정리한 글은 여기 있어요</p><p><a href="https://itsuait.blogspot.com/2026/11/dfly2-81.html">https://itsuait.blogspot.com/2026/11/dfly2-81.html</a></p><p><br></p><p>#딥시크 #DeepSeek #AI뉴스 #IT이슈</p></div></section>
+<section><ol class="steps"><li>네이버 블로그 글쓰기를 연다</li><li>제목 복사 → 제목 칸에 붙여넣기</li><li>사진 저장 → 사진첩에서 본문 맨 위에 첨부</li><li>본문 복사 → 사진 아래에 붙여넣기 (끝의 #태그는 발행할 때 태그로 자동 등록된다)</li><li>발행 또는 예약</li></ol></section>
+</main><div id="toast"></div>
+<script>
+const D={"title":"텐센트 DFly2 오픈소스 가속기, 처리량 81%까지 올려요","body":"텐센트가 AI 모델 추론 속도를 높이는 DFly2 기술을 오픈소스로 공개했어요. AI 연구자와 개발자에게 문맥 길이와 GPU 메모리 부담을 줄이는 데 도움이 되는 도구예요.\n\n▶ DFly2 기술, 무엇이 다른가요\nDFly2는 보조 모델이 주 모델의 KV 캐시와 토큰 위치 정보를 공유하는 구조로 설계됐어요. 기존 투기적 디코딩에서는 보조 모델이 별도의 KV 캐시를 유지해 GPU 메모리를 더 많이 썼는데, DFly2는 보조 모델이 자체 KV 캐시 없이 작동해 메모리 부담을 덜어요.\n\n이 덕분에 문맥이 길어져도 토큰 예측에 드는 비용이 일정하게 유지되어 추론 속도가 크게 빨라져요. 또, 희소 어텐션 구조에 특화돼 전체 문맥 중 필요한 토큰만 골라서 연산하기 때문에 처리 효율이 아주 높아요.\n\n▶ 적용 가능한 환경과 호환성은 어떻게 되나요\nDFly2는 오픈소스로 누구나 자유롭게 쓸 수 있어요. 추론 프레임워크인 vLLM과 SGLang도 지원해서 다양한 개발 환경에 적용할 수 있어요.\n\n엔비디아 H20 GPU 환경에서 성능 검증이 진행됐고, 코드가 깃허브와 허깅페이스에 공개돼 필요하면 쉽게 받아 쓸 수 있어요. 다만 희소 어텐션을 사용하는 모델에 적합하고 전체 문맥을 참조하는 모델에는 바로 적용하기 어려워요.\n\n▶ DFly2 적용 후 성능과 효율 개선 수치는 어떻게 되나요\n딥시크-V4.1-플래시 모델에 DFly2를 쓰면 6만4000토큰의 긴 문맥에서 서버 전체 처리량이 최대 81%까지 늘어나요. 기존 투기적 디코딩을 쓰지 않았을 때보다 추론 속도는 딥시크-V4.1-플래시에서 평균 2.97배, GLM-5.3-플래시에서는 2.36배 빨라졌어요.\n\n한편, Hy4 플래시 에이전트 작업에서는 최대 4.2배 빠른 추론 속도를 보였고, 오픈소스 DSpark보다 약 30% 더 효율적이에요. DSpark 대비 한 번에 통과하는 토큰 수도 10.4% 많아 추가 작업 효율이 좋아졌어요.\n\n▶ GPU 메모리 사용량과 요청 처리량 변화는 어떻게 되나요\nDFly2는 보조 모델 KV 캐시를 없애 메모리 용량을 절약해요. 같은 메모리 양으로 최대 1.73배 더 많은 요청을 처리할 수 있어요.\n\n이로 인해 GPU 한 대에서 더 많은 사용자 요청을 받는 데 유리하며, 긴 문맥에서도 효율을 유지하면서 빠른 추론이 가능해요.\n\n출처: AI타임스\n\n👉 표와 원문 링크까지 정리한 글은 여기 있어요\nhttps://itsuait.blogspot.com/2026/11/dfly2-81.html\n\n#딥시크 #DeepSeek #AI뉴스 #IT이슈"};
+const toast=(m)=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400)};
+function selectCopy(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();return ok}
+async function copyText(t,el){try{await navigator.clipboard.writeText(t);return true}catch(e){return selectCopy(el)}}
+async function copyRich(el,plain){try{if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);return true}}catch(e){}return selectCopy(el)}
+document.querySelectorAll('[data-copy]').forEach((b)=>b.addEventListener('click',async()=>{const k=b.dataset.copy;const el=document.getElementById(k);const ok=k==='body'?await copyRich(el,D.body):await copyText(D[k],el);toast(ok?({title:'제목',body:'본문'}[k])+' 복사됨':'복사 실패 — 길게 눌러 직접 복사하세요')}));
+// 사진 저장: 공유 시트 → '이미지 저장' 이 사진첩으로 간다. 사파리는 클릭 뒤 await 가 끼면 share 를 거부해서 미리 받아 둔다.
+// jpg·png 가 아니면(webp 등) 브라우저에서 jpg 로 바꾼다. 네이버가 webp 를 안 받는다 (2026-10-19 사용자 실측).
+// 화면의 <img> 와 PC 내려받기 링크도 바꾼 jpg 로 갈아 끼운다. 길게 눌러 '사진에 추가' 해도 jpg 가 들어간다. 변환이 안 되면 원본 그대로 둔다.
+const IMGS=new Map();
+const toJpg=(b)=>['image/jpeg','image/png'].includes(b.type)?Promise.resolve(b):createImageBitmap(b).then((bm)=>{const c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0);return new Promise((ok,no)=>c.toBlob((j)=>j?ok(j):no(new Error('toBlob')),'image/jpeg',0.92))}).catch(()=>b);
+document.querySelectorAll('[data-img]').forEach((a)=>{const u=a.dataset.img;fetch(u,{cache:'no-store'}).then((r)=>r.ok?r.blob():Promise.reject(r.status)).then(toJpg).then((b)=>{const ext=(b.type.split('/')[1]||'png').replace('jpeg','jpg');IMGS.set(u,new File([b],(a.getAttribute('download')||'photo')+'.'+ext,{type:b.type}));if(!u.endsWith('.'+ext)){const o=URL.createObjectURL(b);const img=a.parentElement.querySelector('img');if(img)img.src=o;a.href=o}}).catch(()=>{});
+a.addEventListener('click',(e)=>{const f=IMGS.get(u);if(f&&navigator.share&&navigator.canShare&&navigator.canShare({files:[f]})){e.preventDefault();navigator.share({files:[f]}).catch((err)=>{if(err&&err.name!=='AbortError')toast('공유 실패 — 사진을 길게 눌러 사진에 추가하세요')})}})});
+</script></body></html>
