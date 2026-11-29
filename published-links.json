@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-11-28T23:03:51.803Z",
+  "updatedAt": "2026-11-29T23:03:45.327Z",
   "records": [
+    {
+      "date": "2026-11-30",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+      "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+      "mediaId": "18232765903335704"
+    },
     {
       "date": "2026-11-29",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
