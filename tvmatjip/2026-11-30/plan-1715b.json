@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-30",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보",
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224498478506",
+      "program": "생생정보",
+      "title": "[2TV 생생정보 2655회] 성수동 연무장길 겨울 한정 소바 맛집 성수역 소바마에 니고",
+      "place": "소바마에 니고",
+      "region": "서울 성동구",
+      "dishes": [
+        "소바"
+      ],
+      "corner": null,
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224498478506",
+      "postedAt": "2026-11-30T08:06:00.000Z",
+      "dishVotes": {
+        "소바": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "ohs016830/224498484902",
+      "program": "생방송 투데이",
+      "title": "생방송 투데이 지리산이 선물한 도시, 남원로드 전북 남원 미나리 구매처 농장｜지리산냉골짝미나리",
+      "place": "지리산냉골짝미나리",
+      "region": "전북 남원시",
+      "dishes": [
+        "미나리"
+      ],
+      "corner": "남원 로드",
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224498484902",
+      "postedAt": "2026-11-30T08:10:12.000Z",
+      "dishVotes": {
+        "미나리": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "소바마에 니고",
+      "region": "서울 성동구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '소바마에' + '성동구' / 2건이라 자동 선택 안 함: 소바마에 니고, 소바마에"
+    },
+    {
+      "place": "지리산냉골짝미나리",
+      "region": "전북 남원시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-11-30T08:17:03.281Z"
+}
