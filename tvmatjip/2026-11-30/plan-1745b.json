@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-30",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224498488846",
+      "program": "생방송 투데이",
+      "title": "생방송 투데이 춘향이들의 추구미, 전북 남원 밥상 산채정식, 산채비빔밥 맛집 위치정보 ｜에덴가든",
+      "place": "에덴가든",
+      "region": "전북 남원시",
+      "dishes": [
+        "산채정식",
+        "산채비빔밥",
+        "토종닭백숙"
+      ],
+      "corner": "춘향이들의 추구미",
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224498488846",
+      "postedAt": "2026-11-30T08:30:00.000Z",
+      "dishVotes": {
+        "산채정식": 1,
+        "산채비빔밥": 1,
+        "토종닭백숙": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "ohs016830/224498490177",
+      "program": "생방송 투데이",
+      "title": "생방송 투데이 춘향이들의 추구미 남원밥상, 전북 남원 추어탕, 추어튀김 맛집  ｜정옥추어탕",
+      "place": "정옥추어탕",
+      "region": "전북 남원시",
+      "dishes": [
+        "추어탕",
+        "추어튀김"
+      ],
+      "corner": "춘향이들의 추구미 남원밥상",
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224498490177",
+      "postedAt": "2026-11-30T08:40:00.000Z",
+      "dishVotes": {
+        "추어탕": 1,
+        "추어튀김": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1745b-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-11-30",
+        "episode": null,
+        "corner": "춘향이들의 추구미 남원밥상",
+        "episodeTitle": null,
+        "region": "전북 남원시",
+        "place": "정옥추어탕",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "ohs016830",
+          "link": "https://blog.naver.com/ohs016830/224498490177",
+          "title": "생방송 투데이 춘향이들의 추구미 남원밥상, 전북 남원 추어탕, 추어튀김 맛집  ｜정옥추어탕",
+          "postedAt": "2026-11-30T08:40:00.000Z"
+        },
+        "dishHints": [
+          "추어탕",
+          "추어튀김"
+        ],
+        "dishVotes": {
+          "추어탕": 1,
+          "추어튀김": 1
+        }
+      },
+      "store": {
+        "name": "정옥추어탕",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%98%A5%EC%B6%94%EC%96%B4%ED%83%95-yo36uoq94fmu/",
+        "address": "전북 남원시 교룡로 58-15 1층",
+        "category": "음식점 > 한식 > 국밥",
+        "roadAddress": "전북 남원시 교룡로 58-15 1층",
+        "jibunAddress": "전북 남원시 신정동 913",
+        "phone": "0636357087",
+        "safePhone": null,
+        "hours": {
+          "월": "09:00~15:00",
+          "화": null,
+          "수": "09:00~15:00",
+          "목": "09:00~15:00",
+          "금": "09:00~15:00",
+          "토": "09:00~15:00",
+          "일": "09:00~15:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "화"
+        ],
+        "menu": [
+          {
+            "name": "정옥추어탕(솥밥)",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "추어튀김 소(1/2인)",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "윌리엄 떡갈비",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "소고기미역국(공기밥)",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "등심 돈까스",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "잎새만두(김치/고기/반반)",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "정옥추어탕(공기밥)",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "추어튀김 중(3/4인)",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "소고기미역국(솥밥)",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "추어탕선물세트(6팩세트)-택배",
+            "price": 48000,
+            "maxPrice": null
+          },
+          {
+            "name": "추어탕선물세트(12팩세트)-택배",
+            "price": 88000,
+            "maxPrice": null
+          },
+          {
+            "name": "소주/맥주",
+            "price": 4000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 35.4096159,
+          "lng": 127.3634018
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 전북 남원시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 680,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 681,
+          "fileId": "AgACAgUAAxUHaw0394qLrQNTjEJvxTq2VpJI4QIAAgsWaxuGNmlU-upA7BZc3GwBAAMCAANtAAM9BA",
+          "source": "http://shop1.phinf.naver.net/20240808_274/1723106768076nrXfy_JPEG/72831862557130838_1089881858.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 682,
+          "fileId": "AgACAgUAAxUHaw039_UqkRkTymswx4TEeVy5vocAAg4WaxuGNmlU5nGHBXKbIccBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MjRfNDkg/MDAxNzgyMzA1OTM5MjM0.8xQVU49xrO6JWK88cCNYPosKCPdb_rVFT60OiExWkQwg.8HUEZ0mEmNcb-4c6CMBwd5xEW0x1WgVyGRfi0qaM9i4g.JPEG/POST_IMAGE_ENC_20260624_215833_958.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 683,
+          "fileId": "AgACAgUAAxUHaw0392drkgXQj1UhvOqhAlZnYRkAAg0WaxuGNmlUfVHzoLbIO-ABAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA5MDhfMTAy/MDAxNzg4ODY3NTAzNjY3.lHQ5ftX1dV4k7oharmPkfRffwl-HwtGVhjly6KLK3msg.yHV9VtE9UZ_PznitC-rrVKIdeoa4nU_dmWYLuQLj8x0g.JPEG/PostEncodingTask.9E9C77DC-0519-497D-B8AA-C8D9271C3276.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 684,
+          "fileId": "AgACAgUAAxUHaw039-0R8QvoRFOFaknoINFBCLgAAgwWaxuGNmlUJibyNDt6b_UBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20260426034150_photo1_116a74907e22.webp"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "에덴가든",
+      "region": "전북 남원시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745b",
+  "status": "pending",
+  "publishAfter": "2026-11-30T08:46:48.235Z",
+  "preparedAt": "2026-11-30T08:46:48.235Z"
+}
