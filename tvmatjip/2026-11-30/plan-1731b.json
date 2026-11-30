@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224498487143",
+      "program": "생방송 투데이",
+      "title": "생방송 투데이 남원의 K장인들, 전북 남원 김부각 맛집 구매처｜농업회사법인딸부잣집김부각",
+      "place": "농업회사법인딸부잣집김부각",
+      "region": "전북 남원시",
+      "dishes": [
+        "김부각",
+        "전통맛 김부각",
+        "매운맛 김부각"
+      ],
+      "corner": "남원의 K장인들",
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224498487143",
+      "postedAt": "2026-11-30T08:20:00.000Z",
+      "dishVotes": {
+        "김부각": 1,
+        "전통맛 김부각": 1,
+        "매운맛 김부각": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "농업회사법인딸부잣집김부각",
+      "region": "전북 남원시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '농업회사' + '남원시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1731b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-11-30T08:31:06.796Z"
+}
