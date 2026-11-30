@@ -177,7 +177,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1701b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-11-30T08:02:04.048Z",
-  "preparedAt": "2026-11-30T08:02:04.048Z"
+  "preparedAt": "2026-11-30T08:02:04.048Z",
+  "publishedAt": "2026-11-30T08:02:26.994Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701b-1",
+        "name": "무안짚불구이",
+        "url": "https://wherethatplace.blogspot.com/2026/11/blog-post_30.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-11-30/naver/1701b-1.html",
+        "naverTitle": "생생정보 장사의 신 경기 고양 벽제동 짚불 삼겹살 맛집 무안짚불구이",
+        "dish": "짚불 삼겹살",
+        "card": "tvmatjip/2026-11-30/photos/1701b-1-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
