@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-30",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224498457248",
+      "program": "생생정보",
+      "title": "[2TV 생생정보 2655회] 30년 내공의 짚불 삼겹살 맛집 고양시 무안짚불구이",
+      "place": "무안짚불구이",
+      "region": "경기 고양시",
+      "dishes": [
+        "짚불 삼겹살"
+      ],
+      "corner": "장사의 신",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224498457248",
+      "postedAt": "2026-11-30T07:51:57.000Z",
+      "dishVotes": {
+        "짚불 삼겹살": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224498468557",
+      "program": "생생정보",
+      "title": "[2TV 생생정보 2655회] 경북 영덕 제철 청어 과메기 맛집 영덕 영진호 경실이네 과메기",
+      "place": "경실이네 과메기",
+      "region": "경북 영덕군",
+      "dishes": [
+        "과메기",
+        "청어 과메기"
+      ],
+      "corner": "음식 X-파일",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224498468557",
+      "postedAt": "2026-11-30T07:59:16.000Z",
+      "dishVotes": {
+        "과메기": 1,
+        "청어 과메기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-11-30",
+        "episode": null,
+        "corner": "장사의 신",
+        "episodeTitle": null,
+        "region": "경기 고양시",
+        "place": "무안짚불구이",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224498457248",
+          "title": "[2TV 생생정보 2655회] 30년 내공의 짚불 삼겹살 맛집 고양시 무안짚불구이",
+          "postedAt": "2026-11-30T07:51:57.000Z"
+        },
+        "dishHints": [
+          "짚불 삼겹살"
+        ],
+        "dishVotes": {
+          "짚불 삼겹살": 1
+        }
+      },
+      "store": {
+        "name": "무안짚불구이",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%AC%B4%EC%95%88%EC%A7%9A%EB%B6%88%EA%B5%AC%EC%9D%B4-oti5enao8aag/",
+        "address": "경기도 고양시 덕양구 호국로 1718-3 (벽제동)",
+        "category": "음식점 > 한식 > 고기 구이",
+        "roadAddress": "경기도 고양시 덕양구 호국로 1718-3 (벽제동)",
+        "jibunAddress": "경기도 고양시 덕양구 벽제동 208-26",
+        "phone": "050425280902",
+        "safePhone": null,
+        "hours": {
+          "월": "10:00~22:00",
+          "화": "10:00~22:00",
+          "수": "10:00~22:00",
+          "목": "10:00~22:00",
+          "금": "10:00~22:00",
+          "토": "10:00~22:00",
+          "일": "10:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "짚불삼겹살 ",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "짚불돼지막창",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "짚불소막창",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "짚불소갈비살",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "짚불모둠구이",
+            "price": 36000,
+            "maxPrice": null
+          },
+          {
+            "name": "칠게장비빔밥",
+            "price": 9000,
+            "maxPrice": null
+          },
+          {
+            "name": "소고기된장찌개",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "누룽지",
+            "price": 3000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.7045033690323,
+          "lng": 126.904755791331
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 고양시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 678,
+      "photoCandidates": [],
+      "photoAuto": 0
+    }
+  ],
+  "held": [
+    {
+      "place": "경실이네 과메기",
+      "region": "경북 영덕군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701b",
+  "status": "pending",
+  "publishAfter": "2026-11-30T08:02:04.048Z",
+  "preparedAt": "2026-11-30T08:02:04.048Z"
+}
