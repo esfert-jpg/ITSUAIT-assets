@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-01",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224499716630",
+      "program": "생생정보",
+      "title": "생생정보 서울 중구 순영 할머니 40년 내공 감잣국 맛집 위치정보 ｜동원집",
+      "place": "동원집",
+      "region": "서울 중구",
+      "dishes": [
+        "감잣국",
+        "순대국",
+        "머리고기"
+      ],
+      "corner": "할매 밥 됩니까",
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224499716630",
+      "postedAt": "2026-12-01T06:10:00.000Z",
+      "dishVotes": {
+        "감잣국": 1,
+        "순대국": 1,
+        "머리고기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1515b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-01",
+        "episode": null,
+        "corner": "할매 밥 됩니까",
+        "episodeTitle": null,
+        "region": "서울 중구",
+        "place": "동원집",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "ohs016830",
+          "link": "https://blog.naver.com/ohs016830/224499716630",
+          "title": "생생정보 서울 중구 순영 할머니 40년 내공 감잣국 맛집 위치정보 ｜동원집",
+          "postedAt": "2026-12-01T06:10:00.000Z"
+        },
+        "dishHints": [
+          "감잣국",
+          "순대국",
+          "머리고기"
+        ],
+        "dishVotes": {
+          "감잣국": 1,
+          "순대국": 1,
+          "머리고기": 1
+        }
+      },
+      "store": {
+        "name": "동원집",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 중구 퇴계로27길 48, 1층 (초동)",
+        "jibunAddress": "서울특별시 중구 초동 158-14",
+        "phone": "02-2272-4678",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.56333922731856,
+          "lng": 126.99135599306675
+        },
+        "licenseDate": "2005-11-24",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '동원집' + '중구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 687,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 688,
+          "fileId": "AgACAgUAAxUHaw5mI6sE4lwVZRTrE9CBGX8eaccAAi4VaxtMI3hUHQXFwwREx7ABAAMCAANtAAM9BA",
+          "source": "https://tong.visitkorea.or.kr/cms/resource/96/3094596_image2_1.JPG"
+        },
+        {
+          "no": 2,
+          "messageId": 689,
+          "fileId": "AgACAgUAAxUHaw5mI8UGNB8YVAtZJGDSBHbTCfYAAisVaxtMI3hUXU6sw1myO5gBAAMCAANtAAM9BA",
+          "source": "https://tong.visitkorea.or.kr/cms/resource/95/3094595_image2_1.JPG"
+        },
+        {
+          "no": 3,
+          "messageId": 690,
+          "fileId": "AgACAgUAAxUHaw5mI59eZpW1o5pLUYK-aoBkzR4AAi0VaxtMI3hUsJg7Na-gWKkBAAMCAANtAAM9BA",
+          "source": "https://tong.visitkorea.or.kr/cms/resource/94/3094594_image2_1.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 691,
+          "fileId": "AgACAgUAAxUHaw5mI843zJosY0Mw0lj3l3Hm4x8AAiwVaxtMI3hUYlcWAQVfL-EBAAMCAANtAAM9BA",
+          "source": "http://tong.visitkorea.or.kr/cms/resource/87/3568387_image2_1.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1515b",
+  "status": "pending",
+  "publishAfter": "2026-12-01T06:16:04.228Z",
+  "preparedAt": "2026-12-01T06:16:04.228Z"
+}
