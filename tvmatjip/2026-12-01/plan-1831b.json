@@ -205,7 +205,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1831b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-01T09:31:25.061Z",
-  "preparedAt": "2026-12-01T09:31:25.061Z"
+  "preparedAt": "2026-12-01T09:31:25.061Z",
+  "publishedAt": "2026-12-01T09:31:48.167Z",
+  "result": {
+    "published": [
+      {
+        "id": "1831b-1",
+        "name": "붕어의신",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_01.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-01/naver/1831b-1.html",
+        "naverTitle": "생생정보 독한 인생 경기 안산 사동 붕어빵 맛집 붕어의신",
+        "dish": "붕어빵",
+        "card": "tvmatjip/2026-12-01/photos/1831b-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
