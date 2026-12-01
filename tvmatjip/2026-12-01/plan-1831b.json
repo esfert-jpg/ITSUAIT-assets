@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-01",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224500062314",
+      "program": "생생정보",
+      "title": "2TV 생생정보 을지로 노포 감잣국 맛집 을지로 동원집 방문 후기",
+      "place": "동원집",
+      "region": "서울 중구",
+      "dishes": [
+        "감잣국"
+      ],
+      "corner": "할매~ 밥 됩니까?",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224500062314",
+      "postedAt": "2026-12-01T09:21:13.000Z",
+      "dishVotes": {
+        "감잣국": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224500066702",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ독한 인생 안산 붕어빵 맛집 안산 붕어의신 솔직 후기",
+      "place": "붕어의신",
+      "region": "경기 안산시",
+      "dishes": [
+        "붕어빵"
+      ],
+      "corner": "독한 인생",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224500066702",
+      "postedAt": "2026-12-01T09:24:48.000Z",
+      "dishVotes": {
+        "붕어빵": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224500073441",
+      "program": "생생정보",
+      "title": "2TV 생생정보 한눈에 반했섬 경상남도 거제 산달도 굴 명성 수산 솔직 후기",
+      "place": "명성 수산",
+      "region": "경남 거제시",
+      "dishes": [
+        "굴"
+      ],
+      "corner": "한눈에 반했섬",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224500073441",
+      "postedAt": "2026-12-01T09:29:21.000Z",
+      "dishVotes": {
+        "굴": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [
+    "동원집"
+  ],
+  "stores": [
+    {
+      "id": "1831b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-01",
+        "episode": null,
+        "corner": "독한 인생",
+        "episodeTitle": null,
+        "region": "경기 안산시",
+        "place": "붕어의신",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224500066702",
+          "title": "2TV 생생정보 ㅣ독한 인생 안산 붕어빵 맛집 안산 붕어의신 솔직 후기",
+          "postedAt": "2026-12-01T09:24:48.000Z"
+        },
+        "dishHints": [
+          "붕어빵"
+        ],
+        "dishVotes": {
+          "붕어빵": 1
+        }
+      },
+      "store": {
+        "name": "붕어의신",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%B6%95%EC%96%B4%EC%9D%98%EC%8B%A0-yhun4uv9xfu7/",
+        "address": "경기도 안산시 상록구 감골공원안길 13(사동)",
+        "category": "음식점 > 카페/디저트 > 카페",
+        "roadAddress": "경기도 안산시 상록구 감골공원안길 13(사동)",
+        "jibunAddress": "경기도 안산시 상록구 사동 1320-7",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "13:00~19:00",
+          "화": "13:00~19:00",
+          "수": "13:00~19:00",
+          "목": "13:00~19:00",
+          "금": "13:00~19:00",
+          "토": "13:00~19:00",
+          "일": null
+        },
+        "breakTime": null,
+        "closedDays": [
+          "일"
+        ],
+        "menu": [
+          {
+            "name": "피자붕어빵 ",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "팥영양붕어빵",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "슈영양붕어빵",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "치즈붕어빵",
+            "price": 3500,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.2938802074373,
+          "lng": 126.854746850269
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 안산시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 693,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 694,
+          "fileId": "AgACAgUAAxUHaw6T60JG8FH-fL71GUifK_m8rGsAAo8VaxtMI3hUWNlyNrnas_IBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20231208112613_photo1_84a0ad78a06a.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 695,
+          "fileId": "AgACAgUAAxUHaw6T7LElHAABCG7EhU1NGXEVq8hwAAKSFWsbTCN4VL6hSvaHZ45bAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20230117_176/1673956998376IvGxk_JPEG/%C6%CF%BF%B5%BE%E7%BA%D8%BE%EE%BB%A7.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 696,
+          "fileId": "AgACAgUAAxUHaw6T7KS2jTyQQU9mBgcieV2rwFQAApEVaxtMI3hUdZsxFWei1ogBAAMCAAN5AAM9BA",
+          "source": "https://yt3.googleusercontent.com/ytc/AIdro_nVz1EX_4gFMoDcBA9vqMXrMFmNoq6soSCw8_8naPbzLw=s900-c-k-c0x00ffffff-no-rj"
+        },
+        {
+          "no": 4,
+          "messageId": 697,
+          "fileId": "AgACAgUAAxUHaw6T7II9mLqz-FBKE7tGsBnw_sEAApAVaxtMI3hUVcIFUsRKWZoBAAMCAANtAAM9BA",
+          "source": "https://yt3.googleusercontent.com/jLzqWzK8juxluwhBS3sx6a2dP4L5gKa9mTo6XJsOHlLUiB9NqWJgFnMYrcgY4oSgLttAGetKcQ=s900-c-k-c0x00ffffff-no-rj"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "명성 수산",
+      "region": "경남 거제시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '명성수산' + '거제시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1831b",
+  "status": "pending",
+  "publishAfter": "2026-12-01T09:31:25.061Z",
+  "preparedAt": "2026-12-01T09:31:25.061Z"
+}
