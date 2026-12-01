@@ -130,7 +130,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1515b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-01T06:16:04.228Z",
-  "preparedAt": "2026-12-01T06:16:04.228Z"
+  "preparedAt": "2026-12-01T06:16:04.228Z",
+  "publishedAt": "2026-12-01T06:16:45.739Z",
+  "result": {
+    "published": [
+      {
+        "id": "1515b-1",
+        "name": "동원집",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-01/naver/1515b-1.html",
+        "naverTitle": "생생정보 할매 밥 됩니까 서울 중구 초동 맛집 동원집",
+        "dish": null,
+        "card": "tvmatjip/2026-12-01/photos/1515b-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
