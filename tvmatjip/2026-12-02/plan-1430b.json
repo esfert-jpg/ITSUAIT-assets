@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-02",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224501224858",
+      "program": "생생정보",
+      "title": "생생정보 ㅣ가격파괴 Why 군포 소갈빗살 무한리필, 고퀄리티 소고기와 된장찌개까지 즐기는 무쏘 고기백화점",
+      "place": "무쏘 고기백화점",
+      "region": "경기 군포시",
+      "dishes": [
+        "소갈빗살",
+        "소고기된장찌개",
+        "공깃밥"
+      ],
+      "corner": "가격파괴 Why",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224501224858",
+      "postedAt": "2026-12-02T05:18:34.000Z",
+      "dishVotes": {
+        "소갈빗살": 1,
+        "소고기된장찌개": 1,
+        "공깃밥": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224501231386",
+      "program": "생생정보",
+      "title": "생생정보 ㅣ핫 플레이스 NOW 천안 병천순대 맛집, 세월이 깃든 담백한 한 그릇 아우내큰엄니순대 방문 후기",
+      "place": "아우내큰엄니순대",
+      "region": "충남 천안시",
+      "dishes": [
+        "순대"
+      ],
+      "corner": "핫 플레이스 NOW",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224501231386",
+      "postedAt": "2026-12-02T05:23:06.000Z",
+      "dishVotes": {
+        "순대": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224501238362",
+      "program": "생생정보",
+      "title": "2tv 생생정보 l천안 병천 순대철판볶음 맛집, 불향 가득 매콤달콤한 아우내엄나무순대 방문 후기",
+      "place": "아우내엄나무순대",
+      "region": "충남 천안시",
+      "dishes": [
+        "순대철판볶음"
+      ],
+      "corner": null,
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224501238362",
+      "postedAt": "2026-12-02T05:27:55.000Z",
+      "dishVotes": {
+        "순대철판볶음": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 3,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "무쏘 고기백화점",
+      "region": "경기 군포시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '무쏘고기' + '군포시' / 0건"
+    },
+    {
+      "place": "아우내큰엄니순대",
+      "region": "충남 천안시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '아우내큰엄니순대' + '천안시' / 띄어쓰기만 다른 동명 업소 포함 2건이라 자동 선택 안 함: 아우내큰엄니순대, 엄니순대"
+    },
+    {
+      "place": "아우내엄나무순대",
+      "region": "충남 천안시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '아우내엄나무순대' + '천안시' / 1건이나 동명 업소 확인 실패: 인허가 API 응답 504"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1430b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-02T05:33:48.258Z"
+}
