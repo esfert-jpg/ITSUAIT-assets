@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-02",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1179747",
+    "airDate": "2026-12-02",
+    "episode": 2657
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1179747",
+      "program": "생생정보",
+      "title": "이 가격에 소갈빗살 무한리필?…'생생정보' 오늘 맛집",
+      "corners": 5
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 8,
+  "skipped": [
+    "무쏘 고기백화점",
+    "아우내큰엄니순대",
+    "아우내엄나무순대",
+    "청담골",
+    "영동황제꽈배기",
+    "팀치빈킥복싱 광주점"
+  ],
+  "stores": [
+    {
+      "id": "1745-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-02",
+        "episode": 2657,
+        "corner": "핫 플레이스 NOW",
+        "episodeTitle": null,
+        "region": "충남 천안시",
+        "place": "팥소당",
+        "description": "'핫 플레이스 NOW'에서는 '세월이 깃든 담백한 한 그릇, 천안 병천순대거리'를 주제로 충남 천안시 동남구 병천면을 찾는다. 병천면 일대는 아우내장터로 불리던 곳으로 오래전부터 순대를 파는 가게들이 모여 거리를 이뤘다. 찬 바람이 부는 계절이면 뜨끈한 순대국 한 그릇을 찾는 이들로 북적인다. 첫 번째로 찾는 곳은 아우내순대길의 '아우내큰엄니순대'다. 이어 병천1로의 '아우내엄나무순대'에서는 순대를 철판에 볶아 내는 순대철판볶음을 맛본다. 아우내순대길의 '아우내본가순대'는 두부를 넣은 두부순대로 이름난 집이다. 순대 가게들 사이에 자리한 팥 디저트 가게 '팥소당'과 동네 미용실 '준헤어'도 함께 등장해 병천의 정취를 더한다. 화려한 강남에서 발견하는 소박한 맛과 여유",
+        "url": "https://www.wikitree.co.kr/articles/1179747",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "팥소당 천안병천본점",
+        "url": "https://www.daangn.com/kr/local-profile/%ED%8C%A5%EC%86%8C%EB%8B%B9-%EC%B2%9C%EC%95%88%EB%B3%91%EC%B2%9C%EB%B3%B8%EC%A0%90-398mhdv2gyw2/",
+        "address": "충청남도 천안시 동남구 병천면 아우내순대길 34",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "충청남도 천안시 동남구 병천면 아우내순대길 34",
+        "jibunAddress": "충청남도 천안시 동남구 병천면 병천리 209-1 고모네순대",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "10:00~21:00",
+          "화": "10:00~21:00",
+          "수": "10:00~21:00",
+          "목": "10:00~21:00",
+          "금": "10:00~21:00",
+          "토": "10:00~21:00",
+          "일": "10:00~21:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "전통 단팥빵",
+            "price": 2000,
+            "maxPrice": null
+          },
+          {
+            "name": "(한정)천안병천 순대고로케",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "호두과자 1 Box(30개)",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "호두과자 간식용 (8개)",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "소금빵 아이스께끼",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "병천들깨라떼",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "팥크림라떼",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "팥라떼",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "행운에이드",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "수정과 아메리카노",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "아메리카노",
+            "price": 3000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 36.760437475051,
+          "lng": 127.299037551086
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 입력 상호로 시작 ('팥소당 천안병천본점') / 충남 천안시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 708,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 709,
+          "fileId": "AgACAgUAAxUHaw_bUhDde7Dw0dgkOOfEVibnYugAAuYTaxtMI4BUmtnxdbYaQbQBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260216_18/1771195373980Rsufm_JPEG/photo_2026-02-16_06-59-46.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 710,
+          "fileId": "AgACAgUAAxUHaw_bUpRsnsxQd-uhPtA8uCCwoXsAAucTaxtMI4BUXZzEB5UwHYQBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260311_118/177322125529260LK9_PNG/%B8%B6%B4%C3%BC%D2%B1%DD%BB%A7.png"
+        },
+        {
+          "no": 3,
+          "messageId": 711,
+          "fileId": "AgACAgUAAxUHaw_bUwHXsBbZEm3oOPrO2bWSveEAAugTaxtMI4BUrNNBJAFb3PoBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260310_42/1773147753758E41lU_PNG/%BC%F8%B4%EB%B0%ED%B7%CE%C4%C9_%BF%CF%BC%BA.png"
+        },
+        {
+          "no": 4,
+          "messageId": 712,
+          "fileId": "AgACAgUAAxUHaw_bU__MbveqLvgvdrPyT7Z6w34AAukTaxtMI4BUmZyTDhBvAgEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260216_171/1771195374059HRaeC_JPEG/photo_2026-02-16_07-00-21.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "아우내본가순대",
+      "region": "충남 천안시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504"
+    },
+    {
+      "place": "준헤어",
+      "region": "충남 천안시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 준헤어 (서울특별시 동작구 사당로17라길 12, 1층 102호 (사당동)) — 다른 시군구 (서울특별시 동작구 사당로17라길 12, 1층 102호 (사당동)) | 2. 이준헤어 (서울특별시 강남구 논현로154길 6) — 다른 시군구 (서울특별시 강남구 논현로154길 6) | 3. 준헤어 (경기도 성남시 수정구 청계산로 686 (고등동)) — 다른 시군구 (경기도 성남시 수정구 청계산로 686 (고등동)) | 4. 준헤어 미용실 (서울특별시 구로구 경인로66길 46 (신도림동)) — 다른 시군구 (서울특별시 구로구 경인로66길 46 (신도림동)) | 5. 정준헤어 (서울특별시 동작구 상도로34길 76 (상도동)) — 다른 시군구 (서울특별시 동작구 상도로34길 76 (상도동)) | 6. 준헤어 디자인 (서울특별시 영등포구 여의대방로 386 (여의도동,진주상가3-303)) — 다른 시군구 (서울특별시 영등포구 여의대방로 386 (여의도동,진주상가3-303)) | 7. 준헤어 (서울특별시 송파구 백제고분로 421 동화빌딩) — 다른 시군구 (서울특별시 송파구 백제고분로 421 동화빌딩) | 8. 준헤어 (서울특별시 마포구 임정로13길 27) — 다른 시군구 (서울특별시 마포구 임정로13길 27) | 9. 준헤어 (서울특별시 용산구 후암로 85-3 (동자동,1층)) — 다른 시군구 (서울특별시 용산구 후암로 85-3 (동자동,1층)) | 10. 준헤어아트 (서울특별시 성동구 광나루로11길 4) — 다른 시군구 (서울특별시 성동구 광나루로11길 4)) / 인허가 '준헤어' + '천안시' / 0건"
+    },
+    {
+      "place": "명품시계 초이스",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '명품시계' + '강남구' / 0건"
+    },
+    {
+      "place": "영동전통시장",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '영동전통' + '강남구' / 0건"
+    },
+    {
+      "place": "머라카노 제이슨",
+      "region": "경기 군포시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '머라카노' + '군포시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "봉은사",
+      "region": "서울 강남구",
+      "name": "봉은사",
+      "category": "기업/기관/단체 > 종교 > 대형사찰"
+    },
+    {
+      "place": "대모산",
+      "region": "서울 강남구",
+      "name": "대모산",
+      "category": "관광/명소 > 자연 명소 > 주요산"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "pending",
+  "publishAfter": "2026-12-02T08:48:19.637Z",
+  "preparedAt": "2026-12-02T08:48:19.637Z"
+}
