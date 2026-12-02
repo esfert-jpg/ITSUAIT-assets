@@ -436,7 +436,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1615b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-02T07:16:29.821Z",
-  "preparedAt": "2026-12-02T07:16:29.821Z"
+  "preparedAt": "2026-12-02T07:16:29.821Z",
+  "publishedAt": "2026-12-02T07:17:23.837Z",
+  "result": {
+    "published": [
+      {
+        "id": "1615b-1",
+        "name": "영동황제꽈배기 양재점",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_02.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-02/naver/1615b-1.html",
+        "naverTitle": "생생정보 서울 강남 도곡동 꽈배기 맛집 영동황제꽈배기 양재점",
+        "dish": "꽈배기",
+        "card": "tvmatjip/2026-12-02/photos/1615b-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1615b-2",
+        "name": "청담골",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_325.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-02/naver/1615b-2.html",
+        "naverTitle": "생생정보 서울 강남 청담동 백반 맛집 청담골",
+        "dish": "백반",
+        "card": "tvmatjip/2026-12-02/photos/1615b-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
