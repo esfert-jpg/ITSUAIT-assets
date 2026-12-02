@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224501218752",
+      "program": "생생정보",
+      "title": "2TV 생생정보 광주시 복싱 성지, 스트레스 확 날리는 팀치빈킥복싱 광주점 방문 후기",
+      "place": "팀치빈킥복싱 광주점",
+      "region": "경기 광주시",
+      "dishes": [],
+      "corner": "생생현장",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224501218752",
+      "postedAt": "2026-12-02T05:14:21.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "팀치빈킥복싱 광주점",
+      "region": "경기 광주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1415b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-02T05:17:01.173Z"
+}
