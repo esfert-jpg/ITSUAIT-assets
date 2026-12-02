@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-02",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224501375693",
+      "program": "생생정보",
+      "title": "2tv 생생정보l줄 서서 먹는 시장 간식! 강남 꽈배기 맛집 영동황제꽈배기 솔직 방문기",
+      "place": "영동황제꽈배기",
+      "region": "서울 강남구",
+      "dishes": [
+        "꽈배기"
+      ],
+      "corner": null,
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224501375693",
+      "postedAt": "2026-12-02T07:04:13.000Z",
+      "dishVotes": {
+        "꽈배기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224501382097",
+      "program": "생생정보",
+      "title": "2TV 생생정보 방영! 줄 서서 먹는 청담동 백반 맛집 청담골 솔직 방문기",
+      "place": "청담골",
+      "region": "서울 강남구",
+      "dishes": [
+        "백반"
+      ],
+      "corner": null,
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224501382097",
+      "postedAt": "2026-12-02T07:08:31.000Z",
+      "dishVotes": {
+        "백반": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1615b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-02",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "영동황제꽈배기",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224501375693",
+          "title": "2tv 생생정보l줄 서서 먹는 시장 간식! 강남 꽈배기 맛집 영동황제꽈배기 솔직 방문기",
+          "postedAt": "2026-12-02T07:04:13.000Z"
+        },
+        "dishHints": [
+          "꽈배기"
+        ],
+        "dishVotes": {
+          "꽈배기": 1
+        }
+      },
+      "store": {
+        "name": "영동황제꽈배기 양재점",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%98%81%EB%8F%99%ED%99%A9%EC%A0%9C%EA%BD%88%EB%B0%B0%EA%B8%B0-%EC%96%91%EC%9E%AC%EC%A0%90-vy7e8c5ym75h/",
+        "address": "서울특별시 강남구 남부순환로359길 19 지상1층 102호",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "서울특별시 강남구 남부순환로359길 19 지상1층 102호",
+        "jibunAddress": "서울특별시 강남구 도곡동 955-12",
+        "phone": null,
+        "safePhone": "050713360217",
+        "hours": {
+          "월": "11:00~23:00",
+          "화": "11:00~23:00",
+          "수": "11:00~23:00",
+          "목": "11:00~23:00",
+          "금": "11:00~23:00",
+          "토": "11:00~23:00",
+          "일": "11:00~23:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "찹쌀 단팥도너츠[추억의단팥 우와~이맛이얌]",
+            "price": 2900,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 감자야채고로케[직접 삶아으깬감자 수제고로케]",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "추억의 설탕건빵[바삭달콤 추억의 군대간식]",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "핫 아메리카노[갓로스팅한 원두]",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 대왕핫도그[매콤담백 빅쏘세지]",
+            "price": 3900,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 공룡알[꾸울꺽~완두앙금 브런치](3개)",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "숙취끝~아이스요쿠르트",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "세상 상큼 얼음 슬러시 청포도",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 핫도그[학교앞 그때그맛의 간식야식]",
+            "price": 2900,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 대왕도너츠3개 [시나몬묻힌 팥앙금이](3개)",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "미숫가루[꼬소꼬소 오리지널11곡물]",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "아이스 아메리카노[갓볶은원두]",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "황제한끼든든세트[꽈배기2.핫도그1.단팥빵1.치즈스틱1](1세트)",
+            "price": 11900,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 씨앗호떡고로케[씨앗듬뿍 흑설탕줄줄]",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 구슬도너츠[쫀득쫀득디저트의 황제아이](10개)",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "시원산뜻~복숭아 아이스티",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "영동황제꽈배기[찹쌀의 쫀득쫀득 퐁실퐁실 보들보들](3개)",
+            "price": 3900,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 고기잡채고로케[잡채듬뿍 고기듬뿍 육즙팡팡]",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 치즈스틱[피자치즈 가득통모짜]",
+            "price": 3900,
+            "maxPrice": null
+          },
+          {
+            "name": "ice상큼톡~ 석류에이드",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "행복주는 영동황제꽈배기(딱1개만)",
+            "price": 100,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 매콤김치고로케[고로케인가 엄마김치만두인가 ]",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 치즈볼[볼안에 모짜가득]",
+            "price": 2900,
+            "maxPrice": null
+          },
+          {
+            "name": "[ice샤인머스켓 에이드]청포도",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "추억의 옛날 사라다빵[샐러드듬뿍 햄버거브런치]",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "찹쌀 구슬도너츠[쫀득쫀득디저트의 황제아이](5개)",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "아샷추[아이스티+에스프레소샷추가]",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "세상상큼 얼음슬러시[오렌지]",
+            "price": 4500,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.486187,
+          "lng": 127.036238
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 입력 상호로 시작 ('영동황제꽈배기 양재점') / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 700,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 701,
+          "fileId": "AgACAgUAAxkDAAICvWsPxb4TI-jx5gyCSNPCRandiwHqAAKuE2sbTCOAVK3E1PYWF8A5AQADAgADeAADPQQ",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/aOUlNGS1NYU4mOecBFIBwA/ms.jpg?updated=-62167392000"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1615b-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-02",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "청담골",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224501382097",
+          "title": "2TV 생생정보 방영! 줄 서서 먹는 청담동 백반 맛집 청담골 솔직 방문기",
+          "postedAt": "2026-12-02T07:08:31.000Z"
+        },
+        "dishHints": [
+          "백반"
+        ],
+        "dishVotes": {
+          "백반": 1
+        }
+      },
+      "store": {
+        "name": "청담골",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%B2%AD%EB%8B%B4%EA%B3%A8-uw9cmbkccmgv/",
+        "address": "서울 강남구 선릉로148길 48 미준빌딩 1층",
+        "category": "음식점 > 한식 > 일반 한식",
+        "roadAddress": "서울 강남구 선릉로148길 48 미준빌딩 1층",
+        "jibunAddress": "서울 강남구 청담동 19-17",
+        "phone": "025431252",
+        "safePhone": null,
+        "hours": {
+          "월": "10:30~21:40",
+          "화": "10:30~21:40",
+          "수": "10:30~21:40",
+          "목": "10:30~21:40",
+          "금": "10:30~21:40",
+          "토": "10:30~21:40",
+          "일": "10:30~21:40"
+        },
+        "breakTime": {
+          "월": "16:00~17:00",
+          "화": "16:00~17:00",
+          "수": "16:00~17:00",
+          "목": "16:00~17:00",
+          "금": "16:00~17:00",
+          "토": "16:00~17:00",
+          "일": "16:00~17:00"
+        },
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "가정식 백반",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "누룽지 정식",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어구이 추가",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "제육볶음 추가",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "닭도리탕 (소) 추가",
+            "price": 28000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어조림(소) 추가",
+            "price": 28000,
+            "maxPrice": null
+          },
+          {
+            "name": "갈비찜(소) 추가",
+            "price": 45000,
+            "maxPrice": null
+          },
+          {
+            "name": "제주오겹살",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "항정살",
+            "price": 24000,
+            "maxPrice": null
+          },
+          {
+            "name": "한우차돌박이",
+            "price": 45000,
+            "maxPrice": null
+          },
+          {
+            "name": "닭도리탕-대 추가",
+            "price": 40000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어조림-대 추가",
+            "price": 40000,
+            "maxPrice": null
+          },
+          {
+            "name": "갈비찜-대 추가",
+            "price": 60000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.5228366,
+          "lng": 127.043437
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 702,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 703,
+          "fileId": "AgACAgUAAxUHaw_FzGOcOjPWGgABt_Bf8104B_ieAAKwE2sbTCOAVPJqUVGaqikDAQADAgADeQADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTA4MzFfMjk5/MDAxNzU2NjUwMjk3NjA2.atr6vJ1tos0DKdpmjyZ86HFxf4EF7oMwKUFbViJ3Uosg.BqtPRK0DubO7VV1iSoJeBOF_IvWEHDbsjpllLGBtDY0g.JPEG/FDB4A828-9862-4A56-96F7-FBA682A7C58D.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 704,
+          "fileId": "AgACAgUAAxUHaw_FzJBnkvxrOtsKBr_Y6j_CP34AArETaxtMI4BUBK-TA-I6cscBAAMCAAN5AAM9BA",
+          "source": "https://www.bluer.co.kr/images/1276_7.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 705,
+          "fileId": "AgACAgUAAxUHaw_Fzf4Kp10_iX4Q6YkxNj-8LpAAArMTaxtMI4BUdKqQQwMVC3gBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjFfMjU0/MDAxNzc2NzM2ODEzNDc0.PeUU0V41Qm0hTWUF0P-3q-fo-vxe3dDRZN_uaWDxLW0g.1HjD4O8t34OJ0fqe6JwHrD-K13ti9tj1nRUSErLt_Bsg.JPEG/POST_IMAGE_ENCODING_20260421_110012_877.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 706,
+          "fileId": "AgACAgUAAxUHaw_FzXUvPaK3QiYTZPUAAQTGQ3CoAAKyE2sbTCOAVPkNC8cOPHMMAQADAgADeQADPQQ",
+          "source": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=321b09b0-e40a-487f-83f2-0ec40087b80f"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1615b",
+  "status": "pending",
+  "publishAfter": "2026-12-02T07:16:29.821Z",
+  "preparedAt": "2026-12-02T07:16:29.821Z"
+}
