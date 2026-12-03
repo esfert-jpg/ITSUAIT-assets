@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292471",
+    "airDate": "2026-12-03",
+    "episode": 2658
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292471",
+      "program": "생생정보",
+      "title": "'생생정보' 시내버스 타고 떠나는 보령 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292470",
+      "program": "생생정보",
+      "title": "'생생정보' 영종도 조개불갈비짬뽕·유린기 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "먹방수산",
+    "학성리공룡발자국화석산지",
+    "대천해수욕장 스카이바이크",
+    "대천항수산시장",
+    "청파호가든",
+    "소록도 선셋전망대",
+    "을왕리양자강 영종도본점",
+    "SK주니어나이츠 노원별내점"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1900",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-03T10:00:59.499Z"
+}
