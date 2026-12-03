@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-03",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=568632",
+    "airDate": "2026-12-03",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568632",
+      "program": "생생정보",
+      "title": "'생생정보' 시내버스 타고 떠나는 보령 바다 여행, 수산시장부터 전망대까지",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568601",
+      "program": "생생정보",
+      "title": "'생생정보' 이색 재료로 완성한 조개불갈비짬뽕과 유린기, 영종도 맛집",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568599",
+      "program": "생생정보",
+      "title": "'생생정보' 엄청난 친구들의 아찔한 재능, 코트 위 작은 승부사",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 7,
+  "skipped": [
+    "을왕리양자강 영종도본점"
+  ],
+  "stores": [
+    {
+      "id": "1630-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-03",
+        "episode": null,
+        "corner": "교통카드면 충분해",
+        "episodeTitle": null,
+        "region": "충남 보령시",
+        "place": "먹방수산",
+        "description": "이번 방송은 대중교통을 이용해 보령의 해안 명소와 체험 장소, 수산시장, 지역 먹거리를 두루 만나는 내용으로 진행된다. 이날 방송의 취재 장소로는 충남 보령시에 위치한 '먹방수산'이 포함됐다. 바다를 주제로 펼쳐지는 이번 여행에서 수산물 관련 먹거리 이야기를 전할 예정이다. 이어 '학성리공룡발자국화석산지'를 찾아간다. 공룡발자국 화석을 만날 수 있는 장소로, 방문 전 반드시 물때를 확인해야 한다. 보령의 바다를 배경으로 즐기는 체험 장소도 소개된다. 충남 보령시에 위치한 '대천해수욕장 스카이바이크'를 찾아가 바다 여행의 즐길 거리를 살펴볼 예정이다. 이어 '대천항수산시장'을 방문한다. 보령의 수산물과 시장의 모습을 소개하며 바다 여행의 먹거리 이야기를 이어간다. 충남 보령시에 자리한 음식점 '청파호가든'도 이번 방송의 취재 장소에 포함됐다. 또 다른 방문 장소는 '소록도 선셋전망대'이다. 바다를 배경으로 일몰 풍경을 만나는 장소로 이번 여행에 등장한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568632",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "먹방수산",
+        "url": null,
+        "address": null,
+        "category": "횟집",
+        "roadAddress": "충청남도 보령시 천북면 홍보로 1053-15, 6호",
+        "jibunAddress": "충청남도 보령시 천북면 장은리 960-7",
+        "phone": "041-642-0632",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.50774737616313,
+          "lng": 126.48772211182599
+        },
+        "licenseDate": "2020-11-05",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '먹방수산' + '보령시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 715,
+      "photoCandidates": [],
+      "photoAuto": 0
+    },
+    {
+      "id": "1630-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-03",
+        "episode": null,
+        "corner": "교통카드면 충분해",
+        "episodeTitle": null,
+        "region": "충남 보령시",
+        "place": "청파호가든",
+        "description": "이번 방송은 대중교통을 이용해 보령의 해안 명소와 체험 장소, 수산시장, 지역 먹거리를 두루 만나는 내용으로 진행된다. 이날 방송의 취재 장소로는 충남 보령시에 위치한 '먹방수산'이 포함됐다. 바다를 주제로 펼쳐지는 이번 여행에서 수산물 관련 먹거리 이야기를 전할 예정이다. 이어 '학성리공룡발자국화석산지'를 찾아간다. 공룡발자국 화석을 만날 수 있는 장소로, 방문 전 반드시 물때를 확인해야 한다. 보령의 바다를 배경으로 즐기는 체험 장소도 소개된다. 충남 보령시에 위치한 '대천해수욕장 스카이바이크'를 찾아가 바다 여행의 즐길 거리를 살펴볼 예정이다. 이어 '대천항수산시장'을 방문한다. 보령의 수산물과 시장의 모습을 소개하며 바다 여행의 먹거리 이야기를 이어간다. 충남 보령시에 자리한 음식점 '청파호가든'도 이번 방송의 취재 장소에 포함됐다. 또 다른 방문 장소는 '소록도 선셋전망대'이다. 바다를 배경으로 일몰 풍경을 만나는 장소로 이번 여행에 등장한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568632",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "청파호가든",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%B2%AD%ED%8C%8C%ED%98%B8%EA%B0%80%EB%93%A0-p2hfjpewu8yv/",
+        "address": "충청남도 보령시 남포방조제로 84 (신흑동)",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "충청남도 보령시 남포방조제로 84 (신흑동)",
+        "jibunAddress": "충청남도 보령시 신흑동 1752",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "09:00~21:00",
+          "화": "09:00~21:00",
+          "수": "09:00~21:00",
+          "목": "09:00~21:00",
+          "금": "09:00~21:00",
+          "토": "09:00~21:00",
+          "일": "09:00~21:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "셋트메뉴",
+            "price": 80000,
+            "maxPrice": null
+          },
+          {
+            "name": "셋트메뉴",
+            "price": 120000,
+            "maxPrice": null
+          },
+          {
+            "name": "C셋트",
+            "price": 160000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 36.3042984306277,
+          "lng": 126.53099476818
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 충남 보령시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 716,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 717,
+          "fileId": "AgACAgUAAxUHaxEa_I9RvGLCVNQzl0_-bNsi5iEAAo0TaxtLAAGJVL-WXtOPIYFiAQADAgADbQADPQQ",
+          "source": "https://img.siksinhot.com/place/1715314094691668.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 718,
+          "fileId": "AgACAgUAAxUHaxEa_N3nnfu3R-OhI1ABXVSCZcQAAowTaxtLAAGJVBdPWuSJT8AfAQADAgADbQADPQQ",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20250815033622605_photo_dcdabea2ff59.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 719,
+          "fileId": "AgACAgUAAxUHaxEa_c5onVS-vXmtsxVKeBrTqf0AAo8TaxtLAAGJVC7VhhO-YVyhAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20230818_194/1692313196890DzbCD_JPEG/IMG_7048.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 720,
+          "fileId": "AgACAgUAAxUHaxEa_TlSNwiw4SeQLVoLkd79ONAAAo4TaxtLAAGJVJH9XRfMSa4SAQADAgADeQADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20230818_120/1692313196494grloq_JPEG/IMG_7045.jpeg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "학성리공룡발자국화석산지",
+      "region": "충남 보령시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '학성리공' + '보령시' / 0건"
+    },
+    {
+      "place": "소록도 선셋전망대",
+      "region": "충남 보령시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '소록도선' + '보령시' / 0건"
+    },
+    {
+      "place": "SK주니어나이츠 노원별내점",
+      "region": "경기 남양주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 'SK주니' + '남양주시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "대천해수욕장 스카이바이크",
+      "region": "충남 보령시",
+      "name": "대천해수욕장 스카이바이크",
+      "category": "시설 > 문화시설 > 기타 문화시설"
+    },
+    {
+      "place": "대천항수산시장",
+      "region": "충남 보령시",
+      "name": "대천항수산시장",
+      "category": "시설 > 상업시설 > 재래시장"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1630",
+  "status": "pending",
+  "publishAfter": "2026-12-03T07:32:14.068Z",
+  "preparedAt": "2026-12-03T07:32:14.068Z"
+}
