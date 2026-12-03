@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=568678",
+    "airDate": "2026-12-03",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568678",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 어쩌다 한국, 알피 셰프가 전하는 멕시코의 맛",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568677",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 맛있는 퇴근, 평택에서 만나는 미국식 바비큐",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568675",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 관심집중 줌인, 돌아온 복불복 유행",
+      "corners": 1
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1180137",
+      "program": "생생정보",
+      "title": "조개 산더미에 불갈비까지 '풍덩'…짬뽕 '생생정보' 오늘 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 6,
+  "targets": 0,
+  "skipped": [
+    "데스파파예",
+    "텍사스바베큐 파이어우드 본점",
+    "을왕리양자강 영종도본점",
+    "SK주니어나이츠 노원별내점"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-03T08:45:51.565Z"
+}
