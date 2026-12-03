@@ -130,7 +130,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1701",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-03T08:03:01.208Z",
-  "preparedAt": "2026-12-03T08:03:01.208Z"
+  "preparedAt": "2026-12-03T08:03:01.208Z",
+  "publishedAt": "2026-12-03T08:03:47.758Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701-1",
+        "name": "데스파파예",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-3_01526141058.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-03/naver/1701-1.html",
+        "naverTitle": "생방송 투데이 12월 3일 어쩌다 한국 경기 화성 맛집 데스파파예",
+        "dish": null,
+        "card": "tvmatjip/2026-12-03/photos/1701-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
