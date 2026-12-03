@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292524",
+    "airDate": "2026-12-03",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292524",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 강원 영월·인제, 충남 논산 찾아…상추 활용 요리 3종 공개",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 4,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "국지농원",
+      "region": "강원특별자치도 영월군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '국지농원' + '영월군' / 0건"
+    },
+    {
+      "place": "수림원농업회사법인",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '수림원농' + '논산시' / 0건"
+    },
+    {
+      "place": "쌈앤장팜",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '쌈앤장팜' + '논산시' / 0건"
+    },
+    {
+      "place": "식재료 원정대",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '식재료원' + '논산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1615",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-03T07:16:34.497Z"
+}
