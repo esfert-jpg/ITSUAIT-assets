@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-03",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향",
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224502759381",
+      "program": "6시 내고향",
+      "title": "[6시내고향 논산 딸기고추장] 6시내고향 충남 논산 딸기고추장 구매처 스마트스토어 구매방법",
+      "place": "수림원농업회사법인 주식회사",
+      "region": "충남 논산시",
+      "dishes": [
+        "논산 딸기고추장",
+        "논산딸기쌈장"
+      ],
+      "corner": null,
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224502759381",
+      "postedAt": "2026-12-03T07:00:00.000Z",
+      "dishVotes": {
+        "논산 딸기고추장": 1,
+        "논산딸기쌈장": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224502804337",
+      "program": "생생정보",
+      "title": "2TV 생생정보l 영종도 조개불갈비짬뽕 & 유린기 맛집, 을왕리양자강 영종도본점 솔직 후기",
+      "place": "을왕리양자강 영종도본점",
+      "region": "인천 영종구",
+      "dishes": [
+        "조개불갈비짬뽕",
+        "유린기"
+      ],
+      "corner": null,
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224502804337",
+      "postedAt": "2026-12-03T07:12:42.000Z",
+      "dishVotes": {
+        "조개불갈비짬뽕": 1,
+        "유린기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "수림원농업회사법인 주식회사"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "을왕리양자강 영종도본점",
+      "region": "인천 영종구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '을왕리양' + '영종구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1616b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-03T07:17:00.975Z"
+}
