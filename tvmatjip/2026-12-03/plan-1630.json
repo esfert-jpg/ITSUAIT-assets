@@ -221,7 +221,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1630",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-03T07:32:14.068Z",
-  "preparedAt": "2026-12-03T07:32:14.068Z"
+  "preparedAt": "2026-12-03T07:32:14.068Z",
+  "publishedAt": "2026-12-03T07:33:34.170Z",
+  "result": {
+    "published": [
+      {
+        "id": "1630-1",
+        "name": "먹방수산",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-3.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-03/naver/1630-1.html",
+        "naverTitle": "생생정보 12월 3일 교통카드면 충분해 충남 보령 맛집 먹방수산",
+        "dish": null,
+        "card": "tvmatjip/2026-12-03/photos/1630-1-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1630-2",
+        "name": "청파호가든",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-3_0442139284.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-03/naver/1630-2.html",
+        "naverTitle": "생생정보 12월 3일 교통카드면 충분해 충남 보령 신흑동 맛집 청파호가든",
+        "dish": null,
+        "card": "tvmatjip/2026-12-03/photos/1630-2-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
