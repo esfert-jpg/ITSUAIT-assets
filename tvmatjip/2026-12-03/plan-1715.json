@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=568661",
+    "airDate": "2026-12-03",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향",
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568661",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 크리스마스트리로 활용되는 구상나무, 강원 인제 찾아",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568660",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 논산 딸기고추장·상추의 만남, 이색 먹거리",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568659",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 강원 영월에서 만나는 지역 농산물",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568633",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 식재료 원정대, 딸기고추장 상추 딤섬·달걀탕·삼겹살말이 레시피",
+      "corners": 1
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1180187",
+      "program": "생방송 투데이",
+      "title": "텍사스식 바비큐...3일 '생방송 투데이' 경기 평택 퇴근길 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 0,
+  "skipped": [
+    "수림원농업회사법인",
+    "식재료 원정대",
+    "쌈앤장팜",
+    "국지농원"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-03T08:15:57.941Z"
+}
