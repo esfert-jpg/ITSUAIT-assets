@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-03",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292566",
+    "airDate": "2026-12-03",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292566",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 평택 텍사스식 바비큐·화성 정통 멕시코 타코 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-03",
+        "episode": null,
+        "corner": "어쩌다 한국",
+        "episodeTitle": "정통 멕시코 타코를 고수하는 알피 셰프",
+        "region": "경기 화성시",
+        "place": "데스파파예",
+        "description": "[어쩌다 한국] 정통 멕시코 타코를 고수하는 알피 셰프 '어쩌다 한국'에서는 경기 화성시 동탄구에 위치한 '데스파파예'를 찾아간다. 이번 방송의 주인공은 정통 멕시코 타코를 고수하는 알피 셰프이다. 한국에서 멕시코 전통 음식인 타코를 선보이는 알피 셰프를 중심으로 음식과 인생 이야기를 소개한다. 정통 멕시코 타코에 대한 셰프의 이야기도 이번 코너를 통해 조명할 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292566",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "데스파파예",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%8D%B0%EC%8A%A4%ED%8C%8C%ED%8C%8C%EC%98%88-ad2pt5gcsox2/",
+        "address": "경기도 화성시 남여울1길 11 (능동)",
+        "category": "음식점 > 기타 음식점 > 기타 외국 음식",
+        "roadAddress": null,
+        "jibunAddress": null,
+        "phone": "050406534148",
+        "safePhone": null,
+        "hours": {
+          "월": null,
+          "화": null,
+          "수": null,
+          "목": "10:30~15:00",
+          "금": "10:30~15:00",
+          "토": "10:30~15:00",
+          "일": null
+        },
+        "breakTime": null,
+        "closedDays": [
+          "월",
+          "화",
+          "수",
+          "일"
+        ],
+        "menu": null,
+        "coordinates": {
+          "lat": 37.1991307408763,
+          "lng": 127.051707714708
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 화성시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 722,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 723,
+          "fileId": "AgACAgUAAxUHaxEiMwRkLBXJ6TUSPUXweCVC9oIAAq4TaxtLAAGJVJilsAGk2YJ_AQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20260709_57/1783575020335LxYuX_JPEG/IMG_3062.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 724,
+          "fileId": "AgACAgUAAxUHaxEiMxSpkvp9UgW_yYXAkQI-_V4AAq0TaxtLAAGJVNpqXYhK_hVDAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20260709_259/1783575019681bw4xy_JPEG/IMG_2994.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 725,
+          "fileId": "AgACAgUAAxUHaxEiM-CT2ed0vMCSjLtSLMxrT_cAAqwTaxtLAAGJVAABy1rPYC_kdQEAAwIAA3cAAz0E",
+          "source": "https://ldb-phinf.pstatic.net/20260710_25/1783632821736bOxcW_JPEG/2.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 726,
+          "fileId": "AgACAgUAAxUHaxEiNLAzKU-34ZPWv1OKuwoKENIAAq8TaxtLAAGJVHvrjeSBQCbxAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20260709_294/1783575021026pH5br_JPEG/IMG_2990.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [
+    {
+      "place": "굿굿즈스쿱마켓",
+      "region": "경기 평택시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '굿굿즈스' + '평택시' / 0건"
+    },
+    {
+      "place": "텍사스바베큐 파이어우드 본점",
+      "region": "경기 평택시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '텍사스바' + '평택시' / 2건이라 자동 선택 안 함: 텍사스바베큐 파이어우드 리버사이드점, 텍사스바베큐 파이어우드 본점"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701",
+  "status": "pending",
+  "publishAfter": "2026-12-03T08:03:01.208Z",
+  "preparedAt": "2026-12-03T08:03:01.208Z"
+}
