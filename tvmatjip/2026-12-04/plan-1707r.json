@@ -44,7 +44,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1717r"
     },
     {
       "place": "정읍쌍화차거리",
@@ -64,7 +65,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1717r"
     },
     {
       "place": "전통찻집 인사동",
@@ -84,7 +86,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1717r"
     },
     {
       "place": "미스터호",
@@ -113,7 +116,8 @@
         "dishVotes": {
           "떡볶이": 1
         }
-      }
+      },
+      "retriedIn": "1717r"
     }
   ],
   "blocked": null,
