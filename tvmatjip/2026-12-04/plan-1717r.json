@@ -44,7 +44,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1744r"
     },
     {
       "place": "전통찻집 인사동",
@@ -64,7 +65,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1744r"
     },
     {
       "place": "미스터호",
@@ -93,7 +95,8 @@
         "dishVotes": {
           "떡볶이": 1
         }
-      }
+      },
+      "retriedIn": "1744r"
     }
   ],
   "blocked": null,
