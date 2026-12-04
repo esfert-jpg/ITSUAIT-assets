@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293247",
+    "airDate": "2026-12-04",
+    "episode": 2659
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293247",
+      "program": "생생정보",
+      "title": "'생생정보' 천 년 동안 마르지 않은 우물의 정체는? 정읍 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293232",
+      "program": "생생정보",
+      "title": "'생생정보' 호떡·중식 오마카세·아르헨티나 떡볶이 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 0,
+  "skipped": [
+    "다천사",
+    "정읍쌍화차거리",
+    "전통찻집 인사동",
+    "이화담 우물",
+    "동학농민군 우물",
+    "정해우물",
+    "남대문명물호떡",
+    "양평기절호떡",
+    "중경삼림"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-04T09:45:50.814Z"
+}
