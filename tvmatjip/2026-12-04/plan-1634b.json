@@ -83,7 +83,8 @@
         "dishVotes": {
           "호떡": 1
         }
-      }
+      },
+      "retriedIn": "1637r"
     },
     {
       "place": "중경삼림",
@@ -108,7 +109,8 @@
         },
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1637r"
     }
   ],
   "blocked": null,
