@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-04",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224504149738",
+      "program": "생생정보",
+      "title": "2TV 생생정보 천 년의 신비 품은 정읍 쌍화차거리 맛집 정읍 전통찻집 인사동 솔직 후기",
+      "place": "인사동",
+      "region": "전북 정읍시",
+      "dishes": [
+        "전통차"
+      ],
+      "corner": "떠나요~이야기로(路)",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224504149738",
+      "postedAt": "2026-12-04T07:39:27.000Z",
+      "dishVotes": {
+        "전통차": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224504159215",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ현지인 입맛 사로잡은 한식당 아르헨티나 떡볶이 맛집 미스터호 솔직 후기",
+      "place": "미스터호",
+      "region": "부산 강서구",
+      "dishes": [
+        "떡볶이"
+      ],
+      "corner": "어메이징 코리안",
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224504159215",
+      "postedAt": "2026-12-04T07:46:26.000Z",
+      "dishVotes": {
+        "떡볶이": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "인사동"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "미스터호",
+      "region": "부산 강서구",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "어메이징 코리안",
+        "episodeTitle": null,
+        "region": "부산 강서구",
+        "place": "미스터호",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224504159215",
+          "title": "2TV 생생정보 ㅣ현지인 입맛 사로잡은 한식당 아르헨티나 떡볶이 맛집 미스터호 솔직 후기",
+          "postedAt": "2026-12-04T07:46:26.000Z"
+        },
+        "dishHints": [
+          "떡볶이"
+        ],
+        "dishVotes": {
+          "떡볶이": 1
+        }
+      }
+    }
+  ],
+  "blocked": null,
+  "batch": "1656b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-04T07:57:59.557Z"
+}
