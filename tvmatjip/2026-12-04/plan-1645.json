@@ -209,7 +209,26 @@
   ],
   "blocked": null,
   "batch": "1645",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-04T07:56:45.293Z",
-  "preparedAt": "2026-12-04T07:56:45.293Z"
+  "preparedAt": "2026-12-04T07:56:45.293Z",
+  "publishedAt": "2026-12-04T08:06:39.328Z",
+  "result": {
+    "published": [
+      {
+        "id": "1645-1",
+        "name": "양평기절호떡",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-04/naver/1645-1.html",
+        "naverTitle": "생생정보 12월 4일 신(新)VJ특공대 경기 양평 맛집 양평기절호떡",
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1645-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
