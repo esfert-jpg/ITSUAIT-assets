@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-04",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "6시 내고향",
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 4,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1637r-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "스타밥집",
+        "episodeTitle": null,
+        "region": "경기 남양주시",
+        "place": "중경삼림",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224504142046",
+          "title": "2TV 생생정보ㅣ 중식마녀 이문정 셰프 단골 남양주 중경삼림 솔직 후기",
+          "postedAt": "2026-12-04T07:33:43.000Z"
+        },
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "중경삼림",
+        "url": null,
+        "address": null,
+        "category": "중국식",
+        "roadAddress": "경기도 남양주시 도농로17번길 7, 1층 (다산동)",
+        "jibunAddress": "경기도 남양주시 다산동 4045-31 1층",
+        "phone": "031-555-2225",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.60797089128769,
+          "lng": 127.15665886258839
+        },
+        "licenseDate": "2025-02-04",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 청킹마마 (서울특별시 종로구 우정국로2길 29 (관철동)) — 상호 불일치 (찾은 것: '청킹마마') | 2. 규슈 (null) — 상호 불일치 (찾은 것: '규슈') | 3. 리향 (서울특별시 서초구 서초중앙로 96 (서초동)) — 상호 불일치 (찾은 것: '리향') | 4. 올드상해 (서울 서초구 서초대로50길 66 성은빌딩 지하1층) — 상호 불일치 (찾은 것: '올드상해') | 5. 중경마라탕 강남2호점 (서울 강남구 강남대로78길 27 2층) — 상호 불일치 (찾은 것: '중경마라탕 강남2호점') | 6. 칭하이 (서울 서초구 효령로68길 88 진영빌딩) — 상호 불일치 (찾은 것: '칭하이') | 7. 로상해 (서울특별시 서초구 서초대로50길 66 성은빌딩) — 상호 불일치 (찾은 것: '로상해') | 8. 백경 (서울 서초구 서초대로48길 103 1층) — 상호 불일치 (찾은 것: '백경') | 9. 바다아 (null) — 상호 불일치 (찾은 것: '바다아') | 10. 언더더스타즈 (서울특별시 서초구 서초중앙로 103 (서초동)) — 상호 불일치 (찾은 것: '언더더스타즈')) / 인허가 '중경삼림' + '남양주시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 732,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 733,
+          "fileId": "AgACAgUAAxUHaxJupOrPYQmpMgLlj9wDA0uF9gQAAjcUaxuhPplUHG3txf_pOzEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20221116_215/1668578894052OtK5J_JPEG/20221111_182552.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 734,
+          "fileId": "AgACAgUAAxUHaxJuo4Q6owqaGL_1J93-BXZ5VysAAjYUaxuhPplURPni7JVMbxwBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20250303045314_photo2_25fdbbc86c01.webp"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "원조뚝배기식당",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '원조뚝배기식당' + '태안군' / 띄어쓰기만 다른 동명 업소 포함 2건이라 자동 선택 안 함: 원조뚝배기식당생선구이점, 원조 뚝배기식당"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "영은이네 바나나",
+      "region": "전남광주통합특별시 신안군",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "전남광주통합특별시 신안군",
+        "place": "영은이네 바나나",
+        "description": "먼저 충남 태안군에서는 지역 식당을 소개한다. 이번 방송에서 식당과 관련해 안내된 곳은 충남 태안군에 위치한 '원조뚝배기식당'이다. 서해안에 자리한 태안은 다양한 지역 먹거리를 만나볼 수 있는 곳이다. 이번 태안 편에서는 지역 식당을 찾아 음식과 관련된 이야기를 시청자들에게 전할 예정이다. 전남광주통합특별시 신안군에서는 열대과일인 바나나를 소개한다. 바나나와 관련해 방송에서 안내된 곳은 '영은이네 바나나'이다. 바나나는 따뜻한 기후에서 자라는 대표적인 열대과일로, 국내에서도 시설재배 등을 통해 생산되는 품목이다. 여러 개의 열매가 송이를 이루며 자라는 것이 특징이며 생과일뿐만 아니라 음료와 디저트 등 다양한 음식의 재료로 활용된다. 강원특별자치도 영월군에서는 김삿갓면에 자리한 예밀2리 마을을 소개한다. 마을과 관련해 안내된 곳은 '예밀2리 영농조합법인'이다. 영농조합법인은 농업인 등이 공동으로 농업 경영과 관련 사업을 추진하기 위해 설립하는 조직이다. 이번 영월 편에서는 예밀2리를 배경으로 농촌 마을에 관한 이야기를 전할 예정이다. 충남 태안의 지역 식당부터 신안에서 만나는 열대과일 바나나, 강원 영월의 농촌 마을까지 전국 각지의 먹거리와 농산물, 마을에 관한 자세한 이야기는 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293327",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      }
+    },
+    {
+      "place": "남대문명물호떡",
+      "region": "서울 중구",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "신(新)VJ특공대",
+        "episodeTitle": null,
+        "region": "서울 중구",
+        "place": "남대문명물호떡",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224504135260",
+          "title": "2TV 생생정보l 남대문시장 줄 서는 겨울 간식 맛집 남대문명물호떡 솔직 후기",
+          "postedAt": "2026-12-04T07:28:42.000Z"
+        },
+        "dishHints": [
+          "호떡"
+        ],
+        "dishVotes": {
+          "호떡": 1
+        }
+      }
+    }
+  ],
+  "blocked": null,
+  "batch": "1637r",
+  "status": "pending",
+  "publishAfter": "2026-12-04T07:41:24.983Z",
+  "preparedAt": "2026-12-04T07:41:24.983Z"
+}
