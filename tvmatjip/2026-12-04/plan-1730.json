@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-04",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=568999",
+    "airDate": "2026-12-04",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568999",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 맛불 작전, 아귀찜과 등갈비구이의 뜨거운 승부",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568998",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 인생분식, 추운 겨울 따뜻함을 전하는 칼국수",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568994",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 대반지, 빵집에서 마주한 특별한 정체는?",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568968",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 강원 영월 예밀2리 마을 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568967",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 신안 바나나 소개, 도초도에서 만나는 열대과일",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568964",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 충남 태안 식당 소개, 맛집 위치는?",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293440",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 안동 칼국수·아귀찜·등갈비구이 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 9,
+  "targets": 11,
+  "skipped": [
+    "예밀2리 영농조합법인",
+    "영은이네 바나나",
+    "원조뚝배기식당"
+  ],
+  "stores": [
+    {
+      "id": "1730-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": null,
+        "region": "서울 구로구",
+        "place": "등갈비랑 꼬들살이랑",
+        "description": "이번 방송은 해산물을 활용한 찜 요리와 육류를 활용한 구이 요리를 주제로 진행된다. 경기 수원시와 서울 구로구에 자리한 두 음식점을 찾아가 각각의 메뉴를 살펴볼 예정이다. 아귀찜을 소개하기 위해 방문하는 곳은 경기 수원시 권선구에 위치한 '감포생아귀'이다. 아귀를 주재료로 한 찜 요리가 이번 맛 대결의 한 축을 이룬다. 이에 맞서는 음식은 등갈비구이다. 서울 구로구에 위치한 '등갈비랑 꼬들살이랑'을 찾아가 등갈비를 활용한 구이 요리를 소개한다. 이번 '맛불 작전'에서는 아귀와 등갈비라는 서로 다른 식재료를 중심으로 두 음식의 특징을 살펴본다. 해산물 찜 요리와 고기구이라는 각기 다른 메뉴를 통해 맛 대결을 펼칠 예정이다. 경기 수원시와 서울 구로구를 배경으로 진행되는 이번 방송에서는 아귀찜과 등갈비구이를 선보이는 두 음식점의 모습을 함께 담아낸다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568999",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "등갈비랑 꼬들살이랑",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 구로구 개봉로20길 78 (개봉동)",
+        "jibunAddress": "서울특별시 구로구 개봉동 407-18",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.4932689816728,
+          "lng": 126.85868906431243
+        },
+        "licenseDate": "2011-10-11",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 구퉁이 교대점 (서울 서초구 서초대로50길 84-3 구퉁이 교대점) — 상호 불일치 (찾은 것: '구퉁이 교대점') | 2. 남부 3대갈비장인 (서울 서초구 효령로55길 22 그린빌오피스텔 103호) — 상호 불일치 (찾은 것: '남부 3대갈비장인') | 3. 왕코등갈비 (서울특별시 동대문구 한천로 202 (장안동)) — 상호 불일치 (찾은 것: '왕코등갈비') | 4. 신가네왕코등갈비 (서울특별시 동대문구 천호대로 67 (용두동,지상1층~지상2층)) — 상호 불일치 (찾은 것: '신가네왕코등갈비') | 5. 당산오돌 영등포본점 (서울특별시 영등포구 국회대로37길 6 (당산동4가)) — 상호 불일치 (찾은 것: '당산오돌 영등포본점') | 6. 교대갈비집 (서울 서초구 반포대로28길 91 대진빌딩 2층) — 상호 불일치 (찾은 것: '교대갈비집') | 7. 등갈비애꼬치다  (서울특별시 동작구 동작대로27가길 24(사당동)) — 상호 불일치 (찾은 것: '등갈비애꼬치다 ') | 8. 뜯갈비구의역점 (서울특별시 광진구 자양로22길 25 (구의동)) — 상호 불일치 (찾은 것: '뜯갈비구의역점') | 9. 고기꿉는하시무 (서울특별시 서초구 신반포로 165 (잠원동)) — 상호 불일치 (찾은 것: '고기꿉는하시무') | 10. 쪽당 방이점 (서울특별시 송파구 오금로13길 11 (방이동)) — 상호 불일치 (찾은 것: '쪽당 방이점')) / 인허가 '등갈비랑' + '구로구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 743,
+      "photoCandidates": [],
+      "photoAuto": 0
+    },
+    {
+      "id": "1730-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "인생분식",
+        "episodeTitle": null,
+        "region": "경북 안동시",
+        "place": "조광칼국수",
+        "description": "이번 방송의 주제는 '온기를 나누어 드립니다'이다. 겨울철을 맞아 칼국수 한 그릇을 소재로 음식에 담긴 온기와 정겨운 이야기를 전할 예정이다. 이날 방송에서 찾아가는 곳은 경북 안동시에 위치한 '조광칼국수'이다. 칼국수를 중심으로 펼쳐지는 이번 인생분식 이야기의 주인공이다. 이번 편에서는 일상에서 친숙하게 접할 수 있는 칼국수에 주목한다. 따뜻한 음식 한 그릇을 중심으로 안동의 칼국수집과 그곳에 담긴 이야기를 살펴볼 예정이다. 음식을 통해 삶의 이야기를 전하는 '인생분식'에서는 이번에도 먹거리와 함께 온기를 나누는 이야기를 담아낸다. 경북 안동시의 칼국수집을 배경으로 겨울철 따뜻한 한 끼를 소개한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568998",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "조광칼국수",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경상북도 안동시 영호6길 30 (옥야동)",
+        "jibunAddress": "경상북도 안동시 옥야동 323-12",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.561841168950615,
+          "lng": 128.72431543206557
+        },
+        "licenseDate": "2017-01-25",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '조광칼국수' + '안동시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 744,
+      "photoCandidates": [],
+      "photoAuto": 0
+    },
+    {
+      "id": "1730-3",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "대반지",
+        "episodeTitle": null,
+        "region": "전남광주 목포시",
+        "place": "더헤르또 본점",
+        "description": "이번 방송은 '빵집에서 OO이 왜 나와?'라는 주제로 진행된다. 목포와 대구에 위치한 두 곳의 빵집을 찾아가 익숙한 공간에서 펼쳐지는 색다른 이야기에 주목한다. 이날 방송에서 소개되는 첫 번째 장소는 전남광주 목포시에 위치한 '더헤르또 본점'이다. 빵집을 배경으로 펼쳐지는 이번 반전 이야기의 주요 취재 장소다. 또 다른 장소는 대구 북구에 자리한 '아침을기다리는빵'이다. 목포의 빵집에 이어 이번 방송에서 소개되는 곳으로, 빵집이라는 공간을 소재로 특별한 이야기를 전할 예정이다. 이번 편에서는 서로 다른 지역에 위치한 두 빵집을 중심으로 평소 빵집에서 접할 수 있는 모습과는 다른 반전 요소를 살펴본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568994",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "더헤르또 본점",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%8D%94%ED%97%A4%EB%A5%B4%EB%98%90-%EB%B3%B8%EC%A0%90-btmosngui4r4/",
+        "address": "전남광주 목포시 평화로 57 인헤르또",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "전남광주 목포시 평화로 57 인헤르또",
+        "jibunAddress": "전남광주 목포시 상동 1146-3",
+        "phone": "0612820063",
+        "safePhone": null,
+        "hours": {
+          "월": "08:00~22:00",
+          "화": "08:00~22:00",
+          "수": "08:00~22:00",
+          "목": "08:00~22:00",
+          "금": "08:00~22:00",
+          "토": "08:00~22:00",
+          "일": "08:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "아메리카노",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "카페라떼",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "바닐라라떼",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "아인슈페너",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "코코블루 스무디",
+            "price": 7500,
+            "maxPrice": null
+          },
+          {
+            "name": "딸기 요거트 스무디",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "모히또 에이드",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "얼그레이",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "캐모마일",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "키위주스",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "딸기라떼",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "레몬차",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "레몬에이드",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "바닐라 아이스크림",
+            "price": 3000,
+            "maxPrice": null
+          },
+          {
+            "name": "초코라떼",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "토마토주스",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "자몽에이드",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "자몽차",
+            "price": 6000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 34.7960738,
+          "lng": 126.4313891
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 전남 목포시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 745,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 746,
+          "fileId": "AgACAgUAAxUHaxJ9NfEzz31U0AxnhRIdOVoIAAH2AALIFGsboT6ZVCZrMCgH8dOfAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20260606_48/1780745839071HzCvg_JPEG/1000015121.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 747,
+          "fileId": "AgACAgUAAxUHaxJ9NRu3vM8vzQ4MvHCrKewGhVEAAsoUaxuhPplUh9-WgxGQi0MBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261013_109/1791865934571ze6iD_JPEG/1000019084.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 748,
+          "fileId": "AgACAgUAAxUHaxJ9Nfy07aAxEUtqUECltTjw7_EAAskUaxuhPplUa4813--IxS0BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220806_203/1659769129638VvVfy_JPEG/76CF24F1-C5E9-42BB-ADA6-B2DC46ABE0F0.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 749,
+          "fileId": "AgACAgUAAxUHaxJ9NjpDQyWUblt-2Og8QAkcnDwAAssUaxuhPplU_Jf-7IxWWa4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220806_11/1659764042578EjsiU_JPEG/4BA04064-07B3-44C4-B8DB-BF16A81EA6D7.jpeg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1730-4",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "대반지",
+        "episodeTitle": null,
+        "region": "대구 북구",
+        "place": "아침을기다리는빵",
+        "description": "이번 방송은 '빵집에서 OO이 왜 나와?'라는 주제로 진행된다. 목포와 대구에 위치한 두 곳의 빵집을 찾아가 익숙한 공간에서 펼쳐지는 색다른 이야기에 주목한다. 이날 방송에서 소개되는 첫 번째 장소는 전남광주 목포시에 위치한 '더헤르또 본점'이다. 빵집을 배경으로 펼쳐지는 이번 반전 이야기의 주요 취재 장소다. 또 다른 장소는 대구 북구에 자리한 '아침을기다리는빵'이다. 목포의 빵집에 이어 이번 방송에서 소개되는 곳으로, 빵집이라는 공간을 소재로 특별한 이야기를 전할 예정이다. 이번 편에서는 서로 다른 지역에 위치한 두 빵집을 중심으로 평소 빵집에서 접할 수 있는 모습과는 다른 반전 요소를 살펴본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568994",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "아침을기다리는빵",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%95%84%EC%B9%A8%EC%9D%84%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%8A%94%EB%B9%B5-8ec5aqyzpdz2/",
+        "address": "대구 북구 동천로24길 17",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "대구 북구 동천로24길 17",
+        "jibunAddress": "대구 북구 동천동 911-5",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "10:30~22:30",
+          "화": "10:30~22:30",
+          "수": "10:30~22:30",
+          "목": "10:30~22:30",
+          "금": "10:30~23:00",
+          "토": "08:00~23:00",
+          "일": "08:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "미니케익",
+            "price": 11500,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 35.9418172,
+          "lng": 128.5624212
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 대구 북구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 750,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 751,
+          "fileId": "AgACAgUAAxkDAAIC72sSfT0w1sY9QC_9sNapo4r68Sr2AALMFGsboT6ZVJ8uJvgF7QctAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20240616_218/1718523497452BU281_JPEG/20240216_183219.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1730-5",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "대반지",
+        "episodeTitle": "빵집에서 OO이 왜 나와?",
+        "region": "전남광주 목포시",
+        "place": "더헤르또 본점",
+        "description": "[대반지] 빵집에서 OO이 왜 나와? '대반지'에서는 빵집에서 만날 수 있는 예상 밖의 소재를 주제로 이야기를 펼친다. 이번 방송의 취재 장소는 전남광주 목포시에 위치한 '더헤르또 본점'과 대구 북구에 자리한 '아침을기다리는빵'이다. 두 빵집을 중심으로 일반적인 빵집의 모습과는 다른 특별한 이야기를 소개한다. 빵집에서 등장하는 의외의 소재가 무엇인지에 대한 구체적인 내용은 방송을 통해 공개될 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293440",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "더헤르또 본점",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%8D%94%ED%97%A4%EB%A5%B4%EB%98%90-%EB%B3%B8%EC%A0%90-btmosngui4r4/",
+        "address": "전남광주 목포시 평화로 57 인헤르또",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "전남광주 목포시 평화로 57 인헤르또",
+        "jibunAddress": "전남광주 목포시 상동 1146-3",
+        "phone": "0612820063",
+        "safePhone": null,
+        "hours": {
+          "월": "08:00~22:00",
+          "화": "08:00~22:00",
+          "수": "08:00~22:00",
+          "목": "08:00~22:00",
+          "금": "08:00~22:00",
+          "토": "08:00~22:00",
+          "일": "08:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "아메리카노",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "카페라떼",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "바닐라라떼",
+            "price": 5500,
+            "maxPrice": null
+          },
+          {
+            "name": "아인슈페너",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "코코블루 스무디",
+            "price": 7500,
+            "maxPrice": null
+          },
+          {
+            "name": "딸기 요거트 스무디",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "모히또 에이드",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "얼그레이",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "캐모마일",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "키위주스",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "딸기라떼",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "레몬차",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "레몬에이드",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "바닐라 아이스크림",
+            "price": 3000,
+            "maxPrice": null
+          },
+          {
+            "name": "초코라떼",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "토마토주스",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "자몽에이드",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "자몽차",
+            "price": 6000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 34.7960738,
+          "lng": 126.4313891
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 전남 목포시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 752,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 753,
+          "fileId": "AgACAgUAAxUHaxJ9NRu3vM8vzQ4MvHCrKewGhVEAAsoUaxuhPplUh9-WgxGQi0MBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261013_109/1791865934571ze6iD_JPEG/1000019084.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 754,
+          "fileId": "AgACAgUAAxUHaxJ9NfEzz31U0AxnhRIdOVoIAAH2AALIFGsboT6ZVCZrMCgH8dOfAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20260606_48/1780745839071HzCvg_JPEG/1000015121.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 755,
+          "fileId": "AgACAgUAAxUHaxJ9Nfy07aAxEUtqUECltTjw7_EAAskUaxuhPplUa4813--IxS0BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220806_203/1659769129638VvVfy_JPEG/76CF24F1-C5E9-42BB-ADA6-B2DC46ABE0F0.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 756,
+          "fileId": "AgACAgUAAxUHaxJ9RfpWVRcy7hME-gTXAmbDmEMAAs0UaxuhPplUi0UD6IcBkQ4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220705_179/1657007568005e2oRS_JPEG/A3B07150-2D13-4CB6-BF51-A3A164AFAD27.jpeg"
+        }
+      ],
+      "photoAuto": 4
+    },
+    {
+      "id": "1730-6",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "대반지",
+        "episodeTitle": "빵집에서 OO이 왜 나와?",
+        "region": "대구 북구",
+        "place": "아침을기다리는빵",
+        "description": "[대반지] 빵집에서 OO이 왜 나와? '대반지'에서는 빵집에서 만날 수 있는 예상 밖의 소재를 주제로 이야기를 펼친다. 이번 방송의 취재 장소는 전남광주 목포시에 위치한 '더헤르또 본점'과 대구 북구에 자리한 '아침을기다리는빵'이다. 두 빵집을 중심으로 일반적인 빵집의 모습과는 다른 특별한 이야기를 소개한다. 빵집에서 등장하는 의외의 소재가 무엇인지에 대한 구체적인 내용은 방송을 통해 공개될 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293440",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "아침을기다리는빵",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%95%84%EC%B9%A8%EC%9D%84%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%8A%94%EB%B9%B5-8ec5aqyzpdz2/",
+        "address": "대구 북구 동천로24길 17",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "대구 북구 동천로24길 17",
+        "jibunAddress": "대구 북구 동천동 911-5",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "10:30~22:30",
+          "화": "10:30~22:30",
+          "수": "10:30~22:30",
+          "목": "10:30~22:30",
+          "금": "10:30~23:00",
+          "토": "08:00~23:00",
+          "일": "08:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "미니케익",
+            "price": 11500,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 35.9418172,
+          "lng": 128.5624212
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 대구 북구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 757,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 758,
+          "fileId": "AgACAgUAAxkDAAIC72sSfT0w1sY9QC_9sNapo4r68Sr2AALMFGsboT6ZVJ8uJvgF7QctAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20240616_218/1718523497452BU281_JPEG/20240216_183219.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1730-7",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "인생분식",
+        "episodeTitle": "온기를 나누어 드립니다",
+        "region": "경북 안동시",
+        "place": "조광칼국수",
+        "description": "[인생분식] 온기를 나누어 드립니다 '인생분식'에서는 경북 안동시에 위치한 '조광칼국수'를 찾아간다. '온기를 나누어 드립니다'라는 주제로 칼국수 한 그릇에 담긴 이야기를 소개한다. 추운 겨울을 맞아 따뜻한 먹거리인 칼국수와 해당 음식점에 얽힌 인생 이야기를 조명할 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293440",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "조광칼국수",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경상북도 안동시 영호6길 30 (옥야동)",
+        "jibunAddress": "경상북도 안동시 옥야동 323-12",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.561841168950615,
+          "lng": 128.72431543206557
+        },
+        "licenseDate": "2017-01-25",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '조광칼국수' + '안동시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 759,
+      "photoCandidates": [],
+      "photoAuto": 0
+    },
+    {
+      "id": "1730-8",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": "아귀찜 vs 등갈비구이",
+        "region": "서울 구로구",
+        "place": "등갈비랑 꼬들살이랑",
+        "description": "[맛불 작전] 아귀찜 vs 등갈비구이 '맛불 작전'에서는 아귀찜과 등갈비구이를 주제로 두 음식점의 맛 대결을 선보인다. 아귀찜 맛집으로 소개되는 곳은 경기 수원시 권선구에 위치한 '감포생아귀'이다. 이에 맞서는 등갈비구이 맛집은 서울 구로구에 자리한 '등갈비랑 꼬들살이랑'이다. 해산물을 활용한 아귀찜과 육류를 활용한 등갈비구이라는 서로 다른 메뉴를 중심으로 각 음식점의 요리와 특징을 소개할 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293440",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      },
+      "store": {
+        "name": "등갈비랑 꼬들살이랑",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 구로구 개봉로20길 78 (개봉동)",
+        "jibunAddress": "서울특별시 구로구 개봉동 407-18",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.4932689816728,
+          "lng": 126.85868906431243
+        },
+        "licenseDate": "2011-10-11",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 구퉁이 교대점 (서울 서초구 서초대로50길 84-3 구퉁이 교대점) — 상호 불일치 (찾은 것: '구퉁이 교대점') | 2. 남부 3대갈비장인 (서울 서초구 효령로55길 22 그린빌오피스텔 103호) — 상호 불일치 (찾은 것: '남부 3대갈비장인') | 3. 왕코등갈비 (서울특별시 동대문구 한천로 202 (장안동)) — 상호 불일치 (찾은 것: '왕코등갈비') | 4. 신가네왕코등갈비 (서울특별시 동대문구 천호대로 67 (용두동,지상1층~지상2층)) — 상호 불일치 (찾은 것: '신가네왕코등갈비') | 5. 당산오돌 영등포본점 (서울특별시 영등포구 국회대로37길 6 (당산동4가)) — 상호 불일치 (찾은 것: '당산오돌 영등포본점') | 6. 교대갈비집 (서울 서초구 반포대로28길 91 대진빌딩 2층) — 상호 불일치 (찾은 것: '교대갈비집') | 7. 등갈비애꼬치다  (서울특별시 동작구 동작대로27가길 24(사당동)) — 상호 불일치 (찾은 것: '등갈비애꼬치다 ') | 8. 뜯갈비구의역점 (서울특별시 광진구 자양로22길 25 (구의동)) — 상호 불일치 (찾은 것: '뜯갈비구의역점') | 9. 고기꿉는하시무 (서울특별시 서초구 신반포로 165 (잠원동)) — 상호 불일치 (찾은 것: '고기꿉는하시무') | 10. 쪽당 방이점 (서울특별시 송파구 오금로13길 11 (방이동)) — 상호 불일치 (찾은 것: '쪽당 방이점')) / 인허가 '등갈비랑' + '구로구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 760,
+      "photoCandidates": [],
+      "photoAuto": 0
+    }
+  ],
+  "held": [
+    {
+      "place": "감포생아귀",
+      "region": "경기 수원시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '생아귀' + '수원시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "감포생아귀",
+      "region": "경기 수원시",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": null,
+        "region": "경기 수원시",
+        "place": "감포생아귀",
+        "description": "이번 방송은 해산물을 활용한 찜 요리와 육류를 활용한 구이 요리를 주제로 진행된다. 경기 수원시와 서울 구로구에 자리한 두 음식점을 찾아가 각각의 메뉴를 살펴볼 예정이다. 아귀찜을 소개하기 위해 방문하는 곳은 경기 수원시 권선구에 위치한 '감포생아귀'이다. 아귀를 주재료로 한 찜 요리가 이번 맛 대결의 한 축을 이룬다. 이에 맞서는 음식은 등갈비구이다. 서울 구로구에 위치한 '등갈비랑 꼬들살이랑'을 찾아가 등갈비를 활용한 구이 요리를 소개한다. 이번 '맛불 작전'에서는 아귀와 등갈비라는 서로 다른 식재료를 중심으로 두 음식의 특징을 살펴본다. 해산물 찜 요리와 고기구이라는 각기 다른 메뉴를 통해 맛 대결을 펼칠 예정이다. 경기 수원시와 서울 구로구를 배경으로 진행되는 이번 방송에서는 아귀찜과 등갈비구이를 선보이는 두 음식점의 모습을 함께 담아낸다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568999",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      }
+    },
+    {
+      "place": "온기를 나누어 드립니다",
+      "region": "경북 안동시",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 응답 504",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-04",
+        "episode": null,
+        "corner": "인생분식",
+        "episodeTitle": null,
+        "region": "경북 안동시",
+        "place": "온기를 나누어 드립니다",
+        "description": "이번 방송의 주제는 '온기를 나누어 드립니다'이다. 겨울철을 맞아 칼국수 한 그릇을 소재로 음식에 담긴 온기와 정겨운 이야기를 전할 예정이다. 이날 방송에서 찾아가는 곳은 경북 안동시에 위치한 '조광칼국수'이다. 칼국수를 중심으로 펼쳐지는 이번 인생분식 이야기의 주인공이다. 이번 편에서는 일상에서 친숙하게 접할 수 있는 칼국수에 주목한다. 따뜻한 음식 한 그릇을 중심으로 안동의 칼국수집과 그곳에 담긴 이야기를 살펴볼 예정이다. 음식을 통해 삶의 이야기를 전하는 '인생분식'에서는 이번에도 먹거리와 함께 온기를 나누는 이야기를 담아낸다. 경북 안동시의 칼국수집을 배경으로 겨울철 따뜻한 한 끼를 소개한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568998",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {}
+      }
+    }
+  ],
+  "blocked": null,
+  "batch": "1730",
+  "status": "pending",
+  "publishAfter": "2026-12-04T08:44:08.060Z",
+  "preparedAt": "2026-12-04T08:44:08.060Z"
+}
