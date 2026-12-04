@@ -54,7 +54,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1637r"
     },
     {
       "place": "영은이네 바나나",
@@ -74,7 +75,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1637r"
     }
   ],
   "blocked": null,
