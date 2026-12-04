@@ -754,7 +754,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1744r"
     },
     {
       "place": "온기를 나누어 드립니다",
@@ -774,7 +775,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1744r"
     }
   ],
   "blocked": null,
