@@ -781,7 +781,110 @@
   ],
   "blocked": null,
   "batch": "1730",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-04T08:44:08.060Z",
-  "preparedAt": "2026-12-04T08:44:08.060Z"
+  "preparedAt": "2026-12-04T08:44:08.060Z",
+  "publishedAt": "2026-12-04T08:56:19.001Z",
+  "result": {
+    "published": [
+      {
+        "id": "1730-1",
+        "name": "등갈비랑 꼬들살이랑",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_02062336938.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-04/naver/1730-1.html",
+        "naverTitle": "생방송 투데이 12월 4일 맛불 작전 서울 구로 개봉동 맛집 등갈비랑 꼬들살이랑",
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-1-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-2",
+        "name": "조광칼국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_042475009.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-04/naver/1730-2.html",
+        "naverTitle": "생방송 투데이 12월 4일 인생분식 경북 안동 옥야동 맛집 조광칼국수",
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-2-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-3",
+        "name": "더헤르또 본점",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_0174342452.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-04/naver/1730-3.html",
+        "naverTitle": "생방송 투데이 12월 4일 대반지 전남 목포 상동 맛집 더헤르또 본점",
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-3-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-4",
+        "name": "아침을기다리는빵",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_0776484377.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-04/naver/1730-4.html",
+        "naverTitle": "생방송 투데이 12월 4일 대반지 대구 북구 동천동 맛집 아침을기다리는빵",
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-4-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-5",
+        "name": "더헤르또 본점",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_0174342452.html",
+        "skipped": true,
+        "naverUrl": null,
+        "naverTitle": null,
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-5-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-6",
+        "name": "아침을기다리는빵",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_0776484377.html",
+        "skipped": true,
+        "naverUrl": null,
+        "naverTitle": null,
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-6-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-7",
+        "name": "조광칼국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_042475009.html",
+        "skipped": true,
+        "naverUrl": null,
+        "naverTitle": null,
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-7-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-8",
+        "name": "등갈비랑 꼬들살이랑",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-4_02062336938.html",
+        "skipped": true,
+        "naverUrl": null,
+        "naverTitle": null,
+        "dish": null,
+        "card": "tvmatjip/2026-12-04/photos/1730-8-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
