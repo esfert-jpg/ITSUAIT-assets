@@ -109,7 +109,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1658r"
     },
     {
       "place": "남대문명물호떡",
@@ -138,7 +139,8 @@
         "dishVotes": {
           "호떡": 1
         }
-      }
+      },
+      "retriedIn": "1658r"
     }
   ],
   "blocked": null,
