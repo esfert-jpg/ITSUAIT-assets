@@ -161,7 +161,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1658r"
     },
     {
       "place": "정읍쌍화차거리",
@@ -181,7 +182,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1658r"
     },
     {
       "place": "전통찻집 인사동",
@@ -201,7 +203,8 @@
         "signal": null,
         "dishHints": [],
         "dishVotes": {}
-      }
+      },
+      "retriedIn": "1658r"
     }
   ],
   "blocked": null,
