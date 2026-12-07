@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-07",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "보타니크 플라워",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '플라워' + '강남구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745r",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-07T08:46:28.088Z"
+}
