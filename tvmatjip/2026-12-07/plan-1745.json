@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1181086",
+    "airDate": "2026-12-07",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1181086",
+      "program": "생생정보",
+      "title": "칼칼한 동태탕에 매콤한 병어조림…밥 두 공기 뚝딱하는 오늘 ‘생생정보’ 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 0,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-07T08:45:43.870Z"
+}
