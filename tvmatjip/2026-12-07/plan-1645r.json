@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-07",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "정원낚시",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '원낚시' + '태안군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "보타니크 플라워",
+      "region": "서울 강남구",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "보타니크 플라워",
+        "description": "이번 방송에서 김요한은 크리스마스트리 설치 아르바이트에 나선다. 서울 강남구에 위치한 설치 업체 '보타니크 플라워'와 함께 경기 성남시 분당구에 자리한 '성남아트센터'에서 크리스마스트리 설치 작업을 진행한다. 아르바이트에 이어 성남의 전통시장과 먹거리도 소개한다. 경기 성남시 중원구에 위치한 '모란시장 백년기름특화거리'를 찾아가 기름시장의 모습을 살펴볼 예정이다. 기름특화거리에서는 '대성기름집'이 소개된다. 같은 성남시 중원구에 자리한 '수현이네국수집'도 이번 방송의 취재 장소에 포함됐다. 전통시장을 배경으로 성남의 먹거리 이야기를 전할 예정이다. 한옥카페도 이번 성남 나들이의 방문 장소로 등장한다. 경기 성남시 수정구에 위치한 '새소리물소리'를 찾아가 한옥카페의 모습을 소개한다. 이번 방송에서는 크리스마스를 앞두고 진행되는 트리 설치 아르바이트부터 전통시장과 국수집, 한옥카페까지 성남의 다양한 장소를 둘러본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    }
+  ],
+  "blocked": null,
+  "batch": "1645r",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-07T07:47:32.986Z"
+}
