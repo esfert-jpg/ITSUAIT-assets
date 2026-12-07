@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-07",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295390",
+    "airDate": "2026-12-07",
+    "episode": 2660
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295390",
+      "program": "생생정보",
+      "title": "'생생정보' 아기를 구한 영웅들과 태안 바다 위에서 행복을 낚는 부부",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295388",
+      "program": "생생정보",
+      "title": "'생생정보' 전 배구 선수 김요한과 함께하는 경기 성남 가볼 만한 곳 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295387",
+      "program": "생생정보",
+      "title": "'생생정보' 공주 동태탕·목포 병어조림 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 0,
+  "skipped": [
+    "정원낚시",
+    "보타니크 플라워",
+    "성남아트센터",
+    "모란시장 백년기름특화거리",
+    "대성기름집",
+    "수현이네국수집",
+    "새소리물소리",
+    "곰선생동태씨",
+    "하당일번지"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-07T09:45:55.799Z"
+}
