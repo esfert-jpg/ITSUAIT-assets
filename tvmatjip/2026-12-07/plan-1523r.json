@@ -192,7 +192,26 @@
   ],
   "blocked": null,
   "batch": "1523r",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-07T06:26:43.496Z",
-  "preparedAt": "2026-12-07T06:26:43.496Z"
+  "preparedAt": "2026-12-07T06:26:43.496Z",
+  "publishedAt": "2026-12-07T06:27:28.904Z",
+  "result": {
+    "published": [
+      {
+        "id": "1523r-1",
+        "name": "하당일번지",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-7_01202839899.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-07/naver/1523r-1.html",
+        "naverTitle": "생생정보 12월 7일 맛집 맞수다 전남 목포 상동 병어조림 맛집 하당일번지 위치",
+        "dish": "병어조림",
+        "card": "tvmatjip/2026-12-07/photos/1523r-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
