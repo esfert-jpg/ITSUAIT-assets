@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-07",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=569429",
+    "airDate": "2026-12-07",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569429",
+      "program": "생생정보",
+      "title": "'생생정보' 바다 위에서 행복을 낚는 부부, 충남 태안 나나랜드",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569425",
+      "program": "생생정보",
+      "title": "'생생정보' 골든타임 히어로, 아기의 생명을 지켜낸 영웅들",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+      "program": "생생정보",
+      "title": "'생생정보' 김요한의 성남 나들이, 크리스마스트리 설치부터 모란시장까지",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569421",
+      "program": "생생정보",
+      "title": "'생생정보' 겨울 밥상 위 뜨거운 승부, 공주 동태탕 vs 목포 병어조림",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 9,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1515-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "경기 성남시",
+        "place": "새소리물소리",
+        "description": "이번 방송에서 김요한은 크리스마스트리 설치 아르바이트에 나선다. 서울 강남구에 위치한 설치 업체 '보타니크 플라워'와 함께 경기 성남시 분당구에 자리한 '성남아트센터'에서 크리스마스트리 설치 작업을 진행한다. 아르바이트에 이어 성남의 전통시장과 먹거리도 소개한다. 경기 성남시 중원구에 위치한 '모란시장 백년기름특화거리'를 찾아가 기름시장의 모습을 살펴볼 예정이다. 기름특화거리에서는 '대성기름집'이 소개된다. 같은 성남시 중원구에 자리한 '수현이네국수집'도 이번 방송의 취재 장소에 포함됐다. 전통시장을 배경으로 성남의 먹거리 이야기를 전할 예정이다. 한옥카페도 이번 성남 나들이의 방문 장소로 등장한다. 경기 성남시 수정구에 위치한 '새소리물소리'를 찾아가 한옥카페의 모습을 소개한다. 이번 방송에서는 크리스마스를 앞두고 진행되는 트리 설치 아르바이트부터 전통시장과 국수집, 한옥카페까지 성남의 다양한 장소를 둘러본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "새소리 물소리",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%83%88%EC%86%8C%EB%A6%AC-%EB%AC%BC%EC%86%8C%EB%A6%AC-po985eigd9jn/",
+        "address": "경기도 성남시 수정구 오야남로38번길 10 (오야동)",
+        "category": "음식점 > 카페/디저트 > 차 전문점",
+        "roadAddress": "경기도 성남시 수정구 오야남로38번길 10 (오야동)",
+        "jibunAddress": "경기도 성남시 수정구 오야동 278",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "11:00~22:00",
+          "화": "11:00~22:00",
+          "수": "11:00~22:00",
+          "목": "11:00~22:00",
+          "금": "11:00~22:00",
+          "토": "11:00~22:00",
+          "일": "11:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "전통차",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "대추차",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "쌍화차",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "가배차",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "단팥죽",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "팥빙수",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "경단",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "꿀케이크",
+            "price": null,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.4544952954176,
+          "lng": 127.102042755262
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 성남시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 763,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 764,
+          "fileId": "AgACAgUAAxUHaxZQUxDraZh7XrHyfTTCI6qL63MAAmESaxvDD7BUdW_B3oOFB4EBAAMCAAN5AAM9BA",
+          "source": "http://image-logo.alba.kr/%2Fdata_image2%2Fcomlogo%2F202109%2F2021092411395237689_0_m.jpeg"
+        },
+        {
+          "no": 2,
+          "messageId": 765,
+          "fileId": "AgACAgUAAxUHaxZQVDcpX-EJG-aI0TkSa8-UuUkAAmQSaxvDD7BUPAFpqXl_4lcBAAMCAAN3AAM9BA",
+          "source": "http://image-logo.alba.kr/%2Fdata_image2%2Fcomlogo%2F201902%2F2019020611083929620_0.jpeg"
+        },
+        {
+          "no": 3,
+          "messageId": 766,
+          "fileId": "AgACAgUAAxUHaxZQVKyQHzKEKsz9Fba_L9rnEv8AAmMSaxvDD7BUIEm1uWqAxeoBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAyMDJfMjMz/MDAxNzY5OTk0MjIxNDMy.9psYPefX1PGEiEirS5am7M1bV08wLcdPQzdYSeEYbPwg.Hv5E3o9oRR7647v2g68MJcJzF6Ac5ctv7xJ4sLEYn4Ug.JPEG/2C86DBF9-8F9C-44D5-A622-51BA98C21FDB.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 767,
+          "fileId": "AgACAgUAAxUHaxZQVPhymETMgJnzCVCLmgr-xa0AAmISaxvDD7BUQlBewWMgokIBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTExMjJfMTk0/MDAxNzYzNzc4MjM5NjEx.BSR2mi1Aj7YQGHFZYlYlGjrVU0rAH6DuII1uxjJT2kkg.B0M8uIAuu8SmdARpcxHcQDLWaXj6t-8EscsSY4w0C5Qg.JPEG/E7DD878A-32D9-47A6-AC11-686942F78506.jpg"
+        }
+      ],
+      "photoAuto": 3
+    },
+    {
+      "id": "1515-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "맛집 맞수다",
+        "episodeTitle": null,
+        "region": "충남 공주시",
+        "place": "곰선생동태씨",
+        "description": "이번 방송은 충남 공주시와 목포시에 위치한 음식점을 찾아가 생선을 주재료로 활용한 두 가지 요리를 선보이는 내용으로 진행된다. 먼저 동태탕을 소개하기 위해 찾아가는 곳은 충남 공주시에 위치한 '곰선생동태씨'이다. 동태를 주재료로 한 국물 요리인 동태탕이 이번 맛 대결의 첫 번째 메뉴로 등장한다. 이에 맞서는 음식은 병어조림이다. 전남광주통합특별시 목포시에 자리한 '하당일번지'를 찾아가 병어를 활용한 조림 요리를 소개할 예정이다. 이번 편에서는 동태와 병어라는 서로 다른 식재료에 주목한다. 국물 요리인 동태탕과 조림 요리인 병어조림을 중심으로 각각의 음식점에서 선보이는 겨울 밥상의 모습을 살펴본다. 두 음식점의 대표 요리를 비교하는 '맛집 맞수다'에서 이번에는 생선을 활용한 탕과 조림이 맛 대결의 주인공으로 등장한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569421",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "곰선생동태씨",
+        "url": "https://www.daangn.com/kr/local-profile/%EA%B3%B0%EC%84%A0%EC%83%9D%EB%8F%99%ED%83%9C%EC%94%A8-qtfpwvyk3j5h/",
+        "address": "충청남도 공주시 무령로 466-3 (신관동)",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "충청남도 공주시 무령로 466-3 (신관동)",
+        "jibunAddress": "충청남도 공주시 신관동 44",
+        "phone": "050425428170",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "동태탕2~3인",
+            "price": 26000,
+            "maxPrice": null
+          },
+          {
+            "name": "동태탕3~4인",
+            "price": 37000,
+            "maxPrice": null
+          },
+          {
+            "name": "아구찜 큰소",
+            "price": 49000,
+            "maxPrice": null
+          },
+          {
+            "name": "수제메밀막국수",
+            "price": 7000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4673703758408,
+          "lng": 127.143256673759
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 충남 공주시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 768,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 769,
+          "fileId": "AgACAgUAAxUHaxZQXooAAUbESYzuTOXD2dSyCRRVAAJlEmsbww-wVEggYfgTRUyEAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20211231_267/1640882775912nFWDH_JPEG/1640882255055.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 770,
+          "fileId": "AgACAgUAAxUHaxZQXn3rdgU6yosAAWnNY6gE2akmAAJmEmsbww-wVM_Yse57LEYeAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20211231_39/1640882757737IQsTS_JPEG/1640882396101.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 771,
+          "fileId": "AgACAgUAAxUHaxZQX9qGHor53mc-g3w8iaL0PfkAAmgSaxvDD7BURE9LNs1yQ6sBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20241021_3/1729464643593Pg7UW_JPEG/IMG_0043.JPG"
+        },
+        {
+          "no": 4,
+          "messageId": 772,
+          "fileId": "AgACAgUAAxUHaxZQX8mdJXc4uaWP27h98x9v7IIAAmcSaxvDD7BUfGE1PMIuldABAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20221013025508825_photo_597b5d8e3c8d.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [],
+  "excluded": [
+    {
+      "place": "성남아트센터",
+      "region": "경기 성남시",
+      "name": "성남아트센터",
+      "category": "시설 > 문화시설 > 공연장"
+    }
+  ],
+  "failed": [],
+  "retry": [
+    {
+      "place": "정원낚시",
+      "region": "충남 태안군",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "나나랜드",
+        "episodeTitle": null,
+        "region": "충남 태안군",
+        "place": "정원낚시",
+        "description": "이번 방송은 충남 태안군을 배경으로 바다와 함께하는 부부의 삶을 살펴보는 내용으로 진행된다. 바다와 낚시를 소재로 부부가 살아가는 모습을 담아낼 예정이다. 이날 방송의 주인공은 김영진 씨와 전채원 씨 부부다. 두 사람은 이번 편의 나나인으로 등장해 바다를 배경으로 자신들의 일상과 행복에 관한 이야기를 전한다. 이번 방송에서 소개되는 곳은 충남 태안군에 위치한 '정원낚시'이다. 바다 위에서 행복을 낚는 부부의 이야기를 담아내는 주요 취재 장소다. 이번 편에서는 바다라는 공간과 낚시를 중심으로 김영진 씨와 전채원 씨 부부의 모습을 살펴볼 예정이다. 저마다의 방식으로 행복을 찾아가는 사람들의 이야기를 소개하는 '나나랜드'에서 이번에는 바다와 함께 살아가는 부부에게 주목한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569429",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    },
+    {
+      "place": "보타니크 플라워",
+      "region": "서울 강남구",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "보타니크 플라워",
+        "description": "이번 방송에서 김요한은 크리스마스트리 설치 아르바이트에 나선다. 서울 강남구에 위치한 설치 업체 '보타니크 플라워'와 함께 경기 성남시 분당구에 자리한 '성남아트센터'에서 크리스마스트리 설치 작업을 진행한다. 아르바이트에 이어 성남의 전통시장과 먹거리도 소개한다. 경기 성남시 중원구에 위치한 '모란시장 백년기름특화거리'를 찾아가 기름시장의 모습을 살펴볼 예정이다. 기름특화거리에서는 '대성기름집'이 소개된다. 같은 성남시 중원구에 자리한 '수현이네국수집'도 이번 방송의 취재 장소에 포함됐다. 전통시장을 배경으로 성남의 먹거리 이야기를 전할 예정이다. 한옥카페도 이번 성남 나들이의 방문 장소로 등장한다. 경기 성남시 수정구에 위치한 '새소리물소리'를 찾아가 한옥카페의 모습을 소개한다. 이번 방송에서는 크리스마스를 앞두고 진행되는 트리 설치 아르바이트부터 전통시장과 국수집, 한옥카페까지 성남의 다양한 장소를 둘러본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    },
+    {
+      "place": "모란시장 백년기름특화거리",
+      "region": "경기 성남시",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "경기 성남시",
+        "place": "모란시장 백년기름특화거리",
+        "description": "이번 방송에서 김요한은 크리스마스트리 설치 아르바이트에 나선다. 서울 강남구에 위치한 설치 업체 '보타니크 플라워'와 함께 경기 성남시 분당구에 자리한 '성남아트센터'에서 크리스마스트리 설치 작업을 진행한다. 아르바이트에 이어 성남의 전통시장과 먹거리도 소개한다. 경기 성남시 중원구에 위치한 '모란시장 백년기름특화거리'를 찾아가 기름시장의 모습을 살펴볼 예정이다. 기름특화거리에서는 '대성기름집'이 소개된다. 같은 성남시 중원구에 자리한 '수현이네국수집'도 이번 방송의 취재 장소에 포함됐다. 전통시장을 배경으로 성남의 먹거리 이야기를 전할 예정이다. 한옥카페도 이번 성남 나들이의 방문 장소로 등장한다. 경기 성남시 수정구에 위치한 '새소리물소리'를 찾아가 한옥카페의 모습을 소개한다. 이번 방송에서는 크리스마스를 앞두고 진행되는 트리 설치 아르바이트부터 전통시장과 국수집, 한옥카페까지 성남의 다양한 장소를 둘러본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    },
+    {
+      "place": "대성기름집",
+      "region": "경기 성남시",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "경기 성남시",
+        "place": "대성기름집",
+        "description": "이번 방송에서 김요한은 크리스마스트리 설치 아르바이트에 나선다. 서울 강남구에 위치한 설치 업체 '보타니크 플라워'와 함께 경기 성남시 분당구에 자리한 '성남아트센터'에서 크리스마스트리 설치 작업을 진행한다. 아르바이트에 이어 성남의 전통시장과 먹거리도 소개한다. 경기 성남시 중원구에 위치한 '모란시장 백년기름특화거리'를 찾아가 기름시장의 모습을 살펴볼 예정이다. 기름특화거리에서는 '대성기름집'이 소개된다. 같은 성남시 중원구에 자리한 '수현이네국수집'도 이번 방송의 취재 장소에 포함됐다. 전통시장을 배경으로 성남의 먹거리 이야기를 전할 예정이다. 한옥카페도 이번 성남 나들이의 방문 장소로 등장한다. 경기 성남시 수정구에 위치한 '새소리물소리'를 찾아가 한옥카페의 모습을 소개한다. 이번 방송에서는 크리스마스를 앞두고 진행되는 트리 설치 아르바이트부터 전통시장과 국수집, 한옥카페까지 성남의 다양한 장소를 둘러본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    },
+    {
+      "place": "수현이네국수집",
+      "region": "경기 성남시",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "경기 성남시",
+        "place": "수현이네국수집",
+        "description": "이번 방송에서 김요한은 크리스마스트리 설치 아르바이트에 나선다. 서울 강남구에 위치한 설치 업체 '보타니크 플라워'와 함께 경기 성남시 분당구에 자리한 '성남아트센터'에서 크리스마스트리 설치 작업을 진행한다. 아르바이트에 이어 성남의 전통시장과 먹거리도 소개한다. 경기 성남시 중원구에 위치한 '모란시장 백년기름특화거리'를 찾아가 기름시장의 모습을 살펴볼 예정이다. 기름특화거리에서는 '대성기름집'이 소개된다. 같은 성남시 중원구에 자리한 '수현이네국수집'도 이번 방송의 취재 장소에 포함됐다. 전통시장을 배경으로 성남의 먹거리 이야기를 전할 예정이다. 한옥카페도 이번 성남 나들이의 방문 장소로 등장한다. 경기 성남시 수정구에 위치한 '새소리물소리'를 찾아가 한옥카페의 모습을 소개한다. 이번 방송에서는 크리스마스를 앞두고 진행되는 트리 설치 아르바이트부터 전통시장과 국수집, 한옥카페까지 성남의 다양한 장소를 둘러본다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569422",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    },
+    {
+      "place": "하당일번지",
+      "region": "전남광주통합특별시 목포시",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-07",
+        "episode": null,
+        "corner": "맛집 맞수다",
+        "episodeTitle": null,
+        "region": "전남광주통합특별시 목포시",
+        "place": "하당일번지",
+        "description": "이번 방송은 충남 공주시와 목포시에 위치한 음식점을 찾아가 생선을 주재료로 활용한 두 가지 요리를 선보이는 내용으로 진행된다. 먼저 동태탕을 소개하기 위해 찾아가는 곳은 충남 공주시에 위치한 '곰선생동태씨'이다. 동태를 주재료로 한 국물 요리인 동태탕이 이번 맛 대결의 첫 번째 메뉴로 등장한다. 이에 맞서는 음식은 병어조림이다. 전남광주통합특별시 목포시에 자리한 '하당일번지'를 찾아가 병어를 활용한 조림 요리를 소개할 예정이다. 이번 편에서는 동태와 병어라는 서로 다른 식재료에 주목한다. 국물 요리인 동태탕과 조림 요리인 병어조림을 중심으로 각각의 음식점에서 선보이는 겨울 밥상의 모습을 살펴본다. 두 음식점의 대표 요리를 비교하는 '맛집 맞수다'에서 이번에는 생선을 활용한 탕과 조림이 맛 대결의 주인공으로 등장한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569421",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      }
+    }
+  ],
+  "blocked": null,
+  "batch": "1515",
+  "status": "pending",
+  "publishAfter": "2026-12-07T06:21:19.978Z",
+  "preparedAt": "2026-12-07T06:21:19.978Z"
+}
