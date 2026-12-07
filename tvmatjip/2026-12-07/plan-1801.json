@@ -57,7 +57,8 @@
         "dishHints": [],
         "dishVotes": {},
         "people": []
-      }
+      },
+      "retriedIn": "1802r"
     },
     {
       "place": "팜데이",
@@ -78,7 +79,8 @@
         "dishHints": [],
         "dishVotes": {},
         "people": []
-      }
+      },
+      "retriedIn": "1802r"
     },
     {
       "place": "탐다른 농장",
@@ -99,7 +101,8 @@
         "dishHints": [],
         "dishVotes": {},
         "people": []
-      }
+      },
+      "retriedIn": "1802r"
     }
   ],
   "blocked": null,
