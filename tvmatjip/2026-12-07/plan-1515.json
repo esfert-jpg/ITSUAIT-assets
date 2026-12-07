@@ -397,7 +397,38 @@
   ],
   "blocked": null,
   "batch": "1515",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-07T06:21:19.978Z",
-  "preparedAt": "2026-12-07T06:21:19.978Z"
+  "preparedAt": "2026-12-07T06:21:19.978Z",
+  "publishedAt": "2026-12-07T06:23:06.387Z",
+  "result": {
+    "published": [
+      {
+        "id": "1515-1",
+        "name": "새소리 물소리",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-7.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-07/naver/1515-1.html",
+        "naverTitle": "생생정보 12월 7일 해피 벌쓰데이 경기 성남 오야동 맛집 새소리 물소리 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-07/photos/1515-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1515-2",
+        "name": "곰선생동태씨",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-7_01518624632.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-07/naver/1515-2.html",
+        "naverTitle": "생생정보 12월 7일 맛집 맞수다 충남 공주 신관동 동태탕 맛집 곰선생동태씨 위치",
+        "dish": "동태탕",
+        "card": "tvmatjip/2026-12-07/photos/1515-2-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
