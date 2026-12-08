@@ -399,7 +399,50 @@
   "retry": [],
   "blocked": null,
   "batch": "1615",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-08T07:20:28.237Z",
-  "preparedAt": "2026-12-08T07:20:28.237Z"
+  "preparedAt": "2026-12-08T07:20:28.237Z",
+  "publishedAt": "2026-12-08T07:22:19.938Z",
+  "result": {
+    "published": [
+      {
+        "id": "1615-1",
+        "name": "시장국밥",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-8.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-08/naver/1615-1.html",
+        "naverTitle": "생생정보 12월 8일 음식 X-파일 서울 양천 신월동 국밥 맛집 시장국밥 위치",
+        "dish": "국밥",
+        "card": "tvmatjip/2026-12-08/photos/1615-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1615-2",
+        "name": "구일가든",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-8_01596049760.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-08/naver/1615-2.html",
+        "naverTitle": "생생정보 12월 8일 음식 X-파일 경기 광주 소머리국밥 맛집 구일가든 위치",
+        "dish": "소머리국밥",
+        "card": "tvmatjip/2026-12-08/photos/1615-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1615-3",
+        "name": "고매마루",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-8_0193849736.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-08/naver/1615-3.html",
+        "naverTitle": "생생정보 12월 8일 장사의 신 경기 용인 고매동 김치고등어조림 맛집 고매마루 위치",
+        "dish": "김치고등어조림",
+        "card": "tvmatjip/2026-12-08/photos/1615-3-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
