@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>네이버 원고 · itsuait</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2127;--sub:#6b7280;--line:#e3e6ea;--acc:#03c75a;--acc-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1f2226;--ink:#e8eaed;--sub:#9aa0a6;--line:#30343a;--acc:#1ec26b;--acc-ink:#0b1a10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:15px;color:var(--sub);font-weight:600;margin:4px 0 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.head b{font-size:14px;color:var(--sub)}
+.hint{font-size:12px;color:var(--sub);text-align:right}
+.btn{appearance:none;border:0;border-radius:10px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:14px;padding:8px 12px}
+.box{white-space:pre-wrap;word-break:break-all}
+#body p{margin:0}
+.title{font-size:18px;font-weight:700}
+figure{margin:0 0 12px}figure img{display:block;max-width:100%;border-radius:8px;margin-bottom:6px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+.steps{font-size:14px;color:var(--sub);margin:0;padding-left:18px}
+</style></head><body><main>
+<h1>네이버 블로그 원고 · itsuait</h1>
+<section><div class="head"><b>① 제목</b><button class="btn" data-copy="title">제목 복사</button></div><div class="box title" id="title">구글 나노 바나나 3 이미지 편집 기능과 사용법 정리</div></section>
+<section><div class="head"><b>② 사진</b><span class="hint">저장 → 공유 시트에서 '이미지 저장'. 또는 사진을 길게 눌러 '사진에 추가'</span></div><figure><img src="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-09/080059/blog-cover.png" alt="사진 1"><a class="btn ghost" data-img="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-09/080059/blog-cover.png" href="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-09/080059/blog-cover.png" download="itsuait-1">사진 1 저장</a></figure></section>
+<section><div class="head"><b>③ 본문 (태그 포함)</b><button class="btn" data-copy="body">본문 복사</button></div><div id="body"><p>구글이 개발한 최신 이미지 AI 모델 나노 바나나 3는 특정 이미지 요소만 정확하게 분리해 편집할 수 있어요. 배경이나 다른 부분은 유지하면서 원하는 객체만 수정하는 전문 편집 도구 기능을 갖췄어요.</p><p><br></p><p>▶ 나노 바나나 3 편집 기능의 특징</p><p>나노 바나나 3는 사진 속 객체를 정확하게 분리하는 능력이 전작보다 크게 향상됐어요. 사용자는 터치, 낙서, 또는 텍스트 지시만으로 편집 대상을 선택할 수 있어요.</p><p><br></p><p>이미지에서 배경, 객체, 텍스트를 각각 레이어로 나누어 각각 독립적으로 작업할 수 있으며, AI가 가려진 부분을 자동으로 채워 자연스러운 결과를 만들어줘요.</p><p><br></p><p>▶ 누구나 이용할 수 있는 편집 도구</p><p>나노 바나나 3는 만 18세 이상이라면 무료로 사용할 수 있어요. 무료 사용자는 한 번에 최대 4장의 이미지를 생성할 수 있지요.</p><p><br></p><p>프로와 울트라 구독자는 최대 10장까지 생성할 수 있고, 개발자들은 제미나이 API나 구글의 여러 플랫폼에서 이 기능을 활용할 수 있어요.</p><p><br></p><p>▶ 이미지 편집 방식과 활용 방법</p><p>이 모델에서는 원하는 객체를 탭하거나 간단한 낙서 또는 텍스트로 분리하고 개별적으로 색상이나 글꼴 스타일을 바꿀 수 있어요. 배경은 투명 처리해 스티커처럼 사용할 수도 있어요.</p><p><br></p><p>편집 과정에서 신스ID 워터마크와 C2PA 인증 정보를 이미지에 포함할 수 있으며, API 사용 시 SVG 출력으로 비파괴 편집이 가능해요.</p><p><br></p><p>▶ 나노 바나나 3의 성능과 제한점</p><p>이전 버전과 비교해 이미지 레이어 분리 능력과 SVG 생성 점수가 크게 올라갔어요. 최대 해상도도 8K까지 지원해 고품질 작업이 가능해졌어요.</p><p><br></p><p>하지만 색상과 글꼴 제어는 일부 경쟁 모델에 비해 부족한 부분이 있고, 스타일 변환 능력은 다소 줄어들었어요. 가격은 해상도별로 다르니 확인해야 해요.</p><p><br></p><p>출처: AI타임스, TechCrunch</p><p><br></p><p>👉 표와 원문 링크까지 정리한 글은 여기 있어요</p><p><a href="https://itsuait.blogspot.com/2026/12/3.html">https://itsuait.blogspot.com/2026/12/3.html</a></p><p><br></p><p>#구글 #Google #어도비 #Adobe #AI뉴스 #IT이슈</p></div></section>
+<section><ol class="steps"><li>네이버 블로그 글쓰기를 연다</li><li>제목 복사 → 제목 칸에 붙여넣기</li><li>사진 저장 → 사진첩에서 본문 맨 위에 첨부</li><li>본문 복사 → 사진 아래에 붙여넣기 (끝의 #태그는 발행할 때 태그로 자동 등록된다)</li><li>발행 또는 예약</li></ol></section>
+</main><div id="toast"></div>
+<script>
+const D={"title":"구글 나노 바나나 3 이미지 편집 기능과 사용법 정리","body":"구글이 개발한 최신 이미지 AI 모델 나노 바나나 3는 특정 이미지 요소만 정확하게 분리해 편집할 수 있어요. 배경이나 다른 부분은 유지하면서 원하는 객체만 수정하는 전문 편집 도구 기능을 갖췄어요.\n\n▶ 나노 바나나 3 편집 기능의 특징\n나노 바나나 3는 사진 속 객체를 정확하게 분리하는 능력이 전작보다 크게 향상됐어요. 사용자는 터치, 낙서, 또는 텍스트 지시만으로 편집 대상을 선택할 수 있어요.\n\n이미지에서 배경, 객체, 텍스트를 각각 레이어로 나누어 각각 독립적으로 작업할 수 있으며, AI가 가려진 부분을 자동으로 채워 자연스러운 결과를 만들어줘요.\n\n▶ 누구나 이용할 수 있는 편집 도구\n나노 바나나 3는 만 18세 이상이라면 무료로 사용할 수 있어요. 무료 사용자는 한 번에 최대 4장의 이미지를 생성할 수 있지요.\n\n프로와 울트라 구독자는 최대 10장까지 생성할 수 있고, 개발자들은 제미나이 API나 구글의 여러 플랫폼에서 이 기능을 활용할 수 있어요.\n\n▶ 이미지 편집 방식과 활용 방법\n이 모델에서는 원하는 객체를 탭하거나 간단한 낙서 또는 텍스트로 분리하고 개별적으로 색상이나 글꼴 스타일을 바꿀 수 있어요. 배경은 투명 처리해 스티커처럼 사용할 수도 있어요.\n\n편집 과정에서 신스ID 워터마크와 C2PA 인증 정보를 이미지에 포함할 수 있으며, API 사용 시 SVG 출력으로 비파괴 편집이 가능해요.\n\n▶ 나노 바나나 3의 성능과 제한점\n이전 버전과 비교해 이미지 레이어 분리 능력과 SVG 생성 점수가 크게 올라갔어요. 최대 해상도도 8K까지 지원해 고품질 작업이 가능해졌어요.\n\n하지만 색상과 글꼴 제어는 일부 경쟁 모델에 비해 부족한 부분이 있고, 스타일 변환 능력은 다소 줄어들었어요. 가격은 해상도별로 다르니 확인해야 해요.\n\n출처: AI타임스, TechCrunch\n\n👉 표와 원문 링크까지 정리한 글은 여기 있어요\nhttps://itsuait.blogspot.com/2026/12/3.html\n\n#구글 #Google #어도비 #Adobe #AI뉴스 #IT이슈"};
+const toast=(m)=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400)};
+function selectCopy(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();return ok}
+async function copyText(t,el){try{await navigator.clipboard.writeText(t);return true}catch(e){return selectCopy(el)}}
+async function copyRich(el,plain){try{if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);return true}}catch(e){}return selectCopy(el)}
+document.querySelectorAll('[data-copy]').forEach((b)=>b.addEventListener('click',async()=>{const k=b.dataset.copy;const el=document.getElementById(k);const ok=k==='body'?await copyRich(el,D.body):await copyText(D[k],el);toast(ok?({title:'제목',body:'본문'}[k])+' 복사됨':'복사 실패 — 길게 눌러 직접 복사하세요')}));
+// 사진 저장: 공유 시트 → '이미지 저장' 이 사진첩으로 간다. 사파리는 클릭 뒤 await 가 끼면 share 를 거부해서 미리 받아 둔다.
+// jpg·png 가 아니면(webp 등) 브라우저에서 jpg 로 바꾼다. 네이버가 webp 를 안 받는다 (2026-10-19 사용자 실측).
+// 화면의 <img> 와 PC 내려받기 링크도 바꾼 jpg 로 갈아 끼운다. 길게 눌러 '사진에 추가' 해도 jpg 가 들어간다. 변환이 안 되면 원본 그대로 둔다.
+const IMGS=new Map();
+const toJpg=(b)=>['image/jpeg','image/png'].includes(b.type)?Promise.resolve(b):createImageBitmap(b).then((bm)=>{const c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0);return new Promise((ok,no)=>c.toBlob((j)=>j?ok(j):no(new Error('toBlob')),'image/jpeg',0.92))}).catch(()=>b);
+document.querySelectorAll('[data-img]').forEach((a)=>{const u=a.dataset.img;fetch(u,{cache:'no-store'}).then((r)=>r.ok?r.blob():Promise.reject(r.status)).then(toJpg).then((b)=>{const ext=(b.type.split('/')[1]||'png').replace('jpeg','jpg');IMGS.set(u,new File([b],(a.getAttribute('download')||'photo')+'.'+ext,{type:b.type}));if(!u.endsWith('.'+ext)){const o=URL.createObjectURL(b);const img=a.parentElement.querySelector('img');if(img)img.src=o;a.href=o}}).catch(()=>{});
+a.addEventListener('click',(e)=>{const f=IMGS.get(u);if(f&&navigator.share&&navigator.canShare&&navigator.canShare({files:[f]})){e.preventDefault();navigator.share({files:[f]}).catch((err)=>{if(err&&err.name!=='AbortError')toast('공유 실패 — 사진을 길게 눌러 사진에 추가하세요')})}})});
+</script></body></html>
