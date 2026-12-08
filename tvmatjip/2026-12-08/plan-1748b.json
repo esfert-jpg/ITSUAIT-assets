@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-08",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224508745568",
+      "program": "생방송 투데이",
+      "title": "[생방송투데이 강서구 해물탕맛집] 생방송투데이 UDT 겨울에 맛볼수 있는 맛, 서울 강서구 등촌동 해물탕 맛집 위치어디?",
+      "place": "통큰해물탕",
+      "region": "서울 강서구",
+      "dishes": [
+        "해물탕",
+        "해물찜",
+        "칼국수 사리"
+      ],
+      "corner": "UDT 겨울에 맛볼 수 있는 맛",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224508745568",
+      "postedAt": "2026-12-08T08:30:00.000Z",
+      "dishVotes": {
+        "해물탕": 1,
+        "해물찜": 1,
+        "칼국수 사리": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1748b-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": "UDT 겨울에 맛볼 수 있는 맛",
+        "episodeTitle": null,
+        "region": "서울 강서구",
+        "place": "통큰해물탕",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "ohs016830",
+          "link": "https://blog.naver.com/ohs016830/224508745568",
+          "title": "[생방송투데이 강서구 해물탕맛집] 생방송투데이 UDT 겨울에 맛볼수 있는 맛, 서울 강서구 등촌동 해물탕 맛집 위치어디?",
+          "postedAt": "2026-12-08T08:30:00.000Z"
+        },
+        "dishHints": [
+          "해물탕",
+          "해물찜",
+          "칼국수 사리"
+        ],
+        "dishVotes": {
+          "해물탕": 1,
+          "해물찜": 1,
+          "칼국수 사리": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "통큰 해물탕",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 강서구 화곡로 416, 가양역 더스카이밸리5차 지식산업센터 2층 211~214호 (등촌동)",
+        "jibunAddress": "서울특별시 강서구 등촌동 628-9 가양역 더스카이밸리5차 지식산업센터 2층 211~214호",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.5600430975864,
+          "lng": 126.85547339913713
+        },
+        "licenseDate": "2021-08-25",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '해물탕' + '강서구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 806,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 807,
+          "fileId": "AgACAgUAAxUHaxfErScpvxzvtXFt0vc8cGpXUS8AAlQTaxvDD8BUCXwOJmoIYhIBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260630050808_photo4_02e486627851.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 808,
+          "fileId": "AgACAgUAAxUHaxfErSemtRWv0ArIV5OVkNmttDYAAlMTaxvDD8BUZYQ97EfDzusBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1785508006375037.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 809,
+          "fileId": "AgACAgUAAxUHaxfErUTdwSzEC4IpDt36WKp3WzAAAlUTaxvDD8BUlp_1YI0PlhcBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250604_23/17490147888604baP0_PNG/%C5%EB%C5%AB%C7%D8%B9%B0%C5%C1_201031%B3%EE%B6%F3%BF%EE%C5%E4%BF%E4%C0%CF.mp4_000033404.png"
+        },
+        {
+          "no": 4,
+          "messageId": 810,
+          "fileId": "AgACAgUAAxUHaxfErgphzg4G-kFcbRWL4JY0mMUAAlYTaxvDD8BUq0CaP2ItvZYBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240607_152/1717739224674h8OOp_JPEG/KakaoTalk_20240523_112905274.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1748b",
+  "status": "pending",
+  "publishAfter": "2026-12-08T08:49:50.827Z",
+  "preparedAt": "2026-12-08T08:49:50.827Z"
+}
