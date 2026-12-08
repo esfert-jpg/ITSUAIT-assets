@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=569692",
+    "airDate": "2026-12-08",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569692",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 고성 도라지·담양 쌀엿과 전통장·제주 해물라면, 맛집 위치는?",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569691",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 제주 한림 금능마을 체험·해물라면 소개, 맛집 위치는?",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569690",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 담양에서 만나는 전통의 맛, 쌀엿과 전통 장",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569682",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 경남 고성에서 만나는 도라지, 겨울철 식재료 소개",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 0,
+  "skipped": [
+    "고성백도라지 청어람농장",
+    "창평 고재구 전통쌀엿",
+    "고려전통식품 기순도 전통장",
+    "해녀슈퍼",
+    "해녀슈퍼",
+    "창평 고재구 전통쌀엿",
+    "고려전통식품 기순도 전통장",
+    "고성백도라지 청어람농장"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1500",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-08T06:01:02.384Z"
+}
