@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-08",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296469",
+    "airDate": "2026-12-08",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296469",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 고성 도라지·담양 쌀엿과 전통장·제주 해물라면, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 4,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1415-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "제주특별자치도 제주시",
+        "place": "해녀슈퍼",
+        "description": "먼저 경남 고성군에서는 도라지를 소개한다. 도라지와 관련해 방송에서 안내된 곳은 '고성백도라지 청어람농장'이다. 도라지는 뿌리를 주로 활용하는 여러해살이 식물로, 특유의 쌉싸름한 맛을 지니고 있다. 나물과 무침 등 반찬의 재료로 사용되며 차와 청 등으로도 활용된다. 전남광주통합특별시 담양군에서는 우리나라의 전통 먹거리인 쌀엿과 전통 장을 소개한다. 쌀엿과 관련해 안내된 곳은 '창평 고재구 전통쌀엿'이다. 쌀엿은 쌀과 엿기름을 활용해 만드는 전통 간식으로, 당화 과정을 거친 액체를 끓이고 졸여 만드는 것이 일반적이다. 전통 장과 관련해 소개되는 곳은 담양군에 위치한 '고려전통식품 기순도 전통장'이다. 된장과 간장, 고추장 등으로 대표되는 전통 장은 발효와 숙성 과정을 거치는 식품으로 국과 찌개, 무침, 조림 등 다양한 음식의 기본 양념으로 활용된다. 제주특별자치도 제주시에서는 한림 지역의 금능마을 체험과 해물라면을 소개한다. 두 가지 체험 및 먹거리와 관련해 방송에서 안내된 곳은 '해녀슈퍼'이다. 이번 제주 편에서는 금능마을을 배경으로 지역 체험에 관한 이야기를 전하며, 해산물을 활용한 먹거리인 해물라면도 함께 소개할 예정이다. 경남 고성의 도라지부터 담양의 전통쌀엿과 전통 장, 제주 금능마을의 체험과 해물라면까지 전국 각지의 특산물과 전통 식문화, 지역 여행에 관한 자세한 이야기는 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296469",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "해녀슈퍼",
+        "url": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EB%85%80%EC%8A%88%ED%8D%BC-fgyxostfpfni/",
+        "address": "제주 제주시 한림읍 금능7길 22 1층",
+        "category": "음식점 > 한식 > 일반 한식",
+        "roadAddress": "제주 제주시 한림읍 금능7길 22 1층",
+        "jibunAddress": "제주 제주시 한림읍 금능리 1494-3",
+        "phone": "050446482667",
+        "safePhone": null,
+        "hours": {
+          "월": "11:00~22:00",
+          "화": "11:00~22:00",
+          "수": null,
+          "목": "11:00~22:00",
+          "금": "11:00~22:00",
+          "토": "11:00~22:00",
+          "일": "11:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "수"
+        ],
+        "menu": [
+          {
+            "name": "뿔소라회",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "자숙뿔소라회",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "성게 한 접시",
+            "price": 35000,
+            "maxPrice": null
+          },
+          {
+            "name": "성게비빔밥",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "해물부추전",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "뿔소라 소세지 핫도그",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "뿔소라 쫄면",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "뿔소라 냉채",
+            "price": 20000,
+            "maxPrice": null
+          },
+          {
+            "name": "소(라)떡소(라)떡",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "감자튀김",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "황도",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "막걸리슬러시",
+            "price": 2000,
+            "maxPrice": null
+          },
+          {
+            "name": "생맥주",
+            "price": 5000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 33.3898601,
+          "lng": 126.2278029
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 제주 제주시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 781,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 782,
+          "fileId": "AgACAgUAAxUHaxeTV71qelnszwAB2g0NrcdvAs43AALcEmsbww_AVHwjzwABYx1TKgEAAwIAA3cAAz0E",
+          "source": "https://ldb-phinf.pstatic.net/20261027_207/1793099068831951lF_JPEG/1.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 783,
+          "fileId": "AgACAgUAAxUHaxeTV7YIWN5HE09e62Tkn6hbqeUAAt4SaxvDD8BU7CeLYRoPswgBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261027_268/1793099069043emTe0_JPEG/8.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 784,
+          "fileId": "AgACAgUAAxUHaxeTVxICW7ZVP2coyrrRndGDBigAAt8SaxvDD8BUGOzHxOWQJOABAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261027_162/17930990688425dvqz_JPEG/4.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 785,
+          "fileId": "AgACAgUAAxUHaxeTV8zqV6oBdFG0zBdYEE19BpYAAt0SaxvDD8BUjv8EcZRViqsBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261124_2/1795491662106r7mss_JPEG/IMG_6837.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "고성백도라지 청어람농장",
+      "region": "경남 고성군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '람농장' + '고성군' / 0건"
+    },
+    {
+      "place": "고려전통식품 기순도 전통장",
+      "region": "전남광주통합특별시 담양군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '전통장' + '담양군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "창평 고재구 전통쌀엿",
+      "region": "전남광주통합특별시 담양군",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "전남광주통합특별시 담양군",
+        "place": "창평 고재구 전통쌀엿",
+        "description": "먼저 경남 고성군에서는 도라지를 소개한다. 도라지와 관련해 방송에서 안내된 곳은 '고성백도라지 청어람농장'이다. 도라지는 뿌리를 주로 활용하는 여러해살이 식물로, 특유의 쌉싸름한 맛을 지니고 있다. 나물과 무침 등 반찬의 재료로 사용되며 차와 청 등으로도 활용된다. 전남광주통합특별시 담양군에서는 우리나라의 전통 먹거리인 쌀엿과 전통 장을 소개한다. 쌀엿과 관련해 안내된 곳은 '창평 고재구 전통쌀엿'이다. 쌀엿은 쌀과 엿기름을 활용해 만드는 전통 간식으로, 당화 과정을 거친 액체를 끓이고 졸여 만드는 것이 일반적이다. 전통 장과 관련해 소개되는 곳은 담양군에 위치한 '고려전통식품 기순도 전통장'이다. 된장과 간장, 고추장 등으로 대표되는 전통 장은 발효와 숙성 과정을 거치는 식품으로 국과 찌개, 무침, 조림 등 다양한 음식의 기본 양념으로 활용된다. 제주특별자치도 제주시에서는 한림 지역의 금능마을 체험과 해물라면을 소개한다. 두 가지 체험 및 먹거리와 관련해 방송에서 안내된 곳은 '해녀슈퍼'이다. 이번 제주 편에서는 금능마을을 배경으로 지역 체험에 관한 이야기를 전하며, 해산물을 활용한 먹거리인 해물라면도 함께 소개할 예정이다. 경남 고성의 도라지부터 담양의 전통쌀엿과 전통 장, 제주 금능마을의 체험과 해물라면까지 전국 각지의 특산물과 전통 식문화, 지역 여행에 관한 자세한 이야기는 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296469",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "tries": 1
+    }
+  ],
+  "blocked": null,
+  "batch": "1415",
+  "status": "pending",
+  "publishAfter": "2026-12-08T05:19:20.111Z",
+  "preparedAt": "2026-12-08T05:19:20.111Z"
+}
