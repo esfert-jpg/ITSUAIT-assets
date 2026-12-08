@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-08",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296552",
+    "airDate": "2026-12-08",
+    "episode": 2661
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296552",
+      "program": "생생정보",
+      "title": "'생생정보' 태안 해상낚시공원·선돌바위 가볼 만한 곳",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296545",
+      "program": "생생정보",
+      "title": "'생생정보' 피자설기·김치고등어조림·국밥 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 0,
+  "skipped": [
+    "백사장해수욕장",
+    "갈두천마을",
+    "선돌바위",
+    "안면 라암도 해상낚시공원",
+    "통개항 바닷길",
+    "사인웨이브",
+    "미래떡집",
+    "고매마루",
+    "시장국밥",
+    "구일가든",
+    "운암콩나물국밥"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-08T09:45:45.412Z"
+}
