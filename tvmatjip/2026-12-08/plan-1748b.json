@@ -132,7 +132,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1748b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-08T08:49:50.827Z",
-  "preparedAt": "2026-12-08T08:49:50.827Z"
+  "preparedAt": "2026-12-08T08:49:50.827Z",
+  "publishedAt": "2026-12-08T08:50:27.447Z",
+  "result": {
+    "published": [
+      {
+        "id": "1748b-1",
+        "name": "통큰 해물탕",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_965.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-08/naver/1748b-1.html",
+        "naverTitle": "생방송 투데이 UDT 겨울에 맛볼 수 있는 맛 서울 강서 등촌동 해물탕 해물찜 칼국수 사리 맛집 통큰 해물탕 위치",
+        "dish": "해물탕",
+        "card": "tvmatjip/2026-12-08/photos/1748b-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
