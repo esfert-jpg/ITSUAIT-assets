@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "창평 고재구 전통쌀엿",
+      "region": "전남광주통합특별시 담양군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '통쌀엿' + '담양군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1420r",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-08T05:21:23.262Z"
+}
