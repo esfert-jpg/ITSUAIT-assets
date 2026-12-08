@@ -212,7 +212,8 @@
         "dishVotes": {},
         "people": []
       },
-      "tries": 1
+      "tries": 1,
+      "retriedIn": "1420r"
     }
   ],
   "blocked": null,
