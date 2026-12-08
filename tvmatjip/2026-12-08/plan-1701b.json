@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-08",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이",
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224508744030",
+      "program": "생방송 투데이",
+      "title": "[생방송투데이 인천 방어회맛집] 생방송투데이 UDT 겨울에 맛볼수 있는 맛, 인천 부평구 방어회, 숙성모듬회 맛집 위치정보",
+      "place": "다해야",
+      "region": "인천 부평구",
+      "dishes": [
+        "방어회",
+        "숙성모듬회"
+      ],
+      "corner": "UDT 겨울에 맛볼 수 있는 맛",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224508744030",
+      "postedAt": "2026-12-08T07:46:23.000Z",
+      "dishVotes": {
+        "방어회": 1,
+        "숙성모듬회": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224508747386",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ힘쓰니까 청춘이다 간판 설치 전문가 고양 사인웨이브 후기",
+      "place": "사인웨이브",
+      "region": "경기 고양시",
+      "dishes": [],
+      "corner": "힘쓰니까 청춘이다",
+      "people": [
+        "청춘 간판 설치 전문가"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224508747386",
+      "postedAt": "2026-12-08T07:49:02.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "사인웨이브"
+  ],
+  "stores": [
+    {
+      "id": "1701b-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": "UDT 겨울에 맛볼 수 있는 맛",
+        "episodeTitle": null,
+        "region": "인천 부평구",
+        "place": "다해야",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "ohs016830",
+          "link": "https://blog.naver.com/ohs016830/224508744030",
+          "title": "[생방송투데이 인천 방어회맛집] 생방송투데이 UDT 겨울에 맛볼수 있는 맛, 인천 부평구 방어회, 숙성모듬회 맛집 위치정보",
+          "postedAt": "2026-12-08T07:46:23.000Z"
+        },
+        "dishHints": [
+          "방어회",
+          "숙성모듬회"
+        ],
+        "dishVotes": {
+          "방어회": 1,
+          "숙성모듬회": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "다해야 숙성회전문점",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%ED%95%B4%EC%95%BC-%EC%88%99%EC%84%B1%ED%9A%8C%EC%A0%84%EB%AC%B8%EC%A0%90-8c8nsavvfur7/",
+        "address": "인천광역시 부평구 경원대로1377번길 23(부평동)",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "인천광역시 부평구 경원대로1377번길 23(부평동)",
+        "jibunAddress": "인천광역시 부평구 부평동 546-38",
+        "phone": "050405276778",
+        "safePhone": null,
+        "hours": {
+          "월": "17:00~24:00",
+          "화": "17:00~24:00",
+          "수": "17:00~24:00",
+          "목": "17:00~24:00",
+          "금": "17:00~24:00",
+          "토": "17:00~24:00",
+          "일": "17:00~24:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "모듬 숙성회 세트(2인)",
+            "price": 58000,
+            "maxPrice": null
+          },
+          {
+            "name": "맥염숙성회",
+            "price": 38000,
+            "maxPrice": null
+          },
+          {
+            "name": "홍시숙성회",
+            "price": 38000,
+            "maxPrice": null
+          },
+          {
+            "name": "된장숙성회",
+            "price": 38000,
+            "maxPrice": null
+          },
+          {
+            "name": "연잎숙성회",
+            "price": 38000,
+            "maxPrice": null
+          },
+          {
+            "name": "제철특선",
+            "price": 26000,
+            "maxPrice": null
+          },
+          {
+            "name": "모듬 숙성회 세트(3인)",
+            "price": 84000,
+            "maxPrice": null
+          },
+          {
+            "name": "모듬 숙성회 세트(4인)",
+            "price": 107000,
+            "maxPrice": null
+          },
+          {
+            "name": "참치대뱃살 숯불타다끼",
+            "price": 31000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어 숯불타다끼",
+            "price": 29000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어회",
+            "price": 29000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어봉초밥",
+            "price": 29000,
+            "maxPrice": null
+          },
+          {
+            "name": "랍스타 게우 파스타",
+            "price": 28000,
+            "maxPrice": null
+          },
+          {
+            "name": "빛멸치튀김",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "불향타다끼덮밥",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "단새우&우니",
+            "price": 36000,
+            "maxPrice": null
+          },
+          {
+            "name": "감태마끼6p",
+            "price": 10500,
+            "maxPrice": null
+          },
+          {
+            "name": "숯불 참치대뱃살 마끼6p",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "모듬 조개탕",
+            "price": 27000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.49232761441665,
+          "lng": 126.7220533625783
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 입력 상호로 시작 ('다해야 숙성회전문점') / 인천 부평구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 802,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 803,
+          "fileId": "AgACAgUAAxUHaxe5WerafKXyPA8mVm2_1Qs27vkAAjgTaxvDD8BU0vQJQpEDrCUBAAMCAAN5AAM9BA",
+          "source": "http://image-logo.alba.kr/%2Fdata_image2%2Fcomlogo%2F202109%2F2021091205084013898_0_m.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 804,
+          "fileId": "AgACAgUAAxUHaxe5WcZuTn-wH64AAaZA9cbmpMXxAAI3E2sbww_AVAuC1T4BOqh9AQADAgADeQADPQQ",
+          "source": "http://image-logo.alba.kr/%2Fdata_image2%2Fcomlogo%2F202109%2F2021091205081236872_0_m.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701b",
+  "status": "pending",
+  "publishAfter": "2026-12-08T08:01:30.177Z",
+  "preparedAt": "2026-12-08T08:01:30.177Z"
+}
