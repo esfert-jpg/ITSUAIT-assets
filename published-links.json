@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-07T23:04:50.685Z",
+  "updatedAt": "2026-12-08T23:04:12.059Z",
   "records": [
+    {
+      "date": "2026-12-09",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+      "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+      "mediaId": "18475218211186772"
+    },
     {
       "date": "2026-12-08",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
