@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-08",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=569742",
+    "airDate": "2026-12-08",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569742",
+      "program": "생생정보",
+      "title": "'생생정보' 힘쓰니까 청춘이다, 간판 설치 현장에서 만나는 6년 차 전문가",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569741",
+      "program": "생생정보",
+      "title": "'생생정보' 미스터 Lee의 494번째 미션, 충남 태안군 여행",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569740",
+      "program": "생생정보",
+      "title": "'생생정보' 음식 X-파일, 서울·광주·전주에서 만나는 국밥",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569738",
+      "program": "생생정보",
+      "title": "'생생정보' 장사의 신, 1만7000원 고등어조림의 맛",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569736",
+      "program": "생생정보",
+      "title": "'생생정보' 조회 수 702만 뷰, 떡지순례 열풍 일으킨 피자설기",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 11,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1615-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": "음식 X-파일",
+        "episodeTitle": null,
+        "region": "서울 양천구",
+        "place": "시장국밥",
+        "description": "이번 방송은 서울 양천구와 경기 광주시, 전북 전주시를 찾아가 국밥을 중심으로 다양한 음식 이야기를 전할 예정이다. 먼저 소개되는 곳은 서울 양천구에 위치한 '시장국밥'이다. 국밥을 소재로 진행되는 이번 편의 주요 취재 장소 가운데 하나다. 이어 경기 광주시에 자리한 '구일가든'을 찾아간다. 소머리국밥을 선보이는 음식점으로 이번 방송에서는 소머리국밥을 소재로 한 이야기도 소개한다. 전북 전주시 완산구에 위치한 '운암콩나물국밥'도 이번 방송에 등장한다. 전주 남부시장에 자리한 음식점으로 콩나물국밥을 중심으로 먹거리 이야기를 전할 예정이다. 이번 촬영에는 단국대학교 식품공학과 김상오 교수와 유한나 칼럼니스트가 협조했다. 이번 '음식 X-파일'에서는 서로 다른 지역에 위치한 세 곳의 국밥집을 찾아가 국밥의 다양한 모습을 살펴본다. 소머리국밥과 콩나물국밥 등 국밥 한 그릇을 중심으로 음식 이야기를 담아낼 예정이다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569740",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "시장국밥",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9E%A5%EA%B5%AD%EB%B0%A5-4pd4gccczynu/",
+        "address": "서울특별시 양천구 곰달래로13길 31 (신월동)",
+        "category": "음식점 > 한식 > 국밥",
+        "roadAddress": "서울특별시 양천구 곰달래로13길 31 (신월동)",
+        "jibunAddress": "서울특별시 양천구 신월동 113-24",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.5324529656282,
+          "lng": 126.8359414723438
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 양천구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 787,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 788,
+          "fileId": "AgACAgUAAxUHaxevpPUpiywgaJBaiCxUh__G4-UAAhMTaxvDD8BUXz7xSMjQGX4BAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MDFfMTU3/MDAxNzgwMzA2OTc4Nzk0.9h4y5NS1GLUzbf66Ddhx3nQkx2ddYfygvqNAMHiVRjIg.dmI5Aez67jqaSqvczChPAaw3QEbCTfQ-qgb3WjNvY_Qg.JPEG/POST_IMAGE_ENC_20260601_184214_681.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 789,
+          "fileId": "AgACAgUAAxUHaxevpCJT1yioU0mrxEDgNatdiqEAAhUTaxvDD8BU-KlwqrzglxQBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MTBfMjIx/MDAxNzg2MzcwODg1NTg1.4mtCzUPREoVfx9Rw-3WrSm5j_3RbDxtlg1iLBLFZo3Ig.jhxGJ-wXB9J63N7rZwCg9WS3ie-OTAv76mWw2q76-8kg.JPEG/POST_IMAGE_ENC_20260810_230731_348.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 790,
+          "fileId": "AgACAgUAAxUHaxevpIYv52AzDG1jVBmQcUM1bcYAAhQTaxvDD8BU5Zn5PpqW11MBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220510_132/1652154302959TfBAF_PNG/20200203_%C0%FC%B6%F3%B5%B5-%B1%E8%C4%A1-%BD%E6%B3%D7%C0%CF-640-640px-2.png"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1615-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": "음식 X-파일",
+        "episodeTitle": null,
+        "region": "경기 광주시",
+        "place": "구일가든",
+        "description": "이번 방송은 서울 양천구와 경기 광주시, 전북 전주시를 찾아가 국밥을 중심으로 다양한 음식 이야기를 전할 예정이다. 먼저 소개되는 곳은 서울 양천구에 위치한 '시장국밥'이다. 국밥을 소재로 진행되는 이번 편의 주요 취재 장소 가운데 하나다. 이어 경기 광주시에 자리한 '구일가든'을 찾아간다. 소머리국밥을 선보이는 음식점으로 이번 방송에서는 소머리국밥을 소재로 한 이야기도 소개한다. 전북 전주시 완산구에 위치한 '운암콩나물국밥'도 이번 방송에 등장한다. 전주 남부시장에 자리한 음식점으로 콩나물국밥을 중심으로 먹거리 이야기를 전할 예정이다. 이번 촬영에는 단국대학교 식품공학과 김상오 교수와 유한나 칼럼니스트가 협조했다. 이번 '음식 X-파일'에서는 서로 다른 지역에 위치한 세 곳의 국밥집을 찾아가 국밥의 다양한 모습을 살펴본다. 소머리국밥과 콩나물국밥 등 국밥 한 그릇을 중심으로 음식 이야기를 담아낼 예정이다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569740",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "구일가든",
+        "url": "https://www.daangn.com/kr/local-profile/%EA%B5%AC%EC%9D%BC%EA%B0%80%EB%93%A0-vxu7yp989t16/",
+        "address": "경기 광주시 곤지암읍 경충대로 540 구일가든 진짜소머리국밥",
+        "category": "음식점 > 한식 > 국밥",
+        "roadAddress": "경기 광주시 곤지암읍 경충대로 540 구일가든 진짜소머리국밥",
+        "jibunAddress": "경기 광주시 곤지암읍 곤지암리 338-3",
+        "phone": "0317636366",
+        "safePhone": null,
+        "hours": {
+          "월": "06:00~21:00",
+          "화": "06:00~21:00",
+          "수": null,
+          "목": "06:00~21:00",
+          "금": "06:00~21:00",
+          "토": "06:00~21:00",
+          "일": "06:00~21:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "수"
+        ],
+        "menu": [
+          {
+            "name": "소머리국밥",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "소머리국밥(특)",
+            "price": 19000,
+            "maxPrice": null
+          },
+          {
+            "name": "수육(소)",
+            "price": 55000,
+            "maxPrice": null
+          },
+          {
+            "name": "수육(대)",
+            "price": 65000,
+            "maxPrice": null
+          },
+          {
+            "name": "소주",
+            "price": 5000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.3478541,
+          "lng": 127.3485151
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 광주시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 791,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 792,
+          "fileId": "AgACAgUAAxUHaxevsCPYQ1O4wFjUGAgOTR5zpk4AAhkTaxvDD8BUTGXIoKblKcgBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MDhfMTkx/MDAxNzgwOTIzNTM3MzAz.SyhGb-zkxXF_4jJ3Jn63_VfWb12bO8wr8LrV009lfysg.JENUDPWr6ZKOMbWLIHiioZt1vx_xMFPWl30jX9CvCFQg.JPEG/POST_IMAGE_ENC_20260608_215839_244.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 793,
+          "fileId": "AgACAgUAAxUHaxevsT7jk4mXZa3c3yAdbfeuZvcAAhcTaxvDD8BUb0FaAyEItIkBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MDhfMTcy/MDAxNzgwOTIzNTM2NzA2.3t6Eaj0DawrwBNTVN1X9V5OZJS6yvFWFQnG0W-PGWjIg.RHbZfpdMraWHo3SHkOivJMyqkXfjzi5ZjN2xMF73fkkg.JPEG/POST_IMAGE_ENC_20260608_215839_084.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 794,
+          "fileId": "AgACAgUAAxUHaxevscMRxC-M7rymjxnGoX9O9akAAhYTaxvDD8BUrtYK8uBKPFcBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250728_116/1753714716227xraxP_JPEG/%C6%AF%B8%DE%B4%BA.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 795,
+          "fileId": "AgACAgUAAxUHaxevsXTF7V0IKY2NGjURB9yUEYIAAhgTaxvDD8BUpn8TLojgeIwBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250728_195/1753714054328mNfk6_JPEG/%BC%F9%B0%A1%B6%F4.jpg"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1615-3",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-08",
+        "episode": null,
+        "corner": "장사의 신",
+        "episodeTitle": null,
+        "region": "경기 용인시",
+        "place": "고매마루",
+        "description": "이번 방송은 경기 용인시 기흥구에 위치한 음식점을 찾아가 김치와 고등어를 활용한 조림 요리와 음식에 담긴 손맛을 살펴보는 내용으로 진행된다. 이날 방송에서 소개되는 곳은 경기 용인시 기흥구에 자리한 '고매마루'이다. 김치고등어조림을 주제로 진행되는 이번 장사의 신의 주요 취재 장소다. 해당 음식점에서 판매하는 고등어조림의 가격은 17,000원이다. 이번 편에서는 김치와 고등어라는 두 가지 식재료를 활용한 조림 요리를 중심으로 음식 이야기를 전할 예정이다. 특히 '엄마의 손맛'이라는 주제에 맞춰 김치고등어조림에 담긴 손맛에 주목한다. 고등어를 활용한 조림 요리의 모습과 해당 음식점의 이야기를 함께 소개한다. 음식점의 대표 메뉴와 장사 이야기를 전하는 '장사의 신'에서 이번에는 김치고등어조림이 주요 메뉴로 등장한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=569738",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "고매마루",
+        "url": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EB%A7%A4%EB%A7%88%EB%A3%A8-drr2mymggxti/",
+        "address": "경기도 용인시 기흥구 공세로 65 (고매동)",
+        "category": "음식점 > 한식 > 탕/전골/찌개",
+        "roadAddress": "경기도 용인시 기흥구 공세로 65 (고매동)",
+        "jibunAddress": "경기도 용인시 기흥구 고매동 384-8",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "10:30~20:30",
+          "화": "10:30~20:30",
+          "수": "10:30~20:30",
+          "목": "10:30~20:30",
+          "금": "10:30~20:30",
+          "토": "10:30~20:30",
+          "일": "10:30~20:30"
+        },
+        "breakTime": {
+          "월": "15:00~17:00",
+          "화": "15:00~17:00",
+          "수": "15:00~17:00",
+          "목": "15:00~17:00",
+          "금": "15:00~17:00",
+          "토": "15:00~17:00",
+          "일": "15:00~17:00"
+        },
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "미나리동태전골",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "오삼불고기",
+            "price": 16000,
+            "maxPrice": null
+          },
+          {
+            "name": "묵은지 고등어조림",
+            "price": 17000,
+            "maxPrice": null
+          },
+          {
+            "name": "고등어구이",
+            "price": 14000,
+            "maxPrice": null
+          },
+          {
+            "name": "오늘의백반",
+            "price": 10000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.2311512013499,
+          "lng": 127.107631474682
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 용인시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 796,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 797,
+          "fileId": "AgACAgUAAxUHaxevuxSS0h9EE8fo2pMdutl8RqUAAh0TaxvDD8BUfn8DKGyyoWwBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250602_168/1748819482065yXtr1_JPEG/1000040480.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 798,
+          "fileId": "AgACAgUAAxUHaxevu-57gbICCRYtSHKSLptNz_MAAhsTaxvDD8BUvI-uV5ZFfEQBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20241118_182/1731888767342v81pN_JPEG/KakaoTalk_20241118_090850867_22.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 799,
+          "fileId": "AgACAgUAAxUHaxevu0UIj6u7QA60SYm9HRPPZkQAAhoTaxvDD8BUkqWGe9RK4RIBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20241118_135/1731888574566lMwLl_JPEG/KakaoTalk_20241118_090850867_01.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 800,
+          "fileId": "AgACAgUAAxUHaxevu9KVcQ56DXrKqehGSX__grMAAhwTaxvDD8BU-44QXYuh9p4BAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20241118_64/1731888574449ATn8r_JPEG/KakaoTalk_20241118_090850867_08.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "백사장해수욕장",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '백사장해' + '태안군' / 2건이라 자동 선택 안 함: 백사장해물칼국수, 백사장해장국"
+    },
+    {
+      "place": "갈두천마을",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '천마을' + '태안군' / 0건"
+    },
+    {
+      "place": "선돌바위",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '돌바위' + '태안군' / 0건"
+    },
+    {
+      "place": "안면 라암도 해상낚시공원",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '시공원' + '태안군' / 0건"
+    },
+    {
+      "place": "통개항 바닷길",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '바닷길' + '태안군' / 0건"
+    },
+    {
+      "place": "운암콩나물국밥",
+      "region": "전북 전주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '물국밥' + '전주시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "사인웨이브",
+      "region": "경기 고양시",
+      "name": "사인웨이브",
+      "category": "서비스 > 인쇄/광고 > 간판 제작"
+    },
+    {
+      "place": "미래떡집",
+      "region": "서울 강서구",
+      "name": "미래떡집",
+      "category": "상품 판매 > 식품 > 떡"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1615",
+  "status": "pending",
+  "publishAfter": "2026-12-08T07:20:28.237Z",
+  "preparedAt": "2026-12-08T07:20:28.237Z"
+}
