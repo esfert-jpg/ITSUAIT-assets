@@ -217,7 +217,26 @@
   ],
   "blocked": null,
   "batch": "1415",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-08T05:19:20.111Z",
-  "preparedAt": "2026-12-08T05:19:20.111Z"
+  "preparedAt": "2026-12-08T05:19:20.111Z",
+  "publishedAt": "2026-12-08T05:20:02.598Z",
+  "result": {
+    "published": [
+      {
+        "id": "1415-1",
+        "name": "해녀슈퍼",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6-12-8.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-08/naver/1415-1.html",
+        "naverTitle": "6시 내고향 12월 8일 제주 제주 해물라면 맛집 해녀슈퍼 위치",
+        "dish": "해물라면",
+        "card": "tvmatjip/2026-12-08/photos/1415-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
