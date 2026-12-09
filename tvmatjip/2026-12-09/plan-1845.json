@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297454",
+    "airDate": "2026-12-09",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297454",
+      "program": "생생정보",
+      "title": "'생생정보' 한눈에 반했섬, 통영 두미도와 굴밭기미리조트 소개",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297451",
+      "program": "생생정보",
+      "title": "'생생정보' 독한 인생, 이색 고기케이크로 일군 인생 역전 이야기",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "육육축산"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-09T09:45:49.532Z"
+}
