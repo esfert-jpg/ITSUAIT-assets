@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-09",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "lovemi0009/224509965741",
+      "program": "6시 내고향",
+      "title": "[6시내고향 예산 곱창전골] 6시내고향 충남 예산 곱창전골 맛집 위치어디?",
+      "place": "큰마루곱창",
+      "region": "충남 예산군",
+      "dishes": [
+        "곱창전골"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "lovemi0009",
+      "link": "https://blog.naver.com/gogosthank/224509965741",
+      "postedAt": "2026-12-09T07:00:00.000Z",
+      "dishVotes": {
+        "곱창전골": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1631b-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-09",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충남 예산군",
+        "place": "큰마루곱창",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "lovemi0009",
+          "link": "https://blog.naver.com/gogosthank/224509965741",
+          "title": "[6시내고향 예산 곱창전골] 6시내고향 충남 예산 곱창전골 맛집 위치어디?",
+          "postedAt": "2026-12-09T07:00:00.000Z"
+        },
+        "dishHints": [
+          "곱창전골"
+        ],
+        "dishVotes": {
+          "곱창전골": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "큰마루곱창",
+        "url": "https://www.daangn.com/kr/local-profile/%ED%81%B0%EB%A7%88%EB%A3%A8%EA%B3%B1%EC%B0%BD-xyoedko1uu8a/",
+        "address": "충남 예산군 삽교읍 두리2길 56 A동 103호",
+        "category": "음식점 > 한식 > 내장 요리",
+        "roadAddress": "충남 예산군 삽교읍 두리2길 56 A동 103호",
+        "jibunAddress": "충남 예산군 삽교읍 두리 568-47",
+        "phone": "0413383722",
+        "safePhone": null,
+        "hours": {
+          "월": null,
+          "화": "10:30~21:00",
+          "수": "10:30~21:00",
+          "목": "10:30~21:00",
+          "금": null,
+          "토": "10:30~21:00",
+          "일": "10:30~21:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "월",
+          "금"
+        ],
+        "menu": [
+          {
+            "name": "곱창구이",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "곱창전골",
+            "price": 25000,
+            "maxPrice": null
+          },
+          {
+            "name": "곱창볶음",
+            "price": 27000,
+            "maxPrice": null
+          },
+          {
+            "name": "미나리 곱창볶음",
+            "price": 30000,
+            "maxPrice": null
+          },
+          {
+            "name": "곱창덮밥",
+            "price": 9000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 36.6869335,
+          "lng": 126.7412336
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 충남 예산군 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 814,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 815,
+          "fileId": "AgACAgUAAxUHaxkDzzX7GawiczbFFElUSpeVVHcAAiQWaxv_cslUuxZUN5lOYGMBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230629_101/168804730236252TCY_JPEG/IMG_5144.jpeg"
+        },
+        {
+          "no": 2,
+          "messageId": 816,
+          "fileId": "AgACAgUAAxUHaxkDz25DAWlN97ZUJTL3xkSIsKQAAiIWaxv_cslUivHr3L2KYr4BAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MDhfMTM1/MDAxNzc1NjE2NzQ4NzU2.H7Nw-VXC-GmlHlkhDet5vnC3SxiiBatNYBRUZFUoRI0g.RSlqY6icdRe5GRO00DNrNdXaMrXPj_7HHGYvM87lxc4g.JPEG/C074AA19-1931-4B8A-B57D-37FF710DC532.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 817,
+          "fileId": "AgACAgUAAxUHaxkDz1aqA-kiWB1Lxo2vK0Zey0cAAiUWaxv_cslUU_5haNPvXxwBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260423_298/1776939775453AYFX7_PNG/IMG_2539.png"
+        },
+        {
+          "no": 4,
+          "messageId": 818,
+          "fileId": "AgACAgUAAxUHaxkDz8bztC96-J6ZY0OerfCq3ScAAiMWaxv_cslU4dg_lZW-gfoBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230805_286/1691162288899cxJl1_JPEG/IMG_5539.jpeg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1631b",
+  "status": "pending",
+  "publishAfter": "2026-12-09T07:31:28.316Z",
+  "preparedAt": "2026-12-09T07:31:28.316Z"
+}
