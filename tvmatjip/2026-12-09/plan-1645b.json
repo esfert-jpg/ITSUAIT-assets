@@ -165,7 +165,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1645b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-09T07:46:51.244Z",
-  "preparedAt": "2026-12-09T07:46:51.244Z"
+  "preparedAt": "2026-12-09T07:46:51.244Z",
+  "publishedAt": "2026-12-09T07:47:27.872Z",
+  "result": {
+    "published": [
+      {
+        "id": "1645b-1",
+        "name": "태림식당",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_09.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-09/naver/1645b-1.html",
+        "naverTitle": "생생정보 할매 밥 됩니까 연숙 할매 충북 영동 다슬기 밥상 다슬기국 맛집 태림식당 위치",
+        "dish": "다슬기 밥상",
+        "card": "tvmatjip/2026-12-09/photos/1645b-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
