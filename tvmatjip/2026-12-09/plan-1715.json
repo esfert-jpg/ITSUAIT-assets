@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-09",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1181831",
+    "airDate": "2026-12-09",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1181831",
+      "program": "생방송 투데이",
+      "title": "깊은 대구탕의 맛…9일 '생방송 투데이' 이유 있는 맛플리, 서울 마포 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1715-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-09",
+        "episode": null,
+        "corner": "이유 있는 맛플리",
+        "episodeTitle": "손맛으로 완성한 깊은 대구의 맛 편",
+        "region": "서울 마포구",
+        "place": "서울큰입탕",
+        "description": "'생방송 투데이'는 시청자의 일상과 맞닿은 정보를 전하는 SBS의 생활 정보 프로그램이다. 전국 각지의 맛집부터 장보기 요령, 생활 경제 소식까지 폭넓게 다루며 시청자들과 만나고 있다. 방송에 소개된 식당은 방영 직후부터 꾸준히 화제를 모으곤 한다. 이날 '이유 있는 맛플리 - 손맛으로 완성한 깊은 대구의 맛 편'에서는 서울 마포구에 위치한 '서울큰입탕'을 소개한다. 이곳의 생대구탕은 국내산 생대구를 활용하며 맑은탕과 매운탕 중 선택이 가능하다. 이밖에도 대구전골, 대구볼찜, 대구전, 메밀전병, 감자전, 애호박 바지락전, 고등어구이, 임연수구이 등의 메뉴가 있다. 일부 방문객들은 네이버 리뷰를 통해 \"이 집만큼 좋은 원물 쓰는 대구 관련 식당은 없다고 생각한다\" \"정말 맛있다. 생대구탕의 대구살도 통통하고 싱싱했다\" \"대구살이 실하다\" \"대구 살만 발라 먹어도 배부르다\" \"대구볼찜은 통통하고 실한 대구살이 싱싱한 콩나물과 버무려져 있어 너무 맛있다. 양념이 많이 맵지 않고 감칠맛이 좋아 밥도둑이 따로 없다. 대구전골은 매운탕으로 먹었는데 국물이 구수하다\" 등의 후기를 공유했다. '서울큰입탕'의 영업시간은 오전 11시부터 오후 10시까지다. 토요일은 오후 9시까지, 일요일은 정기휴무다. 대구탕은 재료의 신선도가 맛을 좌우하는 음식이다. 양념이 적게 들어가는 맑은탕은 무와 대구에서 우러난 시원한 국물 맛이 그대로 드러나고, 매운탕은 고춧가루의 칼칼함이 더해져 한층 얼큰하다. 같은 생선이라도 조리법에 따라 다른 맛을 낸다는 점이 대구 요리의 매력으로 꼽힌다. 이번 편의 부제에 '손맛'이 들어간 것도 이 때문으로 보인다. 대구는 살이 연해 오래 끓이면 쉽게 부서지고, 손질이 서툴면 특유의 비린 맛이 남는다. 재료가 좋아도 불 조절과 손질에 따라 국물의 깊이가 달라지는 만큼, 대구탕은 만드는 이의 경험이 그대로 드러나는 음식으로 볼 수 있다. 이번 방송에서 손맛으로 완성한 대구 요리가 어떻게 소개될지 시청자들의 관심이 모일 것으로 보인다. *위 내용은 특정 가게 및 프로그램 홍보를 목적으로 작성된 것이 아닙니다.",
+        "url": "https://www.wikitree.co.kr/articles/1181831",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "서울큰입탕",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 마포구 도화길 14-5 (도화동)",
+        "jibunAddress": "서울특별시 마포구 도화동 308-1",
+        "phone": "02-711-9743",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.53993502804765,
+          "lng": 126.9481582439723
+        },
+        "licenseDate": "1992-02-12",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '서울큰입탕' + '마포구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 826,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 827,
+          "fileId": "AgACAgUAAxUHaxkOUeGaF_WsVl8wusJdqVLRC04AAmwWaxv_cslUtxLaSlTpZj8BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20180704_145/153066928314508WCG_JPEG/0s6MxfF2XMKGCt1j055VTLB4.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 828,
+          "fileId": "AgACAgUAAxUHaxkOUJuaE1oYh0xDpOnY1ztREYgAAmoWaxv_cslULWeSQZBog70BAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20251103042713_photo2_bb003c580b4d.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 829,
+          "fileId": "AgACAgUAAxUHaxkOUByTiRV3mKtFHD7XSftOuuQAAmsWaxv_cslUQCFfEpfyWkgBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1479764960929453.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "손맛",
+      "region": "대구탕의 대구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 감동상회 (서울특별시 서초구 서초중앙로 18 (서초동, 서초쌍용플래티넘)) — 상호 불일치 (찾은 것: '감동상회') | 2. 소쇄원 (서울 서초구 사임당로 58 제일빌딩 1층) — 상호 불일치 (찾은 것: '소쇄원') | 3. 진미정 (서울특별시 서초구 사임당로 33 (서초동)) — 상호 불일치 (찾은 것: '진미정') | 4. 시래향 (서울특별시 서초구 사임당로 66, 101호 (서초동)) — 상호 불일치 (찾은 것: '시래향') | 5. 순옥정 (서울특별시 서초구 서초대로50길 75 (서초동)) — 상호 불일치 (찾은 것: '순옥정') | 6. 고메정식당 교대본점 (서울특별시 서초구 서초중앙로22길 42) — 상호 불일치 (찾은 것: '고메정식당 교대본점') | 7. 마음은콩밭에 (서울 서초구 서초대로56길 9) — 상호 불일치 (찾은 것: '마음은콩밭에') | 8. 솔솥 남부터미널점 (서울 서초구 효령로 310 지하1층 101호, 103호 솔솥) — 상호 불일치 (찾은 것: '솔솥 남부터미널점') | 9. 옥향의집 (서울 서초구 반포대로12길 26 1층) — 상호 불일치 (찾은 것: '옥향의집') | 10. 한솥도시락 서울교대사거리점 (서울특별시 서초구 사임당로 34 (서초동)) — 상호 불일치 (찾은 것: '한솥도시락 서울교대사거리점')) / 인허가 '손맛' + '대구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "pending",
+  "publishAfter": "2026-12-09T08:16:17.698Z",
+  "preparedAt": "2026-12-09T08:16:17.698Z"
+}
