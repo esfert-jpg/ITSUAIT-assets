@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-09",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향",
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "lovemi0009/224509967034",
+      "program": "6시 내고향",
+      "title": "[6시내고향 익산 쿠키붕어빵] 6시내고향 전북 익산 기부왕 크림치즈 붕어빵, 초코 붕어빵 맛집 위치는 어디?",
+      "place": "쿠키붕어빵",
+      "region": "전북 익산시",
+      "dishes": [
+        "크림치즈 붕어빵",
+        "초코 붕어빵"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "lovemi0009",
+      "link": "https://blog.naver.com/gogosthank/224509967034",
+      "postedAt": "2026-12-09T07:30:00.000Z",
+      "dishVotes": {
+        "크림치즈 붕어빵": 1,
+        "초코 붕어빵": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224510053723",
+      "program": "생생정보",
+      "title": "생생정보 ㅣ연숙 할매의 다슬기 밥상, 충북 영동 맛집 영동 태림식당 솔직 후기",
+      "place": "태림식당",
+      "region": "충북 영동군",
+      "dishes": [
+        "다슬기 밥상",
+        "다슬기국"
+      ],
+      "corner": "할매~ 밥 됩니까?",
+      "people": [
+        "연숙 할매"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224510053723",
+      "postedAt": "2026-12-09T07:41:16.000Z",
+      "dishVotes": {
+        "다슬기 밥상": 1,
+        "다슬기국": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1645b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-09",
+        "episode": null,
+        "corner": "할매~ 밥 됩니까?",
+        "episodeTitle": null,
+        "region": "충북 영동군",
+        "place": "태림식당",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224510053723",
+          "title": "생생정보 ㅣ연숙 할매의 다슬기 밥상, 충북 영동 맛집 영동 태림식당 솔직 후기",
+          "postedAt": "2026-12-09T07:41:16.000Z"
+        },
+        "dishHints": [
+          "다슬기 밥상",
+          "다슬기국"
+        ],
+        "dishVotes": {
+          "다슬기 밥상": 1,
+          "다슬기국": 1
+        },
+        "people": [
+          "연숙 할매"
+        ]
+      },
+      "store": {
+        "name": "태림식당",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "충청북도 영동군 황간면 영동황간로 1668",
+        "jibunAddress": "충청북도 영동군 황간면 마산리 42-39",
+        "phone": "043-745-3570",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.22487731650232,
+          "lng": 127.91025152870053
+        },
+        "licenseDate": "2003-11-17",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '태림식당' + '영동군' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 820,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 821,
+          "fileId": "AgACAgUAAxUHaxkHaViq4NNTjCgmRJUCRE-hrzAAAi4Waxv_cslU4EdPj9sI508BAAMCAANtAAM9BA",
+          "source": "https://korean.visitkorea.or.kr/dgtourcard/upload/mbrb/2026/11/06/b1b992bb-5cc7-4c17-a533-a67b6bc9f036/4417d8e8-7e11-491f-9add-380caace7c03_1793931294381"
+        },
+        {
+          "no": 2,
+          "messageId": 822,
+          "fileId": "AgACAgUAAxUHaxkHalfKrQq1kpRDTJMFaB-68ZIAAjAWaxv_cslUNpCQVcM1fwMBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20200317_233/1584430042658K6mSP_JPEG/aOcb968MFP8wvwHwPP60DPzZ.jpeg.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 823,
+          "fileId": "AgACAgUAAxUHaxkHagg_mcR4Rffcyt8rH7eLavsAAjEWaxv_cslUnWLLFBOKPxQBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250709_197/1752034123834oj8qB_JPEG/IMG_3722.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 824,
+          "fileId": "AgACAgUAAxUHaxkHal0ySMiL39PexDz8T72tXy8AAi8Waxv_cslUnFPFfbu_u1UBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20190723_31/1563863484850WEoyz_JPEG/WZhsNvVMV-iYPDm6R1GwCAL8.jpeg.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [
+    {
+      "place": "쿠키붕어빵",
+      "region": "전북 익산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '붕어빵' + '익산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1645b",
+  "status": "pending",
+  "publishAfter": "2026-12-09T07:46:51.244Z",
+  "preparedAt": "2026-12-09T07:46:51.244Z"
+}
