@@ -105,7 +105,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1715",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-09T08:16:17.698Z",
-  "preparedAt": "2026-12-09T08:16:17.698Z"
+  "preparedAt": "2026-12-09T08:16:17.698Z",
+  "publishedAt": "2026-12-09T08:17:01.963Z",
+  "result": {
+    "published": [
+      {
+        "id": "1715-1",
+        "name": "서울큰입탕",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-9.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-09/naver/1715-1.html",
+        "naverTitle": "생방송 투데이 12월 9일 이유 있는 맛플리 서울 마포 도화동 생대구탕 대구전골 대구볼찜 맛집 서울큰입탕 위치",
+        "dish": "생대구탕",
+        "card": "tvmatjip/2026-12-09/photos/1715-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
