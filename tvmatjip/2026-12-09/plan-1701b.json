@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224510072325",
+      "program": "생생정보",
+      "title": "생생정보 ㅣ독한 인생 이색 고기케이크 맛집, 광주 선운동 육육축산 방문 후기",
+      "place": "육육축산",
+      "region": "광주 광산구",
+      "dishes": [
+        "고기케이크"
+      ],
+      "corner": "독한 인생",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224510072325",
+      "postedAt": "2026-12-09T07:54:28.000Z",
+      "dishVotes": {
+        "고기케이크": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "육육축산",
+      "region": "광주 광산구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '육축산' + '광산구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-09T08:01:18.766Z"
+}
