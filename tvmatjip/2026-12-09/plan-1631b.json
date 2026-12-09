@@ -161,7 +161,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1631b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-09T07:31:28.316Z",
-  "preparedAt": "2026-12-09T07:31:28.316Z"
+  "preparedAt": "2026-12-09T07:31:28.316Z",
+  "publishedAt": "2026-12-09T07:31:52.052Z",
+  "result": {
+    "published": [
+      {
+        "id": "1631b-1",
+        "name": "큰마루곱창",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-09/naver/1631b-1.html",
+        "naverTitle": "6시 내고향 충남 예산 곱창전골 맛집 큰마루곱창 위치",
+        "dish": "곱창전골",
+        "card": "tvmatjip/2026-12-09/photos/1631b-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
