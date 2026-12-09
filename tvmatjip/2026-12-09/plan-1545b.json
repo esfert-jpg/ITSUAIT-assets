@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "lovemi0009/224509964628",
+      "program": "6시 내고향",
+      "title": "[6시내고향 예산 참숯가마] 6시내고향 충남 예산 참숯가마 찜질방 펜션 위치 어디?",
+      "place": "덕산참숯랜드",
+      "region": "충남 예산군",
+      "dishes": [],
+      "corner": null,
+      "people": [],
+      "blog": "lovemi0009",
+      "link": "https://blog.naver.com/gogosthank/224509964628",
+      "postedAt": "2026-12-09T06:37:43.000Z",
+      "dishVotes": {},
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "덕산참숯랜드",
+      "region": "충남 예산군",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-09",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충남 예산군",
+        "place": "덕산참숯랜드",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "lovemi0009",
+          "link": "https://blog.naver.com/gogosthank/224509964628",
+          "title": "[6시내고향 예산 참숯가마] 6시내고향 충남 예산 참숯가마 찜질방 펜션 위치 어디?",
+          "postedAt": "2026-12-09T06:37:43.000Z"
+        },
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "tries": 1
+    }
+  ],
+  "blocked": null,
+  "batch": "1545b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-09T06:46:24.631Z"
+}
