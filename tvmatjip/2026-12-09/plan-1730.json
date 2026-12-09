@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1181800",
+    "airDate": "2026-12-09",
+    "episode": 2662
+  },
+  "programs": [
+    "생생정보",
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1181800",
+      "program": "생생정보",
+      "title": "뜨끈한 국물에 오동통한 다슬기 한 숟갈…'생생정보' 오늘 맛집",
+      "corners": 4
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297442",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 서울 마포 대구 맛집·전남 장흥 김 생산 현장 소개",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 4,
+  "skipped": [
+    "태림식당",
+    "육육축산",
+    "서울"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "행복골프훈련소 나주혁신점",
+      "region": "전남광주통합특별시 광산구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '훈련소' + '광산구' / 0건"
+    },
+    {
+      "place": "굴밭기미리조트",
+      "region": "경남 통영시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '리조트' + '통영시' / 0건"
+    },
+    {
+      "place": "살고 싶은 섬 가꾸기 사업",
+      "region": "경남 통영시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '기사업' + '통영시' / 0건"
+    },
+    {
+      "place": "섬택근무",
+      "region": "경남 통영시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '택근무' + '통영시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1730",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-09T08:32:11.361Z"
+}
