@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224511226166",
+      "program": "6시 내고향",
+      "title": "[6시내고향 천안 파파야] 6시내고향 충남 천안 파파야, 열대과일 체험 구매처 어디?",
+      "place": "트로핑고",
+      "region": "충남 천안시",
+      "dishes": [
+        "파파야"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224511226166",
+      "postedAt": "2026-12-10T06:04:13.000Z",
+      "dishVotes": {
+        "파파야": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [
+    {
+      "place": "트로핑고",
+      "region": "충남 천안시",
+      "name": "트로핑고",
+      "category": "상품 판매 > 원예/조경 > 원예/조경"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1515b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-10T06:16:02.393Z"
+}
