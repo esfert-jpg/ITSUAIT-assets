@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-10",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224511228173",
+      "program": "6시 내고향",
+      "title": "[6시내고향 고창 장어] 6시내고향 전북 고창 민물장어 자포니카 구매처 스마트스토어 위치정보 어디?",
+      "place": "수명가장어",
+      "region": "전북 고창군",
+      "dishes": [
+        "민물장어",
+        "자포니카"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224511228173",
+      "postedAt": "2026-12-10T07:10:00.000Z",
+      "dishVotes": {
+        "민물장어": 1,
+        "자포니카": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "수명가장어",
+      "region": "전북 고창군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '가장어' + '고창군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1615b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-10T07:16:04.844Z"
+}
