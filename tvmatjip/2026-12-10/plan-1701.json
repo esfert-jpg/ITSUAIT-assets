@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-10",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=570358",
+    "airDate": "2026-12-10",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향",
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570358",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 충남 천안 파파야·열대과일 체험 소개, 가볼 만한 곳은?",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570357",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 전북 고창에서 만나는 고들빼기와 장어, 특산물 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570356",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 경남 함양에서 만나는 흰민들레와 유기농 생강",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570354",
+      "program": "생생정보",
+      "title": "'생생정보' 달라야 사는 크리에이터, 수산물에 얽힌 궁금증 탐구",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570353",
+      "program": "생생정보",
+      "title": "'생생정보' 장PD의 AI 여행기, 추운 겨울 즐기는 고양시 이색 명소",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570351",
+      "program": "생생정보",
+      "title": "'생생정보' 핫 플레이스 NOW, 서울 강남구 은마종합상가의 매력",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570350",
+      "program": "생생정보",
+      "title": "'생생정보' 가격파괴 Why, 뜨끈한 국내산 닭곰탕 한 그릇",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570348",
+      "program": "생생정보",
+      "title": "'생생정보' 금산으로 떠나는 K-인삼 식도락 여행",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 8,
+  "targets": 14,
+  "skipped": [
+    "트로핑고",
+    "건강뜰농장",
+    "수명가장어",
+    "자연생활건강",
+    "튀김아저씨",
+    "은마왕만두",
+    "무원 닭한마리"
+  ],
+  "stores": [
+    {
+      "id": "1701-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "장PD의 AI 여행기",
+        "episodeTitle": null,
+        "region": "경기 고양시",
+        "place": "비비하우스",
+        "description": "이번 방송은 경기 고양시를 배경으로 문화 공간과 이색 카페, 겨울철 체험 시설, 음식점 등을 찾아가는 내용으로 진행된다. 먼저 소개되는 곳은 경기 고양시 덕양구에 위치한 '중남미 문화원'이다. 중남미 문화를 소재로 한 공간을 찾아가 이번 겨울 여행의 이야기를 전한다. 이어 경기 고양시 일산동구에 자리한 풍선 카페 '비비하우스'를 방문한다. 풍선을 소재로 한 이색 카페의 모습도 이번 방송에서 소개될 예정이다. 겨울철 즐길 거리로는 경기 고양시 일산서구에 위치한 '원마운트 스노우파크'가 등장한다. 썰매와 야외 슬라이드 등 겨울철 체험 시설을 살펴본다. 여행 중 만나는 먹거리도 소개한다. 경기 고양시 일산동구에 자리한 '본정손만두'를 찾아가 손만두를 중심으로 음식 이야기를 전할 예정이다. 또 다른 방문 장소는 경기 고양시 일산서구에 위치한 '아쿠아플라넷 일산'이다. 아쿠아리움의 모습을 소개하며 이색 겨울 여행의 여정을 이어간다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570353",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "비비하우스",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%B9%84%EB%B9%84%ED%95%98%EC%9A%B0%EC%8A%A4-x99nq2vaizvn/",
+        "address": "경기도 고양시 일산동구 백마로 508 (풍동)",
+        "category": "음식점 > 카페/디저트 > 카페",
+        "roadAddress": "경기도 고양시 일산동구 백마로 508 (풍동)",
+        "jibunAddress": "경기도 고양시 일산동구 풍동 122-1 BMW빌딩",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": "10:00~21:30",
+          "화": null,
+          "수": "10:00~21:30",
+          "목": "10:00~21:30",
+          "금": "10:00~21:30",
+          "토": "10:00~21:30",
+          "일": "10:00~21:30"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "화"
+        ],
+        "menu": [
+          {
+            "name": "부라타 오버진 파스타",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "시푸드 빼쉐 파스타",
+            "price": 19000,
+            "maxPrice": null
+          },
+          {
+            "name": "베이컨 버섯 크림 파스타",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "비비 클래식 브런치",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "블로썸 프렌치 토스트",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "비비 스테이크 파스타",
+            "price": 18000,
+            "maxPrice": null
+          },
+          {
+            "name": "비비 마카롱 라떼",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "티라미수 라떼",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "클라우드 키스",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "체리키스",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "비비 퍼플 오로라",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "파인플라워",
+            "price": 7000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.66268018204631,
+          "lng": 126.80452579321283
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 고양시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 849,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 850,
+          "fileId": "AgACAgUAAxUHaxpczOvq0kHKQhBsX2w9hqbwVvEAAt8UaxsNNNlUn-zYfIhyxn8BAAMCAAN4AAM9BA",
+          "source": "https://ak-d.tripcdn.com/images/1mi5u2224wu7wmbfmFF02_W_640_0_R5_Q80.jpg?proc=source/trip"
+        },
+        {
+          "no": 2,
+          "messageId": 851,
+          "fileId": "AgACAgUAAxUHaxpcze7xtWPOSKeF2qd8o7tyQqMAAuIUaxsNNNlUBHpkxs2lQHYBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTEyMjRfMjQw/MDAxNzY2NTYzOTg1MDY0.afZvyveUSYBgEPnRSiSzuvUP8EDO_J6pjdmo0tFkOIwg.Yi2Ra7AxENHn2x1hHBsms1GlPfXz87yvN3qpgG-gxBMg.JPEG/693F378E-B429-4B16-9F97-284F43C44557.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 852,
+          "fileId": "AgACAgUAAxUHaxpczT6m3ds4RhAhfSsK9Eg2mfcAAuAUaxsNNNlUEMm4RhO_kkoBAAMCAAN4AAM9BA",
+          "source": "https://ak-d.tripcdn.com/images/1i63822348duqczz413C6_W_640_0_R5_Q80.jpg?proc=source/trip"
+        },
+        {
+          "no": 4,
+          "messageId": 853,
+          "fileId": "AgACAgUAAxUHaxpczUMrvmcyjm9ywhNSBN8PLqUAAuEUaxsNNNlU5FZBGFhefQgBAAMCAAN4AAM9BA",
+          "source": "https://ak-d.tripcdn.com/images/1mi1u2224wu7wmbfl6549_W_640_0_R5_Q80.jpg?proc=source/trip"
+        }
+      ],
+      "photoAuto": 3
+    },
+    {
+      "id": "1701-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "장PD의 AI 여행기",
+        "episodeTitle": null,
+        "region": "경기 고양시",
+        "place": "본정손만두",
+        "description": "이번 방송은 경기 고양시를 배경으로 문화 공간과 이색 카페, 겨울철 체험 시설, 음식점 등을 찾아가는 내용으로 진행된다. 먼저 소개되는 곳은 경기 고양시 덕양구에 위치한 '중남미 문화원'이다. 중남미 문화를 소재로 한 공간을 찾아가 이번 겨울 여행의 이야기를 전한다. 이어 경기 고양시 일산동구에 자리한 풍선 카페 '비비하우스'를 방문한다. 풍선을 소재로 한 이색 카페의 모습도 이번 방송에서 소개될 예정이다. 겨울철 즐길 거리로는 경기 고양시 일산서구에 위치한 '원마운트 스노우파크'가 등장한다. 썰매와 야외 슬라이드 등 겨울철 체험 시설을 살펴본다. 여행 중 만나는 먹거리도 소개한다. 경기 고양시 일산동구에 자리한 '본정손만두'를 찾아가 손만두를 중심으로 음식 이야기를 전할 예정이다. 또 다른 방문 장소는 경기 고양시 일산서구에 위치한 '아쿠아플라넷 일산'이다. 아쿠아리움의 모습을 소개하며 이색 겨울 여행의 여정을 이어간다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570353",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "본정손만두",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 고양시 일산동구 위시티로 51, 1동 1층 일부호 (식사동)",
+        "jibunAddress": "경기도 고양시 일산동구 식사동 814-78 외1필지 1동 1층 일부호",
+        "phone": "031-964-8355",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.67701038493823,
+          "lng": 126.80983844785777
+        },
+        "licenseDate": "2012-10-30",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '본정손만두' + '고양시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 854,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 855,
+          "fileId": "AgACAgUAAxUHaxpc18hMzSJPr8eUsP5eD6WTZLkAAuQUaxsNNNlULBdClwlCJc0BAAMCAAN4AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/jxRcQoPEKw0g-k4fNGhZdw/ms.jpg?updated=-62167392000"
+        },
+        {
+          "no": 2,
+          "messageId": 856,
+          "fileId": "AgACAgUAAxUHaxpc1-7OG09HStcvSI_JaQYzz4EAAuMUaxsNNNlU1A5hT7_lm7wBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20221205013550294_photo_01bed7ef13bf.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 857,
+          "fileId": "AgACAgUAAxUHaxpc2NYu5H0Z1s1TLoLEq19o07AAAuYUaxsNNNlUOCDKhPZbnM4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230104_264/16727715466161JXIe_JPEG/20221230_135130.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 858,
+          "fileId": "AgACAgUAAxUHaxpc2NhalGHgfYQ2tBXiMwWGGnAAAuUUaxsNNNlUWozmbhBe0g8BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20221021_193/16663454914201anRp_JPEG/20221021_183648.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1701-3",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "핫 플레이스 NOW",
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "백의민족",
+        "description": "이번 방송은 서울 강남구 대치동에 위치한 '은마종합상가'를 찾아가 상가 내 다양한 먹거리와 점포의 모습을 살펴보는 내용으로 진행된다. 먼저 은마종합상가 지하에 자리한 '튀김아저씨'를 소개한다. 이어 같은 상가에 위치한 '은마왕만두'를 찾아가 왕만두를 중심으로 먹거리 이야기를 전할 예정이다. 은마종합상가 지하에 자리한 '백의민족'도 이번 방송의 취재 장소에 포함됐다. 상가 곳곳에 위치한 점포를 둘러보며 은마종합상가의 다양한 모습을 소개한다. 먹거리뿐만 아니라 상가 내 다른 업종의 점포도 찾아간다. 은마종합상가 1층에 위치한 '이엠오리폼하우스'가 이번 방송에 등장한다. 또 다른 먹거리 방문 장소는 상가 지하에 자리한 '전라도죽집'이다. 튀김과 왕만두, 죽 등 다양한 먹거리와 함께 겨울철 은마종합상가의 모습을 담아낼 예정이다. 이번 '핫 플레이스 NOW'에서는 서울 강남구의 은마종합상가를 배경으로 다섯 곳의 점포를 소개한다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570351",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "백의민족",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%B0%B1%EC%9D%98%EB%AF%BC%EC%A1%B1-8m1s1oj254zg/",
+        "address": "서울 강남구 삼성로 212 은마종합상가 지하 B-1호",
+        "category": "음식점 > 한식 > 일반 한식",
+        "roadAddress": "서울 강남구 삼성로 212 은마종합상가 지하 B-1호",
+        "jibunAddress": "서울 강남구 대치동 316",
+        "phone": null,
+        "safePhone": "050713206072",
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "수제 왕모찌",
+            "price": 1300,
+            "maxPrice": null
+          },
+          {
+            "name": "쑥굴레떡",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "모찌 (24개 한 상자)",
+            "price": 24000,
+            "maxPrice": null
+          },
+          {
+            "name": "강원도 쑥 인절미 (24개 한 상자)",
+            "price": 24000,
+            "maxPrice": null
+          },
+          {
+            "name": "깨끼떡",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "쑥인절미",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "모시잎떡",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "시골증편",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "국화떡",
+            "price": null,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.4952688,
+          "lng": 127.0636992
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 859,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 860,
+          "fileId": "AgACAgUAAxUHaxpc441mdwABKYUuyfkyM3S8Zu4oAALoFGsbDTTZVLbvTQUNKZUXAQADAgADbQADPQQ",
+          "source": "https://img1.kakaocdn.net/thumb/R1280x0.fwebp/?fname=http://t1.kakaocdn.net/brunch/service/user/8CHc/image/Smwolynv_TQ5yklIIDqmTXMcz2o"
+        },
+        {
+          "no": 2,
+          "messageId": 861,
+          "fileId": "AgACAgUAAxUHaxpc49UECTJjfNYXxwKIT3hrqUwAAukUaxsNNNlUKORObadBYZkBAAMCAAN4AAM9BA",
+          "source": "https://thx.sfo2.cdn.digitaloceanspaces.com/wr/coverimages/m_11/%EB%B0%B1%EC%9D%98%EB%AF%BC%EC%A1%B1_11.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 862,
+          "fileId": "AgACAgUAAxUHaxpc5D36jlTIZsDnnsZd1DC5RuQAAuoUaxsNNNlUlej_8u1RnhgBAAMCAAN4AAM9BA",
+          "source": "http://imgnews.naver.net/image/5650/2021/08/08/0000019136_001_20210808112841431.png"
+        },
+        {
+          "no": 4,
+          "messageId": 863,
+          "fileId": "AgACAgUAAxUHaxpc40Pps0asXgn_3IkH0L4YSggAAucUaxsNNNlUYzYfuT67vssBAAMCAAN4AAM9BA",
+          "source": "https://i.pinimg.com/736x/da/9e/33/da9e337fee005ac05648f0d554fd244b.jpg"
+        }
+      ],
+      "photoAuto": 0
+    },
+    {
+      "id": "1701-4",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "생생현장",
+        "episodeTitle": null,
+        "region": "충남 금산군",
+        "place": "마당있는집",
+        "description": "이번 방송은 인삼을 주제로 서울과 충남 금산군의 여러 장소를 찾아가 인삼에 관한 이야기와 식도락 여행을 함께 소개하는 내용으로 진행된다. 서울에서는 동대문구에 위치한 '동의인삼'과 종로구에 자리한 '당봄한의원 종로점'을 찾아간다. 인삼을 소재로 진행되는 이번 방송의 취재 장소에 포함됐다. 이어 충남 금산군으로 향한다. 금산에서 소개되는 장소는 '금산수삼센터'이다. 인삼 식도락 여행의 주요 방문 장소로 수삼센터의 모습을 살펴볼 예정이다. 금산군에 위치한 '마당있는집'도 이번 방송에 등장한다. 인삼을 주제로 떠나는 식도락 여행과 함께 지역의 먹거리 이야기를 소개한다. 또 다른 방문 장소는 충남 금산군에 자리한 '제원다방'이다. 수삼센터부터 식당과 다방까지 금산의 여러 장소를 둘러보는 여정이 펼쳐진다. 이번 '생생현장'에서는 인삼을 중심으로 서울과 금산을 연결하는 이야기를 담아낸다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570348",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "마당있는집",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "충청남도 금산군 금산읍 뒷담말길 26",
+        "jibunAddress": "충청남도 금산군 금산읍 중도리 317-1",
+        "phone": "041-754-0043",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.103971143604994,
+          "lng": 127.49172900012239
+        },
+        "licenseDate": "2002-07-12",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 하도 in 노해(제주 독채팬션) (null) — 상호 불일치 (찾은 것: '하도 in 노해(제주 독채팬션)') | 2. 고기리펜션 (경기도 용인시 수지구 샘말로 108 (고기동)) — 상호 불일치 (찾은 것: '고기리펜션') | 3. 스테이고기리 (경기도 용인시 수지구 고기로377번길 101-1 (고기동)) — 상호 불일치 (찾은 것: '스테이고기리') | 4. 해누리하우스 독채 펜션 (null) — 상호 불일치 (찾은 것: '해누리하우스 독채 펜션') | 5. 용산 카페마당 (서울특별시 용산구 청파로20길 9 (한강로2가, 용산아이피아대주피오레)) — 상호 불일치 (찾은 것: '용산 카페마당') | 6. 카페여름집 (서울 광진구 뚝섬로51길 57 1층) — 상호 불일치 (찾은 것: '카페여름집') | 7. 고기리 힐링숲펜션 (경기도 용인시 수지구 샘말로 44 (고기동)) — 상호 불일치 (찾은 것: '고기리 힐링숲펜션') | 8. 강화독채펜션 (null) — 상호 불일치 (찾은 것: '강화독채펜션') | 9. 대치동 마당 (서울특별시 강남구 역삼로83길 22-2 (대치동)) — 상호 불일치 (찾은 것: '대치동 마당') | 10. 모란재펜션 (경기도 하남시 감이남로20번길 29 (감이동)) — 상호 불일치 (찾은 것: '모란재펜션')) / 인허가 '마당있는집' + '금산군' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 864,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 865,
+          "fileId": "AgACAgUAAxUHaxpc7yskw7G5vI1WwMCO-g6IOpQAAuwUaxsNNNlUJ5DONlV3O94BAAMCAAN4AAM9BA",
+          "source": "http://imgnews.naver.net/image/5324/2021/12/05/0000262955_003_20211205114605339.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 866,
+          "fileId": "AgACAgUAAxUHaxpc76iydNflJrsBzxLdKKmwixEAAusUaxsNNNlUg0-V4rKFOTcBAAMCAAN4AAM9BA",
+          "source": "http://imgnews.naver.net/image/5324/2021/08/29/0000253624_014_20210829154422706.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 867,
+          "fileId": "AgACAgUAAxUHaxpc7xTAsBy-ENBhaNJT40tmxB4AAu0UaxsNNNlUMt8fOjNINu0BAAMCAAN4AAM9BA",
+          "source": "http://imgnews.naver.net/image/5324/2021/08/29/0000253624_023_20210829154423051.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 868,
+          "fileId": "AgACAgUAAxUHaxpc77I7Pc5HFRSQeq4gC5s8HQsAAu4UaxsNNNlUXSmn3fpH4FUBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA5MDNfMTQ4/MDAxNzg4MzkyMjc4Mjgz.TySzHZjysUzpaZ_MbF4mHWBIqh7Y9BHuhJ-a2ndskH0g.kEpRzeyRQXLrDa4qCIrkfE5DodXspp5eWs8dRdXsGMog.JPEG/POST_IMAGE_ENC_20260903_083751_026.jpg"
+        }
+      ],
+      "photoAuto": 4
+    },
+    {
+      "id": "1701-5",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "생생현장",
+        "episodeTitle": null,
+        "region": "충남 금산군",
+        "place": "제원다방",
+        "description": "이번 방송은 인삼을 주제로 서울과 충남 금산군의 여러 장소를 찾아가 인삼에 관한 이야기와 식도락 여행을 함께 소개하는 내용으로 진행된다. 서울에서는 동대문구에 위치한 '동의인삼'과 종로구에 자리한 '당봄한의원 종로점'을 찾아간다. 인삼을 소재로 진행되는 이번 방송의 취재 장소에 포함됐다. 이어 충남 금산군으로 향한다. 금산에서 소개되는 장소는 '금산수삼센터'이다. 인삼 식도락 여행의 주요 방문 장소로 수삼센터의 모습을 살펴볼 예정이다. 금산군에 위치한 '마당있는집'도 이번 방송에 등장한다. 인삼을 주제로 떠나는 식도락 여행과 함께 지역의 먹거리 이야기를 소개한다. 또 다른 방문 장소는 충남 금산군에 자리한 '제원다방'이다. 수삼센터부터 식당과 다방까지 금산의 여러 장소를 둘러보는 여정이 펼쳐진다. 이번 '생생현장'에서는 인삼을 중심으로 서울과 금산을 연결하는 이야기를 담아낸다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570348",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "제원다방에서만드는 인삼샌드와 커피",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%A0%9C%EC%9B%90%EB%8B%A4%EB%B0%A9%EC%97%90%EC%84%9C%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%9D%B8%EC%82%BC%EC%83%8C%EB%93%9C%EC%99%80-%EC%BB%A4%ED%94%BC-crgyxwoz8f7g/",
+        "address": "충청남도 금산군 제원면 금강로 184",
+        "category": "음식점 > 카페/디저트 > 카페",
+        "roadAddress": "충청남도 금산군 제원면 금강로 184",
+        "jibunAddress": "충청남도 금산군 제원면 저곡리 600-2",
+        "phone": null,
+        "safePhone": null,
+        "hours": {
+          "월": null,
+          "화": "11:00~17:00",
+          "수": "11:00~17:00",
+          "목": "11:00~17:00",
+          "금": "11:00~17:00",
+          "토": "11:00~17:00",
+          "일": "11:00~17:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "월"
+        ],
+        "menu": [
+          {
+            "name": "아메리카노",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "인삼샌드 단품",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "인삼샌드 두개이상구매시",
+            "price": 14000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 36.1099885662234,
+          "lng": 127.554099297343
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 입력 상호로 시작 ('제원다방에서만드는 인삼샌드와 커피') / 충남 금산군 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 869,
+      "photoCandidates": [],
+      "photoAuto": 0
+    }
+  ],
+  "held": [
+    {
+      "place": "중남미 문화원",
+      "region": "경기 고양시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '문화원' + '고양시' / 0건"
+    },
+    {
+      "place": "은마종합상가",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '합상가' + '강남구' / 0건"
+    },
+    {
+      "place": "이엠오리폼하우스",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '하우스' + '강남구' / 0건"
+    },
+    {
+      "place": "전라도죽집",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '도죽집' + '강남구' / 0건"
+    },
+    {
+      "place": "당봄한의원 종로점",
+      "region": "서울에서는 동대문구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '한의원' + '동대문구' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "원마운트 스노우파크",
+      "region": "경기 고양시",
+      "name": "원마운트 스노우파크앤빛축제",
+      "category": "시설 > 구역내시설물 > 기타 구역내시설물"
+    },
+    {
+      "place": "아쿠아플라넷 일산",
+      "region": "경기 고양시",
+      "name": "아쿠아플라넷 일산",
+      "category": "상품 판매 > 반려동물 > 관상어"
+    },
+    {
+      "place": "동의인삼",
+      "region": "서울에서는 동대문구",
+      "name": "동의인삼",
+      "category": "상품 판매 > 종합소매 > 종합소매"
+    },
+    {
+      "place": "금산수삼센터",
+      "region": "충남 금산군",
+      "name": "금산수삼센터",
+      "category": "상품 판매 > 식품 > 기타 식품"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701",
+  "status": "pending",
+  "publishAfter": "2026-12-10T08:04:02.744Z",
+  "preparedAt": "2026-12-10T08:04:02.744Z"
+}
