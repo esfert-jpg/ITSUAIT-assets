@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-10",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224511144277",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 의정부 가성비 끝판왕 국내산 닭요리 맛집, 의정부 닭곰탕 찾는다면 무원 닭한마리",
+      "place": "무원 닭한마리",
+      "region": "경기 의정부시",
+      "dishes": [
+        "닭곰탕"
+      ],
+      "corner": "가격파괴 Why",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224511144277",
+      "postedAt": "2026-12-10T05:04:22.000Z",
+      "dishVotes": {
+        "닭곰탕": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224511152929",
+      "program": "생생정보",
+      "title": "2tv 생생정보 ㅣ[핫 플레이스 NOW] 대치동 겨울 간식 성지, 바삭함의 끝판왕 은마종합상가 튀김아저씨",
+      "place": "튀김아저씨",
+      "region": "서울 강남구",
+      "dishes": [
+        "튀김"
+      ],
+      "corner": "핫 플레이스 NOW",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224511152929",
+      "postedAt": "2026-12-10T05:10:34.000Z",
+      "dishVotes": {
+        "튀김": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224511159160",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 대치동 수제 만두 맛집 성지, 쫄깃한 식감 자랑하는 은마종합상가",
+      "place": "은마왕만두",
+      "region": "서울 강남구",
+      "dishes": [
+        "손만두"
+      ],
+      "corner": "핫 플레이스 NOW",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224511159160",
+      "postedAt": "2026-12-10T05:14:59.000Z",
+      "dishVotes": {
+        "손만두": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1415b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "가격파괴 Why",
+        "episodeTitle": null,
+        "region": "경기 의정부시",
+        "place": "무원 닭한마리",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224511144277",
+          "title": "[2TV 생생정보] 의정부 가성비 끝판왕 국내산 닭요리 맛집, 의정부 닭곰탕 찾는다면 무원 닭한마리",
+          "postedAt": "2026-12-10T05:04:22.000Z"
+        },
+        "dishHints": [
+          "닭곰탕"
+        ],
+        "dishVotes": {
+          "닭곰탕": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "무원 닭한마리",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%AC%B4%EC%9B%90-%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-x8cen5au8zjk/",
+        "address": "경기 의정부시 금오로 24 2층",
+        "category": "음식점 > 한식 > 닭/오리 요리",
+        "roadAddress": "경기 의정부시 금오로 24 2층",
+        "jibunAddress": "경기 의정부시 금오동 445-5",
+        "phone": null,
+        "safePhone": "050714280935",
+        "hours": {
+          "월": "11:00~22:00",
+          "화": "11:00~22:00",
+          "수": null,
+          "목": "11:00~22:00",
+          "금": "11:00~22:00",
+          "토": null,
+          "일": "11:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "수",
+          "토"
+        ],
+        "menu": [
+          {
+            "name": "닭 한마리",
+            "price": 26000,
+            "maxPrice": null
+          },
+          {
+            "name": "닭곰탕",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "닭 볶음탕",
+            "price": 30000,
+            "maxPrice": null
+          },
+          {
+            "name": "닭 두마리",
+            "price": 50000,
+            "maxPrice": null
+          },
+          {
+            "name": "닭 한마리반",
+            "price": 38000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.7538157,
+          "lng": 127.0684273
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 의정부시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 834,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 835,
+          "fileId": "AgACAgUAAxUHaxo1uJa_cyeMFjQo7ZDTWwuB9s8AAuMWaxsNNNFUKK7hGRuUWCYBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20241231_130/1735631462307SAgcP_JPEG/1000002216.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 836,
+          "fileId": "AgACAgUAAxUHaxo1uM-fMsRqJWWdRYxGkDBXOvUAAuQWaxsNNNFU51uSjCwuXkkBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20241209_261/1733707891874ejK5H_JPEG/1000002149.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 837,
+          "fileId": "AgACAgUAAxUHaxo1uCFAkz5S-59-loIWJFNhfRMAAuYWaxsNNNFUy5Ag7fgAAVclAQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MThfMTcw/MDAxNzgxNzc3Nzk1Mzc3.NqqsznMd70PYqRpwK6OEl80Dq3SLsUFwnvEs7tQCraAg.SAKW35rdwtivT0qQrrGa5QqeEoTSr6w1dvgebKFcDlkg.JPEG/POST_IMAGE_ENC_20260618_191447_238.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 838,
+          "fileId": "AgACAgUAAxUHaxo1uE2_EiPxwd6thVKWXt6j3AkAAuUWaxsNNNFUGgQo0IbkuaYBAAMCAAN4AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/_L2s9JRxPz_uJ1cQYtZeOw/ms.jpg?updated=-62167392000"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1415b-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "핫 플레이스 NOW",
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "튀김아저씨",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224511152929",
+          "title": "2tv 생생정보 ㅣ[핫 플레이스 NOW] 대치동 겨울 간식 성지, 바삭함의 끝판왕 은마종합상가 튀김아저씨",
+          "postedAt": "2026-12-10T05:10:34.000Z"
+        },
+        "dishHints": [
+          "튀김"
+        ],
+        "dishVotes": {
+          "튀김": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "튀김아저씨",
+        "url": "https://www.daangn.com/kr/local-profile/%ED%8A%80%EA%B9%80%EC%95%84%EC%A0%80%EC%94%A8-38whsv7g3njj/",
+        "address": "서울 강남구 삼성로 212",
+        "category": "음식점 > 분식 > 일반 분식",
+        "roadAddress": "서울 강남구 삼성로 212",
+        "jibunAddress": "서울 강남구 대치동 316",
+        "phone": "025570814",
+        "safePhone": null,
+        "hours": {
+          "월": "10:30~20:00",
+          "화": "10:30~20:00",
+          "수": "10:30~20:00",
+          "목": "10:30~20:00",
+          "금": "10:30~20:00",
+          "토": "10:30~20:00",
+          "일": null
+        },
+        "breakTime": null,
+        "closedDays": [
+          "일"
+        ],
+        "menu": [
+          {
+            "name": "국물떡볶이",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "순대",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "오징어튀김",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "새우튀김",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "고구마튀김",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "김말이튀김",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "만두튀김",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "오징어김말이튀김",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "오징어새우튀김",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "오징어고구마튀김",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "모듬튀김",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "오징어만두튀김",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "고구마김말이튀김",
+            "price": 5000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.4952576,
+          "lng": 127.0636817
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 839,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 840,
+          "fileId": "AgACAgUAAxUHaxo1wnPdZPaO5UJCMJTmlYzYJe8AAugWaxsNNNFUEdQQ92upGEUBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MTdfMjY2/MDAxNzc2NDMwODE3NTEz.DhgG9yP1PMGFCQxv_on-nuA2uAAWU9VXwJqqcQ0qQTog.cxCVFF_j610E-JL-pCUVVliUkgo5FIeT0heTcQ8JxSkg.JPEG/POST_IMAGE_ENCODING_20260417_220013_635.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 841,
+          "fileId": "AgACAgUAAxUHaxo1wnN9daNs0TlHD7TULfRZBjoAAucWaxsNNNFUFGen343am6wBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1596096553457841.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 842,
+          "fileId": "AgACAgUAAxUHaxo1wuuuAcCSIQugr3wFc8fO7G0AAukWaxsNNNFU66-DU2_HfA4BAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MTRfMjE1/MDAxNzc2MTU1NTE3MDEz.NTu2Xlkre4lMJ8M715JusLWV5y0qTXrddDXBDM8bUaQg.-aF38mN9lVtQlfGBMKNFCascWtZ-bQ0Fyv6S2-O0oBwg.JPEG/4733089F-636F-4DC0-8C81-4C94EE5FA536.jpg"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1415b-3",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-10",
+        "episode": null,
+        "corner": "핫 플레이스 NOW",
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "은마왕만두",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224511159160",
+          "title": "[2TV 생생정보] 대치동 수제 만두 맛집 성지, 쫄깃한 식감 자랑하는 은마종합상가",
+          "postedAt": "2026-12-10T05:14:59.000Z"
+        },
+        "dishHints": [
+          "손만두"
+        ],
+        "dishVotes": {
+          "손만두": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "은마왕만두",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%9D%80%EB%A7%88%EC%99%95%EB%A7%8C%EB%91%90-wvfba2mdmgkn/",
+        "address": "서울 강남구 삼성로 212 은마상가지하 b블럭 40호,41호, 42호, 43호, 44호",
+        "category": "음식점 > 한식 > 일반 한식",
+        "roadAddress": "서울 강남구 삼성로 212 은마상가지하 b블럭 40호,41호, 42호, 43호, 44호",
+        "jibunAddress": "서울 강남구 대치동 316",
+        "phone": "025557715",
+        "safePhone": null,
+        "hours": {
+          "월": "09:00~20:00",
+          "화": "09:00~20:00",
+          "수": "09:00~20:00",
+          "목": "09:00~20:00",
+          "금": "09:00~20:00",
+          "토": "09:00~20:00",
+          "일": null
+        },
+        "breakTime": null,
+        "closedDays": [
+          "일"
+        ],
+        "menu": [
+          {
+            "name": "고기만두 (8pcs)",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "김치만두 (8pcs)",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "은마시그니처모듬 (7pcs)",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "왕새우비스크만두 (5pcs)",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "왕새우비스크군만두 (5pcs)",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "황금군만두 (5pcs)",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "왕만두 [고기/김치/반반](4pcs)",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "고기 김치 반반 (8pcs)",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "불닭안심만두 (8pcs)",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "은마왕복(福)만두 (10pcs)",
+            "price": 16000,
+            "maxPrice": null
+          },
+          {
+            "name": "팥찐빵 (4pcs)",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "치즈유자찐빵 (4pcs)",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "카스맥주 330ml",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "스텔라맥주 330ml",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "음료 (콜라,제로콜라,스프라이트)",
+            "price": 2000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.4952314,
+          "lng": 127.0640751
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 843,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 844,
+          "fileId": "AgACAgUAAxUHaxo1zQGsDEpE7F9gUMwBDgpluqIAAuoWaxsNNNFUd65UKUMe-7gBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1475934551999123.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 845,
+          "fileId": "AgACAgUAAxUHaxo1zUW2YTXSzZbgfzHsPd0vhwoAAusWaxsNNNFUx_xfu6suZOIBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260919100135_photo1_73pMtTnk09f0.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 846,
+          "fileId": "AgACAgUAAxUHaxo1zZJZBaxNhQShjYkCsMV-Y2YAAuwWaxsNNNFU6kpZrU_zljIBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260402_196/1775095993806j78l8_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2026-04-02_%BF%C0%C0%FC_11.12.51.png"
+        },
+        {
+          "no": 4,
+          "messageId": 847,
+          "fileId": "AgACAgUAAxUHaxo1zYmSRpVR4sfYV1oHKQbpQZwAAu0WaxsNNNFUoP3LGg9PoNQBAAMCAAN5AAM9BA",
+          "source": "https://thingool123.godohosting.com/data/goods/editor/220119/3_134113.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1415b",
+  "status": "pending",
+  "publishAfter": "2026-12-10T05:17:02.404Z",
+  "preparedAt": "2026-12-10T05:17:02.404Z"
+}
