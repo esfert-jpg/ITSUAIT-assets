@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>네이버 원고 · itsuait</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2127;--sub:#6b7280;--line:#e3e6ea;--acc:#03c75a;--acc-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1f2226;--ink:#e8eaed;--sub:#9aa0a6;--line:#30343a;--acc:#1ec26b;--acc-ink:#0b1a10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:15px;color:var(--sub);font-weight:600;margin:4px 0 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.head b{font-size:14px;color:var(--sub)}
+.hint{font-size:12px;color:var(--sub);text-align:right}
+.btn{appearance:none;border:0;border-radius:10px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:14px;padding:8px 12px}
+.box{white-space:pre-wrap;word-break:break-all}
+#body p{margin:0}
+.title{font-size:18px;font-weight:700}
+figure{margin:0 0 12px}figure img{display:block;max-width:100%;border-radius:8px;margin-bottom:6px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+.steps{font-size:14px;color:var(--sub);margin:0;padding-left:18px}
+</style></head><body><main>
+<h1>네이버 블로그 원고 · itsuait</h1>
+<section><div class="head"><b>① 제목</b><button class="btn" data-copy="title">제목 복사</button></div><div class="box title" id="title">젬마인 크롬 자동 적용 스킬, 반복 작업 쉽게 처리하기</div></section>
+<section><div class="head"><b>② 사진</b><span class="hint">저장 → 공유 시트에서 '이미지 저장'. 또는 사진을 길게 눌러 '사진에 추가'</span></div><figure><img src="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-11/080100/blog-cover.png" alt="사진 1"><a class="btn ghost" data-img="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-11/080100/blog-cover.png" href="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-11/080100/blog-cover.png" download="itsuait-1">사진 1 저장</a></figure></section>
+<section><div class="head"><b>③ 본문 (태그 포함)</b><button class="btn" data-copy="body">본문 복사</button></div><div id="body"><p>젬마인(Gemini) 크롬 확장 프로그램에서 저장한 AI 스킬을 자동으로 적용하는 기능이 나왔어요. 덕분에 반복되는 작업을 더 편리하게 할 수 있고, 스킬 제작과 활용도 누구나 쉽게 할 수 있어요.</p><p><br></p><p>▶ 자동 적용 스킬, 어떤 변화가 있나요</p><p>기존에는 젬마인 내 저장한 스킬을 사용자가 직접 실행해야 했어요. 지금은 상황에 맞게 스킬이 자동으로 적용돼서 별도의 지시 없이도 AI가 적절하게 도움을 줘요. 예를 들면 평소 내 글투가 담긴 스킬이 있으면 이메일 초안을 작성할 때 자동으로 내 스타일로 만들어 줍니다.</p><p><br></p><p>또 다른 예로는 가족의 식품 제한 정보가 포함된 스킬이 있다면 저녁 메뉴를 계획할 때 부적합한 음식이 자동으로 걸려요. 이런 자동 적용 기능은 각각의 스킬별로 켜고 끌 수 있어 사용자가 원하는 대로 컨트롤할 수 있습니다.</p><p><br></p><p>▶ 챗으로 쉽고 안전하게 스킬 만드는 법</p><p>스킬 만들기는 크롬 내 젬마인과 대화를 나누면서 원하는 작업을 설명하면 돼요. 젬마인이 중간에 질문해서 작업 의도를 정확히 파악하고 맞춤형 스킬을 만들어 줍니다. 이렇게 만든 스킬은 기술 지식이 없더라도 누구나 만들 수 있어요.</p><p><br></p><p>또한, 만든 스킬은 바이러스토탈 검사를 거쳐 악성 코드나 피싱 링크가 포함되어 있지 않은지 확인하기 때문에 보다 안전하게 사용할 수 있어요. 라이브러리에 있는 스킬 수정이나 SKILL.md 파일의 가져오기·내보내기도 지원합니다.</p><p><br></p><p>▶ 참고 파일 활용으로 스킬 정확도 높이기</p><p>스킬에 단순 명령어만 넣는 대신 팀 스타일 가이드, 가족 음식 제한, 개인 글투 샘플 같은 참고 파일을 첨부할 수 있어요. 젬마인은 이 파일 내용을 참고해서 더 정밀하고 정확한 작업 결과를 만들어 냅니다.</p><p><br></p><p>실제로 이 기능은 초안 작성 시 팀 체크리스트와 스타일 가이드를 참고하거나, 여러 열린 탭을 체계적인 템플릿 형태로 정리할 때 사용돼요. 예산과 비교해 최적의 제품을 선택하는 작업에도 참고 자료가 큰 역할을 합니다.</p><p><br></p><p>▶ 설정과 사용법, 자주 묻는 내용 정리</p><p>젬마인 크롬 스킬 자동 적용 기능은 데스크톱 크롬 버전에서 모두 활용할 수 있고 모든 언어와 지역에서 지원돼요. 각 스킬별로 자동 적용 기능을 켜고 끌 수 있어 원하는 것만 자동으로 사용할 수 있답니다.</p><p><br></p><p>새 스킬은 크롬에서 젬마인과 대화하며 만들고, 참고 파일은 생성 단계에서 첨부하면 됩니다. 스킬 완성 후 저장할 때는 자동으로 보안 검사를 마치기 때문에 안전하게 쓸 수 있어요. 저장된 스킬은 내 계정에 보관되고 다른 도구와도 호환되도록 가져오기·내보내기가 가능해요.</p><p><br></p><p>출처: TechCrunch</p><p><br></p><p>👉 표와 원문 링크까지 정리한 글은 여기 있어요</p><p><a href="https://itsuait.blogspot.com/2026/12/blog-post.html">https://itsuait.blogspot.com/2026/12/blog-post.html</a></p><p><br></p><p>#구글 #Google #제미나이 #Gemini #AI뉴스 #IT이슈</p></div></section>
+<section><ol class="steps"><li>네이버 블로그 글쓰기를 연다</li><li>제목 복사 → 제목 칸에 붙여넣기</li><li>사진 저장 → 사진첩에서 본문 맨 위에 첨부</li><li>본문 복사 → 사진 아래에 붙여넣기 (끝의 #태그는 발행할 때 태그로 자동 등록된다)</li><li>발행 또는 예약</li></ol></section>
+</main><div id="toast"></div>
+<script>
+const D={"title":"젬마인 크롬 자동 적용 스킬, 반복 작업 쉽게 처리하기","body":"젬마인(Gemini) 크롬 확장 프로그램에서 저장한 AI 스킬을 자동으로 적용하는 기능이 나왔어요. 덕분에 반복되는 작업을 더 편리하게 할 수 있고, 스킬 제작과 활용도 누구나 쉽게 할 수 있어요.\n\n▶ 자동 적용 스킬, 어떤 변화가 있나요\n기존에는 젬마인 내 저장한 스킬을 사용자가 직접 실행해야 했어요. 지금은 상황에 맞게 스킬이 자동으로 적용돼서 별도의 지시 없이도 AI가 적절하게 도움을 줘요. 예를 들면 평소 내 글투가 담긴 스킬이 있으면 이메일 초안을 작성할 때 자동으로 내 스타일로 만들어 줍니다.\n\n또 다른 예로는 가족의 식품 제한 정보가 포함된 스킬이 있다면 저녁 메뉴를 계획할 때 부적합한 음식이 자동으로 걸려요. 이런 자동 적용 기능은 각각의 스킬별로 켜고 끌 수 있어 사용자가 원하는 대로 컨트롤할 수 있습니다.\n\n▶ 챗으로 쉽고 안전하게 스킬 만드는 법\n스킬 만들기는 크롬 내 젬마인과 대화를 나누면서 원하는 작업을 설명하면 돼요. 젬마인이 중간에 질문해서 작업 의도를 정확히 파악하고 맞춤형 스킬을 만들어 줍니다. 이렇게 만든 스킬은 기술 지식이 없더라도 누구나 만들 수 있어요.\n\n또한, 만든 스킬은 바이러스토탈 검사를 거쳐 악성 코드나 피싱 링크가 포함되어 있지 않은지 확인하기 때문에 보다 안전하게 사용할 수 있어요. 라이브러리에 있는 스킬 수정이나 SKILL.md 파일의 가져오기·내보내기도 지원합니다.\n\n▶ 참고 파일 활용으로 스킬 정확도 높이기\n스킬에 단순 명령어만 넣는 대신 팀 스타일 가이드, 가족 음식 제한, 개인 글투 샘플 같은 참고 파일을 첨부할 수 있어요. 젬마인은 이 파일 내용을 참고해서 더 정밀하고 정확한 작업 결과를 만들어 냅니다.\n\n실제로 이 기능은 초안 작성 시 팀 체크리스트와 스타일 가이드를 참고하거나, 여러 열린 탭을 체계적인 템플릿 형태로 정리할 때 사용돼요. 예산과 비교해 최적의 제품을 선택하는 작업에도 참고 자료가 큰 역할을 합니다.\n\n▶ 설정과 사용법, 자주 묻는 내용 정리\n젬마인 크롬 스킬 자동 적용 기능은 데스크톱 크롬 버전에서 모두 활용할 수 있고 모든 언어와 지역에서 지원돼요. 각 스킬별로 자동 적용 기능을 켜고 끌 수 있어 원하는 것만 자동으로 사용할 수 있답니다.\n\n새 스킬은 크롬에서 젬마인과 대화하며 만들고, 참고 파일은 생성 단계에서 첨부하면 됩니다. 스킬 완성 후 저장할 때는 자동으로 보안 검사를 마치기 때문에 안전하게 쓸 수 있어요. 저장된 스킬은 내 계정에 보관되고 다른 도구와도 호환되도록 가져오기·내보내기가 가능해요.\n\n출처: TechCrunch\n\n👉 표와 원문 링크까지 정리한 글은 여기 있어요\nhttps://itsuait.blogspot.com/2026/12/blog-post.html\n\n#구글 #Google #제미나이 #Gemini #AI뉴스 #IT이슈"};
+const toast=(m)=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400)};
+function selectCopy(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();return ok}
+async function copyText(t,el){try{await navigator.clipboard.writeText(t);return true}catch(e){return selectCopy(el)}}
+async function copyRich(el,plain){try{if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);return true}}catch(e){}return selectCopy(el)}
+document.querySelectorAll('[data-copy]').forEach((b)=>b.addEventListener('click',async()=>{const k=b.dataset.copy;const el=document.getElementById(k);const ok=k==='body'?await copyRich(el,D.body):await copyText(D[k],el);toast(ok?({title:'제목',body:'본문'}[k])+' 복사됨':'복사 실패 — 길게 눌러 직접 복사하세요')}));
+// 사진 저장: 공유 시트 → '이미지 저장' 이 사진첩으로 간다. 사파리는 클릭 뒤 await 가 끼면 share 를 거부해서 미리 받아 둔다.
+// jpg·png 가 아니면(webp 등) 브라우저에서 jpg 로 바꾼다. 네이버가 webp 를 안 받는다 (2026-10-19 사용자 실측).
+// 화면의 <img> 와 PC 내려받기 링크도 바꾼 jpg 로 갈아 끼운다. 길게 눌러 '사진에 추가' 해도 jpg 가 들어간다. 변환이 안 되면 원본 그대로 둔다.
+const IMGS=new Map();
+const toJpg=(b)=>['image/jpeg','image/png'].includes(b.type)?Promise.resolve(b):createImageBitmap(b).then((bm)=>{const c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0);return new Promise((ok,no)=>c.toBlob((j)=>j?ok(j):no(new Error('toBlob')),'image/jpeg',0.92))}).catch(()=>b);
+document.querySelectorAll('[data-img]').forEach((a)=>{const u=a.dataset.img;fetch(u,{cache:'no-store'}).then((r)=>r.ok?r.blob():Promise.reject(r.status)).then(toJpg).then((b)=>{const ext=(b.type.split('/')[1]||'png').replace('jpeg','jpg');IMGS.set(u,new File([b],(a.getAttribute('download')||'photo')+'.'+ext,{type:b.type}));if(!u.endsWith('.'+ext)){const o=URL.createObjectURL(b);const img=a.parentElement.querySelector('img');if(img)img.src=o;a.href=o}}).catch(()=>{});
+a.addEventListener('click',(e)=>{const f=IMGS.get(u);if(f&&navigator.share&&navigator.canShare&&navigator.canShare({files:[f]})){e.preventDefault();navigator.share({files:[f]}).catch((err)=>{if(err&&err.name!=='AbortError')toast('공유 실패 — 사진을 길게 눌러 사진에 추가하세요')})}})});
+</script></body></html>
