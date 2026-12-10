@@ -523,7 +523,50 @@
   "retry": [],
   "blocked": null,
   "batch": "1415b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-10T05:17:02.404Z",
-  "preparedAt": "2026-12-10T05:17:02.404Z"
+  "preparedAt": "2026-12-10T05:17:02.404Z",
+  "publishedAt": "2026-12-10T05:19:05.985Z",
+  "result": {
+    "published": [
+      {
+        "id": "1415b-1",
+        "name": "무원 닭한마리",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_10.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1415b-1.html",
+        "naverTitle": "생생정보 가격파괴 Why 경기 의정부 금오동 닭곰탕 맛집 무원 닭한마리 위치",
+        "dish": "닭곰탕",
+        "card": "tvmatjip/2026-12-10/photos/1415b-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1415b-2",
+        "name": "튀김아저씨",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_818.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1415b-2.html",
+        "naverTitle": "생생정보 핫 플레이스 NOW 서울 강남 대치동 튀김 맛집 튀김아저씨 위치",
+        "dish": "튀김",
+        "card": "tvmatjip/2026-12-10/photos/1415b-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1415b-3",
+        "name": "은마왕만두",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_481.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1415b-3.html",
+        "naverTitle": "생생정보 핫 플레이스 NOW 서울 강남 대치동 손만두 맛집 은마왕만두 위치",
+        "dish": "손만두",
+        "card": "tvmatjip/2026-12-10/photos/1415b-3-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
