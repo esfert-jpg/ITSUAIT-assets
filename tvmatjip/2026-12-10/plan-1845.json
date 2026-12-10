@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-10",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298121",
+    "airDate": "2026-12-10",
+    "episode": 2663
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298121",
+      "program": "생생정보",
+      "title": "'생생정보' 실내에서 즐기는 이색 겨울 여행, 고양 가볼 만한 곳",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298099",
+      "program": "생생정보",
+      "title": "'생생정보' K-인삼 먹거리·닭곰탕 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 1,
+  "skipped": [
+    "중남미 문화원",
+    "비비하우스",
+    "원마운트 스노우파크",
+    "본정손만두",
+    "아쿠아플라넷 일산",
+    "동의인삼",
+    "금산수삼센터",
+    "마당있는집",
+    "제원다방",
+    "무원 닭한마리",
+    "튀김아저씨",
+    "은마왕만두",
+    "전라도죽집",
+    "백의민족",
+    "이엠오리폼하우스"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "당봄한의원 종로점",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '한의원' + '종로구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-10T09:46:03.371Z"
+}
