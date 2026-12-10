@@ -117,7 +117,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1715",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-10T08:16:25.703Z",
-  "preparedAt": "2026-12-10T08:16:25.703Z"
+  "preparedAt": "2026-12-10T08:16:25.703Z",
+  "publishedAt": "2026-12-10T08:17:06.991Z",
+  "result": {
+    "published": [
+      {
+        "id": "1715-1",
+        "name": "신동랩",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-10_01239230642.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1715-1.html",
+        "naverTitle": "생방송 투데이 12월 10일 맛있는 퇴근 경기 화성 맛집 신동랩 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-10/photos/1715-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
