@@ -621,7 +621,74 @@
   "retry": [],
   "blocked": null,
   "batch": "1701",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-10T08:04:02.744Z",
-  "preparedAt": "2026-12-10T08:04:02.744Z"
+  "preparedAt": "2026-12-10T08:04:02.744Z",
+  "publishedAt": "2026-12-10T08:07:10.238Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701-1",
+        "name": "비비하우스",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-10.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1701-1.html",
+        "naverTitle": "생생정보 12월 10일 장PD의 AI 여행기 경기 고양 풍동 맛집 비비하우스 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-10/photos/1701-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1701-2",
+        "name": "본정손만두",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-10_0935673258.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1701-2.html",
+        "naverTitle": "생생정보 12월 10일 장PD의 AI 여행기 경기 고양 식사동 손만두 맛집 본정손만두 위치",
+        "dish": "손만두",
+        "card": "tvmatjip/2026-12-10/photos/1701-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1701-3",
+        "name": "백의민족",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-10_01941088915.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1701-3.html",
+        "naverTitle": "생생정보 12월 10일 핫 플레이스 NOW 서울 강남 대치동 맛집 백의민족 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-10/photos/1701-3-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1701-4",
+        "name": "마당있는집",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-10_0609975993.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1701-4.html",
+        "naverTitle": "생생정보 12월 10일 생생현장 충남 금산 맛집 마당있는집 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-10/photos/1701-4-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1701-5",
+        "name": "제원다방에서만드는 인삼샌드와 커피",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-10_0843605347.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-10/naver/1701-5.html",
+        "naverTitle": "생생정보 12월 10일 생생현장 충남 금산 맛집 제원다방에서만드는 인삼샌드와 커피 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-10/photos/1701-5-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
