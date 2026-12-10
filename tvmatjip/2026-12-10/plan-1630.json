@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298206",
+    "airDate": "2026-12-10",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298206",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 고창 장어·천안 열대과일 체험…오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 1,
+  "skipped": [
+    "건강뜰농장",
+    "수명가장어",
+    "트로핑고"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "자연생활건강",
+      "region": "경남 함양군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '활건강' + '함양군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1630",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-10T07:31:03.682Z"
+}
