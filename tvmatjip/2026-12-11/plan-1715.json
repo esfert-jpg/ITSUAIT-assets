@@ -319,7 +319,50 @@
   "retry": [],
   "blocked": null,
   "batch": "1715",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-11T08:16:51.360Z",
-  "preparedAt": "2026-12-11T08:16:51.360Z"
+  "preparedAt": "2026-12-11T08:16:51.360Z",
+  "publishedAt": "2026-12-11T08:18:41.968Z",
+  "result": {
+    "published": [
+      {
+        "id": "1715-1",
+        "name": "소소막창",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-11.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1715-1.html",
+        "naverTitle": "생방송 투데이 12월 11일 맛불 작전 서울 용산 보광동 막창 맛집 소소막창 위치",
+        "dish": "막창",
+        "card": "tvmatjip/2026-12-11/photos/1715-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1715-2",
+        "name": "목포낙지마을",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-11_0137211992.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1715-2.html",
+        "naverTitle": "생방송 투데이 12월 11일 맛불 작전 서울 마포 성산동 낙지 맛집 목포낙지마을 위치",
+        "dish": "낙지",
+        "card": "tvmatjip/2026-12-11/photos/1715-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1715-3",
+        "name": "수정분식",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-11_01697710628.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1715-3.html",
+        "naverTitle": "생방송 투데이 12월 11일 인생분식 경기 안산 일동 분식 맛집 수정분식 위치",
+        "dish": "분식",
+        "card": "tvmatjip/2026-12-11/photos/1715-3-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
