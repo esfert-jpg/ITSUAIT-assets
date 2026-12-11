@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298962",
+    "airDate": "2026-12-11",
+    "episode": 2664
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298962",
+      "program": "생생정보",
+      "title": "'생생정보' 대중교통으로 즐기는 용인 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298958",
+      "program": "생생정보",
+      "title": "'생생정보' 부천 삼겹살구이 정식 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "용인중앙시장",
+    "고향순대",
+    "레포밸리 용인지점",
+    "스시율",
+    "카페 민가",
+    "온리쿠키 용인점",
+    "용인포은아트홀",
+    "아르피아타워",
+    "KJA도래울점프클럽",
+    "빌리언복싱짐 고촌점",
+    "경민대학교",
+    "엄마네 삼겹살 부천중동본점"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-11T09:45:51.969Z"
+}
