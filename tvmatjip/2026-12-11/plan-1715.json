@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-11",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299046",
+    "airDate": "2026-12-11",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299046",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 용산 막창·마포 낙지·안산 분식 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1715-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": "오늘의 맛불 작전! 쫄깃한 한판 승부",
+        "region": "서울 용산구",
+        "place": "소소막창 한남본점",
+        "description": "[맛불 작전] 오늘의 맛불 작전! 쫄깃한 한판 승부 '맛불 작전'에서는 쫄깃한 식감을 공통 주제로 막창과 낙지 맛집의 대결을 선보인다. 막창 맛집으로 소개되는 곳은 서울 용산구에 위치한 '소소막창 한남본점'이다. 막창을 중심으로 쫄깃한 식감을 살린 먹거리를 소개할 예정이다. 이에 맞서는 낙지 맛집은 서울 마포구에 자리한 '목포낙지마을'이다. 막창과 낙지라는 서로 다른 식재료를 중심으로 두 음식점의 맛 대결을 조명한다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299046",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "소소막창",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 용산구 보광로 9, 1층 (보광동)",
+        "jibunAddress": "서울특별시 용산구 보광동 91-1",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.525594053492384,
+          "lng": 127.00130815709171
+        },
+        "licenseDate": "2019-09-23",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '소소막창' + '용산구' / 입력 상호의 일부만 상호로 씀 ('소소막창')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 898,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 899,
+          "fileId": "AgACAgUAAxUHaxuxWUFY5oNKbh-Ah1ohX0hJ7YYAAu8VaxsNNOFUKJ052SADYIIBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/story/1778468251996144.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 900,
+          "fileId": "AgACAgUAAxUHaxuxWWh7lNQ68KcSaP7ZeRtSSvYAAvAVaxsNNOFU-Z2tOUmr4oYBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1647249752723050.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 901,
+          "fileId": "AgACAgUAAxUHaxuxWuMIpI7Np5w5jDGqZf2vC6MAAvIVaxsNNOFUJQ7rAAHI2fIEAQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA3MDJfMTQ4/MDAxNzgyOTM0ODMyOTA4.vhOkWg2b2rWBtFXeINENGxGewr1iuqSwUg_gf_S86Jgg.5FSfuYhvaV4WagC-xNXN947hzKA1Ix9Z8GeBtsoBl3og.JPEG/PostEncodingTask.3A8C6AFD-B9EA-4562-969E-A7F088E8B954.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 902,
+          "fileId": "AgACAgUAAxUHaxuxWsEuAUVKjj6KHW6OPTSnjGIAAvEVaxsNNOFUTKC7wG5mH5cBAAMCAAN4AAM9BA",
+          "source": "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w750&src=http%3A%2F%2Fblogpfthumb.phinf.naver.net%2FMjAyMjA5MjNfMzAg%2FMDAxNjYzOTM5NDY1NDgx.QdEEq_bfyhdZRLQdcOEEC7QmCyfGtg0jbAIGmffSiowg.8_i0qUjsx4qew_GbnC7ufg4M1vLFjlPOvCQywWv0Z0og.JPEG.sedoce%2FKakaoTalk_20220923_204340981.jpg%2FKakaoTalk_20220923_204340981.jpg"
+        }
+      ],
+      "photoAuto": 3
+    },
+    {
+      "id": "1715-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": "오늘의 맛불 작전! 쫄깃한 한판 승부",
+        "region": "서울 마포구",
+        "place": "목포낙지마을",
+        "description": "[맛불 작전] 오늘의 맛불 작전! 쫄깃한 한판 승부 '맛불 작전'에서는 쫄깃한 식감을 공통 주제로 막창과 낙지 맛집의 대결을 선보인다. 막창 맛집으로 소개되는 곳은 서울 용산구에 위치한 '소소막창 한남본점'이다. 막창을 중심으로 쫄깃한 식감을 살린 먹거리를 소개할 예정이다. 이에 맞서는 낙지 맛집은 서울 마포구에 자리한 '목포낙지마을'이다. 막창과 낙지라는 서로 다른 식재료를 중심으로 두 음식점의 맛 대결을 조명한다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299046",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "목포낙지마을",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 마포구 월드컵로32길 11 (성산동)",
+        "jibunAddress": "서울특별시 마포구 성산동 278-41",
+        "phone": "02-333-1032",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.562522009934064,
+          "lng": 126.90534290729055
+        },
+        "licenseDate": "2001-11-01",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '목포낙지마을' + '마포구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 903,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 904,
+          "fileId": "AgACAgUAAxUHaxuxY_IszEaQ7J8soL_chmFqJ0AAAvMVaxsNNOFUAAHOl2bxY3cVAQADAgADbQADPQQ",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20240217100818_photo1_c160b0b86aa1.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 905,
+          "fileId": "AgACAgUAAxUHaxuxY7eoBlaaUD1m_03uw70sjREAAvQVaxsNNOFUBxA4WDwNTyMBAAMCAAN4AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/MTACk5-mdu-UjVWhXnV0Cg/ms.jpg?updated=-62167392000"
+        },
+        {
+          "no": 3,
+          "messageId": 906,
+          "fileId": "AgACAgUAAxUHaxuxZOOPAAGKbXjlvDG8RNqtkrUIAAL2FWsbDTThVJyPFGZMsLBtAQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MjNfMjYy/MDAxNzg3NDg5MTU0MjEw.3wAC44Mt_RVp0hcHOkYpTOp9P4JqOt_Epm204fQy65wg.-TN5p4Xl3NdBYX7f4nh_F_4XPkPEtXR5eyb5wwQvdOMg.JPEG/PostEncodingTask.4632D3E3-A3DD-428E-A7C1-F2FFCE10EF70.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 907,
+          "fileId": "AgACAgUAAxUHaxuxYx9q--x37Uh0mRZnX8kKcbEAAvUVaxsNNOFUhVRqpiT0uSIBAAMCAAN4AAM9BA",
+          "source": "https://search.pstatic.net/common/?autoRotate=true&type=w560_sharpen&src=https%3A%2F%2Fmyplace-phinf.pstatic.net%2F20210821_253%2F1629523325341lA9yt_JPEG%2Fupload_08e918a6b6f38616be073e51179f7647.jpeg"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1715-3",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": "인생분식",
+        "episodeTitle": "동심이 머무는 자리",
+        "region": "경기 안산시",
+        "place": "수정분식",
+        "description": "[인생분식] 동심이 머무는 자리 '인생분식'에서는 경기 안산시 상록구에 위치한 '수정분식'을 찾아간다. 동심이 머무는 자리라는 주제에 맞춰 어린 시절의 추억을 떠올리게 하는 분식과 음식점에 담긴 이야기를 전할 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299046",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "수정분식",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%88%98%EC%A0%95%EB%B6%84%EC%8B%9D-h5urfe723ebu/",
+        "address": "경기 안산시 상록구 구룡서길 1",
+        "category": "음식점 > 분식 > 일반 분식",
+        "roadAddress": "경기 안산시 상록구 구룡서길 1",
+        "jibunAddress": "경기 안산시 상록구 일동 87-15",
+        "phone": "0314380491",
+        "safePhone": null,
+        "hours": {
+          "월": "12:00~19:00",
+          "화": "12:00~19:00",
+          "수": "12:00~19:00",
+          "목": "12:00~19:00",
+          "금": "12:00~19:00",
+          "토": null,
+          "일": null
+        },
+        "breakTime": null,
+        "closedDays": [
+          "토",
+          "일"
+        ],
+        "menu": [
+          {
+            "name": "떡볶이",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "순대",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "김밥",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "말이김밥",
+            "price": 1500,
+            "maxPrice": null
+          },
+          {
+            "name": "라면",
+            "price": 4000,
+            "maxPrice": null
+          },
+          {
+            "name": "어묵",
+            "price": 700,
+            "maxPrice": null
+          },
+          {
+            "name": "슬러시 작은컵",
+            "price": 1000,
+            "maxPrice": null
+          },
+          {
+            "name": "콜팝",
+            "price": 2500,
+            "maxPrice": null
+          },
+          {
+            "name": "콜떡",
+            "price": 2500,
+            "maxPrice": null
+          },
+          {
+            "name": "와플",
+            "price": 3000,
+            "maxPrice": null
+          },
+          {
+            "name": "소떡소떡",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "회오리감자",
+            "price": 4000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.312114,
+          "lng": 126.8669491
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "4순위 / 상호 완전 일치 / 경기 안산시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 908,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 909,
+          "fileId": "AgACAgUAAxUHaxuxcmqGCVCiJuOKzqoG1tuSc_AAAvgVaxsNNOFUNjXBtCa0-aIBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220706_126/1657086463287zsq88_JPEG/IMG_20220706_4.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 910,
+          "fileId": "AgACAgUAAxUHaxuxcrlmYoQrJZo4MSzUqEWU6KYAAvcVaxsNNOFU8rFK5tKEWD4BAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220712_289/1657607083300cn35R_JPEG/IMG_20220712_2.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 911,
+          "fileId": "AgACAgUAAxUHaxuxcj4e_8glhY8-O_lN-6gxEcAAAvkVaxsNNOFU74pHdGntb2MBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220712_49/1657607162625Km7fO_JPEG/IMG_20220712_1.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 912,
+          "fileId": "AgACAgUAAxUHaxuxclyDCTjfxlBess6YT4stKfQAAvoVaxsNNOFUZGAjZsSGOtEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220706_78/1657086437553AnXIw_JPEG/IMG_20220706_3.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "pending",
+  "publishAfter": "2026-12-11T08:16:51.360Z",
+  "preparedAt": "2026-12-11T08:16:51.360Z"
+}
