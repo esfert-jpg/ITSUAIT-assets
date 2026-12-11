@@ -375,7 +375,50 @@
   "retry": [],
   "blocked": null,
   "batch": "1431b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-11T05:32:14.017Z",
-  "preparedAt": "2026-12-11T05:32:14.017Z"
+  "preparedAt": "2026-12-11T05:32:14.017Z",
+  "publishedAt": "2026-12-11T05:33:56.266Z",
+  "result": {
+    "published": [
+      {
+        "id": "1431b-1",
+        "name": "엄마네삼겹살",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_11.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1431b-1.html",
+        "naverTitle": "생생정보 결정적 한 수 경기 부천 중동 삼겹살구이 정식 맛집 엄마네삼겹살 위치",
+        "dish": "삼겹살구이 정식",
+        "card": "tvmatjip/2026-12-11/photos/1431b-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1431b-2",
+        "name": "고향순대",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_935.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1431b-2.html",
+        "naverTitle": "생생정보 교통카드면 충분해 경기 용인 김량장동 순대국밥 맛집 고향순대 위치",
+        "dish": "순대국밥",
+        "card": "tvmatjip/2026-12-11/photos/1431b-2-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1431b-3",
+        "name": "스시율",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_543.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1431b-3.html",
+        "naverTitle": "생생정보 경기 용인 보정동 초밥 회 맛집 스시율 위치",
+        "dish": "초밥",
+        "card": "tvmatjip/2026-12-11/photos/1431b-3-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
