@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=570607",
+    "airDate": "2026-12-11",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570607",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 경남 거제 올리브잎 소개, 이색 농산물",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570606",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 충북 충주 엄정면 찾아, 목계2구 마을 이야기",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570604",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 강원 원주 막국수 식당 소개, 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "올리브정원",
+    "신촌막국수"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1545",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-11T06:45:46.817Z"
+}
