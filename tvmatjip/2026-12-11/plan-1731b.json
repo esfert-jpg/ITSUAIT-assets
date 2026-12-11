@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224512670916",
+      "program": "생방송 투데이",
+      "title": "[생방송투데이 안산 떡볶이맛집]생방송투데이 인생분식, 경기도 안산시 떡볶이 맛집 분식집 주차 위치 예약 포장정보",
+      "place": "인생분식",
+      "region": "경기 안산시",
+      "dishes": [
+        "떡볶이",
+        "찰순대",
+        "김말이"
+      ],
+      "corner": "인생분식",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224512670916",
+      "postedAt": "2026-12-11T08:28:03.000Z",
+      "dishVotes": {
+        "떡볶이": 1,
+        "찰순대": 1,
+        "김말이": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "인생분식",
+      "region": "경기 안산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '생분식' + '안산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1731b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-11T08:31:57.302Z"
+}
