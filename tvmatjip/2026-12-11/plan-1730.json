@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1182525",
+    "airDate": "2026-12-11",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1182525",
+      "program": "생방송 투데이",
+      "title": "막창부터 낙지까지...11일 '생방송 투데이' 맛집 어디길래",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 5,
+  "skipped": [
+    "목포낙지마을"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "AI 픽크타임",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '크타임' + '마포구' / 0건"
+    },
+    {
+      "place": "투데이 있슈",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '이있슈' + '마포구' / 0건"
+    },
+    {
+      "place": "대반지",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '대반지' + '마포구' / 0건"
+    },
+    {
+      "place": "인생분식",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '생분식' + '마포구' / 0건"
+    },
+    {
+      "place": "소소막창 한남본점",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '소막창' + '마포구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1730",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-11T08:31:37.207Z"
+}
