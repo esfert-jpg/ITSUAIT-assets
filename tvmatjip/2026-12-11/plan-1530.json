@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-11",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298968",
+    "airDate": "2026-12-11",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298968",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 원주 막국수·충주 목계마을·거제 올리브잎, 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1530-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "강원특별자치도 원주시",
+        "place": "신촌막국수",
+        "description": "강원특별자치도 원주시에서는 지역 식당인 '신촌막국수'를 소개한다. 막국수는 메밀을 주재료로 사용하는 강원도의 대표적인 향토 음식 가운데 하나이다. 메밀로 만든 면에 육수를 부어 먹거나 양념장을 넣어 비벼 먹는 방식으로 즐길 수 있다. 막국수의 주재료인 메밀은 메밀전과 메밀전병, 메밀묵 등 강원도의 다양한 향토 음식에도 활용된다. 충북 충주시에서는 엄정면에 자리한 목계2구 마을을 찾아간다. 전국 각지의 농어촌과 지역 주민들의 생활상을 소개해 온 프로그램은 이번 충주 편을 통해 목계2구 마을에 관한 이야기를 전할 예정이다. 경남 거제시에서는 올리브잎을 소개한다. 관련 장소로 방송에서 안내된 곳은 거제시에 위치한 '올리브정원'이다. 올리브나무는 물푸레나무과에 속하는 상록수로 지중해 연안에서 널리 재배되는 식물이다. 열매는 식용과 올리브유의 원료로 사용되며 잎은 차 등의 재료로 활용된다. 올리브잎은 길쭉하고 좁은 형태로 앞면은 녹색, 뒷면은 은빛이 감도는 회녹색을 띠는 것이 특징이다. 말린 올리브잎을 따뜻한 물에 우려 차로 즐기기도 한다. 강원 원주의 막국수 식당부터 충북 충주의 목계2구 마을, 경남 거제의 올리브잎까지 각 지역의 먹거리와 마을 이야기에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298968",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "신촌막국수",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%8B%A0%EC%B4%8C%EB%A7%89%EA%B5%AD%EC%88%98-tgxqoccmmnas/",
+        "address": "강원 원주시 치악로 1325-16 1층",
+        "category": "음식점 > 한식 > 국수/냉면",
+        "roadAddress": "강원 원주시 치악로 1325-16 1층",
+        "jibunAddress": "강원 원주시 관설동 1219-8",
+        "phone": "0337615454",
+        "safePhone": null,
+        "hours": {
+          "월": "11:00~19:30",
+          "화": "11:00~19:30",
+          "수": null,
+          "목": "11:00~19:30",
+          "금": "11:00~19:30",
+          "토": null,
+          "일": "11:00~19:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "수",
+          "토"
+        ],
+        "menu": [
+          {
+            "name": "물막국수",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "비빔막국수",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "막국수 곱배기",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "칼옹심이(2인이상 주문가능)",
+            "price": 11000,
+            "maxPrice": null
+          },
+          {
+            "name": "순옹심이(2인이상 주문가능)",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "메밀부침",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "수육 소 (150g)",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "수육 대(400g)+명태회무침",
+            "price": 35000,
+            "maxPrice": null
+          },
+          {
+            "name": "도토리묵무침",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "명태회 추가",
+            "price": 6000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.3055773,
+          "lng": 127.9760634
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 강원 원주시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 892,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 893,
+          "fileId": "AgACAgUAAxUHaxuYvrYmWE4NAgwngEc6v_Ja6hAAAqgVaxsNNOFUT1zOltG9jnoBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20210524_291/16218557647893vEqB_JPEG/eezmLD7Sj1iWwZWfcm8I3K9B.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 894,
+          "fileId": "AgACAgUAAxUHaxuYvuwO_hnns5nHqZhd6bURhXwAAqoVaxsNNOFUHZ6Lp9h8uqgBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MTZfMjkw/MDAxNzg2ODYwNDkwMzU3.ynq_LCZXJYBBuiZyuw11S3ZdXwszj-WToz2BFisapecg.LxRbQ57oC5mqXjCp2geT9giNhO73QUL6VMU7P89hdzMg.JPEG/POST_IMAGE_ENC_20260816_150727_419.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 895,
+          "fileId": "AgACAgUAAxUHaxuYv-mq8_pLGhX8SWuSISsFOCIAAqsVaxsNNOFUQSSvqnTinysBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MDJfMjQ4/MDAxNzc1MTE2NzQ0MjE1.-RsED0kFHGDMZI3HOc9mdQ23wmVCU1u6ZGZGC1yk-ccg.1CQHg8Zi3nq_C-1XGJi3foTMMmwAHfPJ5XrddjQGcaEg.JPEG/6E7ACF7D-E034-425F-A202-9D32DFD51A44.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 896,
+          "fileId": "AgACAgUAAxUHaxuYvkJw3ssU7IPRxWTQXAT-S1MAAqkVaxsNNOFUTsdSX8z9BsUBAAMCAANtAAM9BA",
+          "source": "https://tong.visitkorea.or.kr/cms/resource/99/2011599_image2_1.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [],
+  "excluded": [
+    {
+      "place": "올리브정원",
+      "region": "경남 거제시",
+      "name": "메르드 거제 올리브 정원",
+      "category": "개인 > 의례/행사 > 여행 서비스"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1530",
+  "status": "pending",
+  "publishAfter": "2026-12-11T06:31:27.599Z",
+  "preparedAt": "2026-12-11T06:31:27.599Z"
+}
