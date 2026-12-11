@@ -172,7 +172,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1530",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-11T06:31:27.599Z",
-  "preparedAt": "2026-12-11T06:31:27.599Z"
+  "preparedAt": "2026-12-11T06:31:27.599Z",
+  "publishedAt": "2026-12-11T06:32:23.452Z",
+  "result": {
+    "published": [
+      {
+        "id": "1530-1",
+        "name": "신촌막국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6-12-11.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-11/naver/1530-1.html",
+        "naverTitle": "6시 내고향 12월 11일 강원 원주 관설동 막국수 맛집 신촌막국수 위치",
+        "dish": "막국수",
+        "card": "tvmatjip/2026-12-11/photos/1530-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
