@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-11",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224512434434",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 방영 부천 중동 추억의 손맛 삼겹살구이 정식, 엄마네 삼겹살 부천중동본점안녕하세요!",
+      "place": "엄마네 삼겹살 부천중동본점",
+      "region": "경기 부천시",
+      "dishes": [
+        "삼겹살구이 정식"
+      ],
+      "corner": "결정적 한 수",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224512434434",
+      "postedAt": "2026-12-11T05:23:11.000Z",
+      "dishVotes": {
+        "삼겹살구이 정식": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224512439220",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ스마트한 용인 여행, 대중교통으로 떠나는 처인구 순대국밥 성지 고향순대",
+      "place": "고향순대",
+      "region": "경기 용인시",
+      "dishes": [
+        "순대국밥"
+      ],
+      "corner": "교통카드면 충분해",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224512439220",
+      "postedAt": "2026-12-11T05:26:50.000Z",
+      "dishVotes": {
+        "순대국밥": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224512443694",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ방영 용인 기흥구 죽전로 일식 성지, 죽전 초밥 맛집 스시율",
+      "place": "스시율",
+      "region": "경기 용인시",
+      "dishes": [
+        "초밥",
+        "회"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224512443694",
+      "postedAt": "2026-12-11T05:30:25.000Z",
+      "dishVotes": {
+        "초밥": 1,
+        "회": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1431b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": "결정적 한 수",
+        "episodeTitle": null,
+        "region": "경기 부천시",
+        "place": "엄마네 삼겹살 부천중동본점",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224512434434",
+          "title": "2TV 생생정보ㅣ 방영 부천 중동 추억의 손맛 삼겹살구이 정식, 엄마네 삼겹살 부천중동본점안녕하세요!",
+          "postedAt": "2026-12-11T05:23:11.000Z"
+        },
+        "dishHints": [
+          "삼겹살구이 정식"
+        ],
+        "dishVotes": {
+          "삼겹살구이 정식": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "엄마네삼겹살",
+        "url": null,
+        "address": null,
+        "category": "식육(숯불구이)",
+        "roadAddress": "경기도 부천시 원미구 조마루로297번길 51 (중동, 유진빌딩 101,102,105,106호)",
+        "jibunAddress": "경기도 부천시 원미구 중동 1133-2 유진빌딩 101,102,105,106호",
+        "phone": "032-322-2992",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.50011625674327,
+          "lng": 126.77597395232922
+        },
+        "licenseDate": "1999-02-22",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '엄마네삼' + '부천시' / 입력 상호의 일부만 상호로 씀 ('엄마네삼겹살')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 878,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 879,
+          "fileId": "AgACAgUAAxUHaxuKymem7WbOhw5-Q2-8u93Y2TMAAoIVaxsNNOFUu_SuPAIsassBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230422_89/1682127760734aMfYR_JPEG/1682127037548-19.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 880,
+          "fileId": "AgACAgUAAxUHaxuKyiuPU58j_0OYsfViwUfmujAAAoQVaxsNNOFU9Rz7Hz25kMEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230407_126/1680853082939nDVyI_JPEG/20230404_171950.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 881,
+          "fileId": "AgACAgUAAxUHaxuKyu4-MmrSnpTPvglC3xE4hR8AAoMVaxsNNOFUJ-Rat6Qx6jwBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230407_245/1680853078271OIuvM_JPEG/20230404_172607.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 882,
+          "fileId": "AgACAgUAAxUHaxuKy1uBqlT1BdBMuU_ul1NIEHwAAoUVaxsNNOFU_VdOPEAffIUBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230419_143/1681887205549oosL6_JPEG/20230404_182702.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1431b-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": "교통카드면 충분해",
+        "episodeTitle": null,
+        "region": "경기 용인시",
+        "place": "고향순대",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224512439220",
+          "title": "2TV 생생정보 ㅣ스마트한 용인 여행, 대중교통으로 떠나는 처인구 순대국밥 성지 고향순대",
+          "postedAt": "2026-12-11T05:26:50.000Z"
+        },
+        "dishHints": [
+          "순대국밥"
+        ],
+        "dishVotes": {
+          "순대국밥": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "고향순대",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 용인시 처인구 금령로99번길 15, 104호 (김량장동)",
+        "jibunAddress": "경기도 용인시 처인구 김량장동 133-37 104호",
+        "phone": "031-336-1010",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.236967030452,
+          "lng": 127.20667985947532
+        },
+        "licenseDate": "2010-04-09",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 고향순대국 (서울 관악구 신림로 275) — 다른 시군구 (서울 관악구 신림로 275) | 2. 고향순대국 (서울 광진구 뚝섬로55길 16) — 다른 시군구 (서울 광진구 뚝섬로55길 16) | 3. 고향순대국 (서울 금천구 독산로38길 20) — 다른 시군구 (서울 금천구 독산로38길 20) | 4. 고향순대국 (서울특별시 영등포구 영중로 60) — 다른 시군구 (서울특별시 영등포구 영중로 60) | 5. 고향순대국 (서울 중랑구 면목로44길 18) — 다른 시군구 (서울 중랑구 면목로44길 18) | 6. 고향순대국염소탕 (경기도 광명시 하안로287번길 13 (하안동)) — 다른 시군구 (경기도 광명시 하안로287번길 13 (하안동)) | 7. 고향순대국 (서울 중구 퇴계로39길 24) — 다른 시군구 (서울 중구 퇴계로39길 24) | 8. 고향순대국 (서울특별시 영등포구 영등포동5가 4-1) — 다른 시군구 (서울특별시 영등포구 영등포동5가 4-1) | 9. 고향순대국 (서울특별시 중구 퇴계로85길 13) — 다른 시군구 (서울특별시 중구 퇴계로85길 13) | 10. 고향순대국밥 (서울 은평구 통일로 843) — 다른 시군구 (서울 은평구 통일로 843)) / 인허가 '고향순대' + '용인시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 883,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 884,
+          "fileId": "AgACAgUAAxUHaxuK1ICBmoVC4NX04FhT4dBoFMMAAoYVaxsNNOFUyMTEYpRYyNUBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220913_18/1663030544063xubRz_JPEG/%C3%BB%C1%D6%BC%F8%B4%EB%B1%B9%B9%E4_%285%29.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 885,
+          "fileId": "AgACAgUAAxUHaxuK1Hi2hSUoDpsYjjTGcWG7oR4AAokVaxsNNOFUdLH8YrcPvagBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220911_272/166289394597673Rje_JPEG/20220908_174630.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 886,
+          "fileId": "AgACAgUAAxUHaxuK1JbQGtkWqPtBuLVl9RoYMKIAAogVaxsNNOFUFPAb8rcc5GgBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20231003_202/1696296998753Qnt97_JPEG/20231003_103541.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 887,
+          "fileId": "AgACAgUAAxUHaxuK1C4eW45Zqm7vwf3kgQnArn0AAocVaxsNNOFUGvObzBOXp7YBAAMCAAN4AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/-syaFl0uePg77oxnRb2OAg/ms.jpg?updated=-62167392000"
+        }
+      ],
+      "photoAuto": 4
+    },
+    {
+      "id": "1431b-3",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-11",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경기 용인시",
+        "place": "스시율",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224512443694",
+          "title": "2TV 생생정보 ㅣ방영 용인 기흥구 죽전로 일식 성지, 죽전 초밥 맛집 스시율",
+          "postedAt": "2026-12-11T05:30:25.000Z"
+        },
+        "dishHints": [
+          "초밥",
+          "회"
+        ],
+        "dishVotes": {
+          "초밥": 1,
+          "회": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "스시율",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%EC%8B%9C%EC%9C%A8-8bxp42ek8ihx/",
+        "address": "경기 용인시 기흥구 죽전로15번길 7-4",
+        "category": "음식점 > 일식 > 초밥",
+        "roadAddress": "경기 용인시 기흥구 죽전로15번길 7-4",
+        "jibunAddress": "경기 용인시 기흥구 보정동 1187-8",
+        "phone": "0318981125",
+        "safePhone": null,
+        "hours": {
+          "월": "11:30~21:30",
+          "화": "11:30~21:30",
+          "수": null,
+          "목": "11:30~21:30",
+          "금": "11:30~21:30",
+          "토": null,
+          "일": "11:30~21:30"
+        },
+        "breakTime": {
+          "월": "15:30~17:30",
+          "화": "15:30~17:30",
+          "목": "15:30~17:30",
+          "금": "15:30~17:30",
+          "일": "15:30~17:00"
+        },
+        "closedDays": [
+          "수",
+          "토"
+        ],
+        "menu": [
+          {
+            "name": "커플세트",
+            "price": 49000,
+            "maxPrice": null
+          },
+          {
+            "name": "런치초밥A",
+            "price": 17000,
+            "maxPrice": null
+          },
+          {
+            "name": "모듬사시미",
+            "price": 55000,
+            "maxPrice": null
+          },
+          {
+            "name": "참치회덮밥",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "율초밥10p",
+            "price": 17000,
+            "maxPrice": null
+          },
+          {
+            "name": "특선초밥 12p",
+            "price": 21000,
+            "maxPrice": null
+          },
+          {
+            "name": "스페샬초밥13p",
+            "price": 28000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.3213564,
+          "lng": 127.1100164
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 용인시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 888,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 889,
+          "fileId": "AgACAgUAAxUHaxuK3SSUq8F9dY83rSVzLc2fM7IAAooVaxsNNOFU_EamaL2FA08BAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1554190152397240.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 890,
+          "fileId": "AgACAgUAAxUHaxuK3bxwBqHMvtumsBAbrPu_Z3QAAosVaxsNNOFUkjWH8B1S03gBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAxMDFfMTgy/MDAxNzY3MjMzNjgyNjA1.JUQ5G8jYo0zSqaRR9AUNs3dJGqya0Dd7e4DucCLW6AUg.SR5k8ocKS1DuocWXDBtmOnkZwkJeWtFrFd8x1wXTtc4g.JPEG/POST_IMAGE_ENCODING_20260101_111441_510.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1431b",
+  "status": "pending",
+  "publishAfter": "2026-12-11T05:32:14.017Z",
+  "preparedAt": "2026-12-11T05:32:14.017Z"
+}
