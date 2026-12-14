@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571078",
+    "airDate": "2026-12-14",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571078",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 성남 한식 맛집, 황금빛 알 품은 간장게장과 보리굴비",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571077",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 영등포 장작구이 맛집, 참나무 향을 더한 고기 한 판",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 2,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1815-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-14",
+        "episode": null,
+        "corner": "대식가",
+        "episodeTitle": null,
+        "region": "경기도 성남시",
+        "place": "행복한 소풍",
+        "description": "이날 방송에서는 경기도 성남시에 위치한 '행복한 소풍'을 찾아 고기 요리와 해산물 요리를 아우르는 다채로운 한식 메뉴를 선보인다. 먼저 소개되는 메뉴는 숯불 직화 석쇠불고기다. 석쇠를 이용해 숯불에 직접 굽는 불고기는 고기의 풍미와 숯불 특유의 향을 함께 즐길 수 있는 음식이다. 이어 황금빛 알을 품은 간장게장도 등장한다. 간장 양념의 짭조름한 감칠맛과 게살, 알의 풍미를 함께 즐길 수 있는 간장게장은 밥과 곁들이기 좋은 대표적인 한식 메뉴로 꼽힌다. 맨밥도 별미로 변신시키는 보리굴비 역시 이날 방송에서 소개된다. 굴비 특유의 깊은 감칠맛과 쫀득한 식감이 특징인 보리굴비는 담백하면서도 짭조름한 맛을 즐길 수 있는 음식이다. 숯불 향을 입힌 석쇠불고기부터 간장게장과 보리굴비까지, 각기 다른 풍미를 지닌 한식 메뉴를 통해 풍성한 밥상의 매력을 전할 예정이다. 다채로운 한식 요리를 소개하는 SBS '생방송 투데이'는 14일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=571078",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "행복한소풍",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 성남시 수정구 달래내로 407, 1층, 2층 (상적동)",
+        "jibunAddress": "경기도 성남시 수정구 상적동 216-2 1층, 2층",
+        "phone": "031-754-3392",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.42987849651176,
+          "lng": 127.07169330340454
+        },
+        "licenseDate": "2018-06-05",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '행복한소풍' + '성남시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 934,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 935,
+          "fileId": "AgACAgUAAxUHax-z5NfptVC2TT2879YBMVji8tQAAoUUaxts9QFV6Y4AAXv8E2gUAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20230315_158/1678857046025hrMFt_JPEG/KakaoTalk_20230314_143650455.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 936,
+          "fileId": "AgACAgUAAxUHax-z5GnkR5ACHjoycMSLGtYvn0MAAoQUaxts9QFVJ8wpgZr5o0QBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230315_127/167885704548118Clu_JPEG/KakaoTalk_20230314_143636148.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 937,
+          "fileId": "AgACAgUAAxUHax-z5Pte1AriFeexem5k7F_oix4AAoYUaxts9QFVqDogRArzi00BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230315_221/16788570454474RQj6_JPEG/KakaoTalk_20230314_143025384.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 938,
+          "fileId": "AgACAgUAAxUHax-z5AF5WJhLV_VpnEkkwAfCtrAAAocUaxts9QFVTd-rSQNQFG0BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230315_10/1678857142130Gg8Gw_JPEG/KakaoTalk_20230314_143644764.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1815-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-14",
+        "episode": null,
+        "corner": "대식가",
+        "episodeTitle": null,
+        "region": "서울 영등포구",
+        "place": "참나무장작구이 갈막집",
+        "description": "이날 방송에서는 서울 영등포구에 위치한 '참나무장작구이 갈막집'을 찾아 참나무 장작을 활용한 고기구이의 매력을 살펴본다. 참나무 장작구이는 장작불 특유의 은은한 훈연 향과 고기의 풍미를 함께 즐길 수 있는 것이 특징이다. 일반적인 고기구이와는 또 다른 매력을 지닌 장작구이 한 판이 이날 방송의 주요 메뉴로 등장한다. 고기구이와 함께 소개되는 또 다른 메뉴는 갈매기살을 듬뿍 넣은 된장밥이다. 구수한 된장의 풍미에 갈매기살을 더한 음식으로, 고기구이와 함께 든든한 식사를 즐길 수 있는 메뉴다. 갈매기살 특유의 식감과 된장의 구수한 맛이 어우러진 된장밥은 참나무 장작구이와 더불어 이날 방송에서 집중적으로 소개될 예정이다. 참나무 장작을 활용한 고기구이부터 갈매기살을 더한 된장밥까지, 다채로운 고기 요리를 만나볼 수 있는 SBS '생방송 투데이'는 14일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=571077",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "참나무장작구이 갈막집",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 영등포구 경인로 863, 1층 (영등포동3가)",
+        "jibunAddress": "서울특별시 영등포구 영등포동3가 11-6 1층",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.51729462716852,
+          "lng": 126.90855671303277
+        },
+        "licenseDate": "2013-02-18",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '참나무장' + '영등포구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 939,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 940,
+          "fileId": "AgACAgUAAxUHax-z85QU_QfkUBmq7fRp0DJJ4NQAAokUaxts9QFV3ybqGSvEW88BAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261028124427376_photo_c218644dcde4.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 941,
+          "fileId": "AgACAgUAAxUHax-z82GrD_MKoLSv1-a3F31yZwMAAooUaxts9QFVu1Rk2deYwecBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260810_107/1786341831224r8CAC_JPEG/KakaoTalk_20260804_220208666_19.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 942,
+          "fileId": "AgACAgUAAxUHax-z84tdUi_isYUkyiNG4wVbqkcAAowUaxts9QFV1phc8a7Al2cBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260818_295/1787055415386TAxz4_JPEG/DSC00631.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 943,
+          "fileId": "AgACAgUAAxUHax-z83yPwvLFwAisRJXs88dP-XYAAosUaxts9QFVnWwxb5RrQa4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260818_39/17870554380262eLlj_JPEG/DSC00745.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1815",
+  "status": "pending",
+  "publishAfter": "2026-12-14T09:16:35.979Z",
+  "preparedAt": "2026-12-14T09:16:35.979Z"
+}
