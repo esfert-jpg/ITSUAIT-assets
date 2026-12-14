@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-14",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224515817951",
+      "program": "생생정보",
+      "title": "2TV 생생정보 l군포 보양식 맛집 진한 국물이 일품인 군포 옛터 오리백숙",
+      "place": "옛터 오리백숙",
+      "region": "경기 군포시",
+      "dishes": [
+        "오리백숙"
+      ],
+      "corner": "오늘 또 방문 스타밥집",
+      "people": [
+        "가수 미스김"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224515817951",
+      "postedAt": "2026-12-14T07:51:34.000Z",
+      "dishVotes": {
+        "오리백숙": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224515832738",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ안양 횟집 24년 전통 얼음 위 활어회가 일품인 안양 여자수산",
+      "place": "여자수산",
+      "region": "경기 안양시",
+      "dishes": [
+        "활어회"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224515832738",
+      "postedAt": "2026-12-14T08:00:52.000Z",
+      "dishVotes": {
+        "활어회": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-14",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경기 안양시",
+        "place": "여자수산",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224515832738",
+          "title": "2TV 생생정보 ㅣ안양 횟집 24년 전통 얼음 위 활어회가 일품인 안양 여자수산",
+          "postedAt": "2026-12-14T08:00:52.000Z"
+        },
+        "dishHints": [
+          "활어회"
+        ],
+        "dishVotes": {
+          "활어회": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "여자수산 안양본점",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%97%AC%EC%9E%90%EC%88%98%EC%82%B0-%EC%95%88%EC%96%91%EB%B3%B8%EC%A0%90-omxwoys4isv2/",
+        "address": "경기도 안양시 동안구 관악대로 76",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "경기도 안양시 동안구 관악대로 76",
+        "jibunAddress": "경기도 안양시 동안구 비산동 559",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.397767655467,
+          "lng": 126.932739602014
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 입력 상호로 시작 ('여자수산 안양본점') / 경기 안양시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 927,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 928,
+          "fileId": "AgACAgUAAxUHax-ijE8l7TN_fM5NflXoyAsfxgUAAgcUaxts9QFVh0AOX_F4rxMBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250302_72/1740913758364THmvn_JPEG/001.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 929,
+          "fileId": "AgACAgUAAxUHax-ijGK4Xzl9CaKwUqP03G03NAQAAgYUaxts9QFVOMu16mLlnAkBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA5MjJfMjg0/MDAxNzkwMDY5NTI2NDA0.AAa8WcDi4DfYZxyMo01hPpbBuepNKKGLvX3oa75ykQog.Z_nTdLp9ZTLCzr2BXQ0Mo7gDdhI7QKV9u0QhhKdx1Tog.JPEG/PostEncodingTask.3AFFC00E-E53A-46A0-A400-518300ACA9D6.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 930,
+          "fileId": "AgACAgUAAxUHax-ijdgWXVP4zitx3HFFxS2i4XUAAggUaxts9QFV3pFbKR9KqLQBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250322_81/1742612074257dz3bz_JPEG/250314_%BF%A9%C0%DA%BC%F6%BB%EA_0.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 931,
+          "fileId": "AgACAgUAAxUHax-ijKoplpCbWruFYHy-zLmXxOAAAgUUaxts9QFV7sXFAyHbjXkBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20210416_99/1618541116008pSPJ8_JPEG/0stYje56utUK6DPYDaRozaNi.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "옛터 오리백숙",
+      "region": "경기 군포시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '리백숙' + '군포시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701b",
+  "status": "pending",
+  "publishAfter": "2026-12-14T08:02:22.206Z",
+  "preparedAt": "2026-12-14T08:02:22.206Z"
+}
