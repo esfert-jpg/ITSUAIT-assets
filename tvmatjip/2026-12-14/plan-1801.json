@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571076",
+    "airDate": "2026-12-14",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571076",
+      "program": "생생정보",
+      "title": "'생생정보' 어메이징 코리안, 스페인에서 새로운 삶을 시작한 박병주 씨",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571075",
+      "program": "생생정보",
+      "title": "'생생정보' 태조 왕건의 흔적을 찾아 떠나는 안양 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571073",
+      "program": "생생정보",
+      "title": "'생생정보' 가수 미스김의 단골 맛집, 군포 오리백숙",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 2,
+  "skipped": [
+    "여자수산 안양본점",
+    "옛터"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "홍두깨손칼국수 2호점",
+      "region": "경기도 안양시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '홍두깨손칼국수' + '안양시' / 3건이라 자동 선택 안 함: 홍두깨손칼국수, 홍두깨손칼국수, 홍두깨손칼국수2"
+    },
+    {
+      "place": "오늘 또 방문: 스타밥집",
+      "region": "경기도 군포시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '타밥집' + '군포시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1801",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-14T09:01:57.904Z"
+}
