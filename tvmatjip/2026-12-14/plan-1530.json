@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=570959",
+    "airDate": "2026-12-14",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570959",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 청어 과메기, 겨울철 별미 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570955",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 논산 고추냉이상추와 유럽채소 눈길",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570953",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 거제 이수도, 하루 세끼 제공하는 1일 3식 숙박 소개",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "영덕청어과메기농수산",
+    "허부만 농장",
+    "세종육묘장",
+    "초록이들",
+    "더 좋은 농원",
+    "어부의 만찬"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1530",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-14T06:30:58.432Z"
+}
