@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-14",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300704",
+    "airDate": "2026-12-14",
+    "episode": 2665
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300704",
+      "program": "생생정보",
+      "title": "'생생정보' 떠나요 이야기로, 안양 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300701",
+      "program": "생생정보",
+      "title": "'생생정보' 가수 미스김의 단골 오리백숙 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 4,
+  "skipped": [
+    "홍두깨손칼국수 2호점",
+    "여자수산 안양본점"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "안양사",
+      "region": "경기 안양시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '안양사' + '안양시' / 0건"
+    },
+    {
+      "place": "안양박물관",
+      "region": "경기 안양시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '박물관' + '안양시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "안양중앙시장",
+      "region": "경기 안양시",
+      "name": "안양중앙시장",
+      "category": "상품 판매 > 기타 상품 판매 > 기타 상품"
+    },
+    {
+      "place": "삼막사",
+      "region": "경기 안양시",
+      "name": "삼막사",
+      "category": "기업/기관/단체 > 종교 > 사찰"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-14T09:46:20.064Z"
+}
