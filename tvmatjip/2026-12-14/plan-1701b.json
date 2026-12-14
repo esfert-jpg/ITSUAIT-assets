@@ -156,7 +156,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1701b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-14T08:02:22.206Z",
-  "preparedAt": "2026-12-14T08:02:22.206Z"
+  "preparedAt": "2026-12-14T08:02:22.206Z",
+  "publishedAt": "2026-12-14T08:03:09.057Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701b-1",
+        "name": "여자수산 안양본점",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_14.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-14/naver/1701b-1.html",
+        "naverTitle": "생생정보 경기 안양 비산동 활어회 맛집 여자수산 안양본점 위치",
+        "dish": "활어회",
+        "card": "tvmatjip/2026-12-14/photos/1701b-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
