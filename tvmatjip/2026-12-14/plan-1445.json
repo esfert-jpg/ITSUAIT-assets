@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-14",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300561",
+    "airDate": "2026-12-14",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300561",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 충남 논산 농산물·경북 영덕 청어 과메기, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 6,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1445-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-14",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경남 거제시",
+        "place": "어부의 만찬",
+        "description": "경남 거제시에서는 1일 3식 숙박 시설인 '어부의 만찬'을 소개한다. 거제시 장목면에 속한 이수도에 자리한 곳으로, 숙박과 함께 세 끼의 식사를 제공하는 방식으로 운영된다. 1박 3식은 하룻밤을 묵으면서 세 끼의 식사를 제공받는 숙박 형태이다. 식사 장소를 별도로 찾아다니는 번거로움을 줄이고 섬의 자연환경과 먹거리를 함께 경험할 수 있다는 특징이 있다. 충남 논산시에서는 딸기와 고추냉이상추, 유럽채소, 레드향을 소개한다. 딸기와 관련해 방송에서 안내된 곳은 '허부만 농장'이다. 논산은 국내 대표적인 딸기 생산지 가운데 하나로, 딸기는 달콤한 맛과 향을 지닌 겨울철 대표 과일이다. 고추냉이상추를 재배하는 '세종육묘장'도 소개한다. 고추냉이상추는 고추냉이를 연상시키는 알싸한 맛이 특징으로, 쌈 채소로 활용하거나 육류 요리에 곁들여 먹을 수 있다. 유럽채소와 관련해 소개되는 곳은 '초록이들'이다. 유럽채소는 품종에 따라 잎의 색상과 모양, 식감 등이 다양하며 샐러드와 샌드위치 등 여러 요리에 활용된다. 레드향과 관련해서는 논산시에 위치한 '더 좋은 농원'을 소개한다. 레드향은 감귤류의 교잡 품종으로 붉은빛이 도는 껍질과 풍부한 과즙, 높은 당도가 특징인 겨울철 과일이다. 경북 영덕군에서는 청어 과메기를 소개한다. 관련 업체로 방송에서 안내된 곳은 '영덕청어과메기농수산'이다. 과메기는 청어나 꽁치를 겨울철 차가운 바람에 얼리고 녹이는 과정을 반복하며 말린 수산 가공식품이다. 전통적으로 청어를 이용해 만들었으며 이후 꽁치를 활용한 과메기도 널리 보급됐다. 청어 과메기는 특유의 고소한 풍미와 쫀득한 식감이 특징이다. 김과 미역, 다시마 등의 해조류에 마늘과 쪽파, 고추 등을 곁들이고 초고추장을 더해 쌈으로 즐기기도 한다. 경남 거제의 1일 3식 숙박부터 충남 논산의 딸기와 고추냉이상추, 유럽채소, 레드향, 경북 영덕의 청어 과메기까지 각 지역의 먹거리와 여행 이야기에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300561",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "어부의만찬",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%96%B4%EB%B6%80%EC%9D%98%EB%A7%8C%EC%B0%AC-qcsg18xgqujz/",
+        "address": "경상남도 거제시 장목면 이수도길 57",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "경상남도 거제시 장목면 이수도길 57",
+        "jibunAddress": "경상남도 거제시 장목면 시방리 178-7",
+        "phone": "0551231234",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 34.9677595580348,
+          "lng": 128.725728011289
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "6순위 / 상호 완전 일치 / 경남 거제시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 916,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 917,
+          "fileId": "AgACAgUAAxUHax-C6Z9S4TvVMBwsaMDiU94_-wYAAncTaxts9QFVhRcFBbV_Nx8BAAMCAAN5AAM9BA",
+          "source": "http://imgnews.naver.net/image/5570/2023/05/16/0000002373_006_20230516130028798.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 918,
+          "fileId": "AgACAgUAAxUHax-C6c7K7dXgK38K82cAAW2-0OPjAAJ2E2sbbPUBVe_26ivWLQQNAQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjlfMTE5/MDAxNzc3NDQwMzI3NDE5.W9Tn51arDa67s0HIBshOYmdb0Y0mLsOQcSu4DLMtDFAg.xZHdtfufgIcm9RJxEvq73IZTb5Nr25L-VIDTYbHRp1Ug.JPEG/POST_IMAGE_ENCODING_20260429_142526_434.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 919,
+          "fileId": "AgACAgUAAxUHax-C6co8pPIAAWk83qSuIjIWTA53AAJ0E2sbbPUBVU1ptCexhTvAAQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjlfMjM2/MDAxNzc3NDQwMzI5OTk0.hl7TBhJhd-hZR3g_bFxhSFDViHYarxq1Rho-KVWHNTMg.yY21-tK2mBdmyRfeeQogwYbbfqx2kM_Sx_2IiILeBv8g.JPEG/POST_IMAGE_ENCODING_20260429_142526_739.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 920,
+          "fileId": "AgACAgUAAxUHax-C6XtKdu4vrGEOF6DA2KU0SZ0AAnUTaxts9QFV2rjP6THgmdYBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjlfMTg0/MDAxNzc3NDQwMzI4Nzg2.1C4IIFrka-agvFPkooCC9QMmGwGT-IxRPtpnJkL_A2sg.Cmhghts4uxI3xIxK_j519wggcA3tJ3wcjyorDzpXF5wg.JPEG/POST_IMAGE_ENCODING_20260429_142526_591.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1445-2",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-14",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충남 논산시",
+        "place": "초록이들",
+        "description": "경남 거제시에서는 1일 3식 숙박 시설인 '어부의 만찬'을 소개한다. 거제시 장목면에 속한 이수도에 자리한 곳으로, 숙박과 함께 세 끼의 식사를 제공하는 방식으로 운영된다. 1박 3식은 하룻밤을 묵으면서 세 끼의 식사를 제공받는 숙박 형태이다. 식사 장소를 별도로 찾아다니는 번거로움을 줄이고 섬의 자연환경과 먹거리를 함께 경험할 수 있다는 특징이 있다. 충남 논산시에서는 딸기와 고추냉이상추, 유럽채소, 레드향을 소개한다. 딸기와 관련해 방송에서 안내된 곳은 '허부만 농장'이다. 논산은 국내 대표적인 딸기 생산지 가운데 하나로, 딸기는 달콤한 맛과 향을 지닌 겨울철 대표 과일이다. 고추냉이상추를 재배하는 '세종육묘장'도 소개한다. 고추냉이상추는 고추냉이를 연상시키는 알싸한 맛이 특징으로, 쌈 채소로 활용하거나 육류 요리에 곁들여 먹을 수 있다. 유럽채소와 관련해 소개되는 곳은 '초록이들'이다. 유럽채소는 품종에 따라 잎의 색상과 모양, 식감 등이 다양하며 샐러드와 샌드위치 등 여러 요리에 활용된다. 레드향과 관련해서는 논산시에 위치한 '더 좋은 농원'을 소개한다. 레드향은 감귤류의 교잡 품종으로 붉은빛이 도는 껍질과 풍부한 과즙, 높은 당도가 특징인 겨울철 과일이다. 경북 영덕군에서는 청어 과메기를 소개한다. 관련 업체로 방송에서 안내된 곳은 '영덕청어과메기농수산'이다. 과메기는 청어나 꽁치를 겨울철 차가운 바람에 얼리고 녹이는 과정을 반복하며 말린 수산 가공식품이다. 전통적으로 청어를 이용해 만들었으며 이후 꽁치를 활용한 과메기도 널리 보급됐다. 청어 과메기는 특유의 고소한 풍미와 쫀득한 식감이 특징이다. 김과 미역, 다시마 등의 해조류에 마늘과 쪽파, 고추 등을 곁들이고 초고추장을 더해 쌈으로 즐기기도 한다. 경남 거제의 1일 3식 숙박부터 충남 논산의 딸기와 고추냉이상추, 유럽채소, 레드향, 경북 영덕의 청어 과메기까지 각 지역의 먹거리와 여행 이야기에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300561",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "초록이들",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%B4%88%EB%A1%9D%EC%9D%B4%EB%93%A4-ft4k2q688bxb/",
+        "address": "충청남도 논산시 연산면 백일헌로 204-123",
+        "category": "음식점 > 양식 > 포케/샐러드",
+        "roadAddress": "충청남도 논산시 연산면 백일헌로 204-123",
+        "jibunAddress": "충청남도 논산시 연산면 송산리 538-4",
+        "phone": "050425424274",
+        "safePhone": null,
+        "hours": {
+          "월": "24시간",
+          "화": "24시간",
+          "수": "24시간",
+          "목": "24시간",
+          "금": "24시간",
+          "토": "24시간",
+          "일": "24시간"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "유럽샐러드 700g",
+            "price": 6900,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 36.2264161307943,
+          "lng": 127.162910326706
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 충남 논산시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 921,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 922,
+          "fileId": "AgACAgUAAxUHax-C9cNNGm_wexL3Blly4cjxFywAAngTaxts9QFVS_17Po0Z8kwBAAMCAAN4AAM9BA",
+          "source": "https://imgfiles-cdn.plaync.com/file/LineageM/download/20220622152453-0A07Z72p5Ra2OMpoEXdR0-v4"
+        },
+        {
+          "no": 2,
+          "messageId": 923,
+          "fileId": "AgACAgUAAxUHax-C9dPuj0HQlxB9HQ-ki9BgNVMAAnoTaxts9QFVLdbQ75eL4y8BAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEyMDhfMjIw/MDAxNzk2NzQwNjM4NzY2.HJFrJbjPDEXQ449xHhMR8xUmZKU7KAR4zolL_54jtrYg.c-BFJrXoUVKgkMZ9DNPJPpZ9J3qPlSCa-dowpShTxEog.JPEG/POST_IMAGE_ENC_20261208_233637_030.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 924,
+          "fileId": "AgACAgUAAxUHax-C9XzlMBEN4TXSPRHUNaGDSTwAAnkTaxts9QFV0JsrdKWVLB8BAAMCAAN5AAM9BA",
+          "source": "https://yt3.googleusercontent.com/vAE89rEc9-uZkwYao2zukr7BUdpVAJOUAACtM8GOveextblB6SpUKQXi3__iAv21XmWjXx6W3w=s900-c-k-c0x00ffffff-no-rj"
+        },
+        {
+          "no": 4,
+          "messageId": 925,
+          "fileId": "AgACAgUAAxUHax-C9ZUL_BLTS_dvkxO2ngABUMOpAAJ7E2sbbPUBVUq9UUHVxFThAQADAgADdwADPQQ",
+          "source": "https://img1.daumcdn.net/thumb/R1280x0.fjpg/?fname=http://t1.daumcdn.net/brunch/service/user/8hjj/image/IOvQMVvyzUDlUQuIBfdL4lej00o.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "허부만 농장",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '만농장' + '논산시' / 0건"
+    },
+    {
+      "place": "세종육묘장",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '육묘장' + '논산시' / 0건"
+    },
+    {
+      "place": "더 좋은 농원",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '은농원' + '논산시' / 0건"
+    },
+    {
+      "place": "영덕청어과메기농수산",
+      "region": "경북 영덕군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '농수산' + '영덕군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1445",
+  "status": "pending",
+  "publishAfter": "2026-12-14T05:47:33.941Z",
+  "preparedAt": "2026-12-14T05:47:33.941Z"
+}
