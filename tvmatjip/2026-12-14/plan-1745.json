@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1183108",
+    "airDate": "2026-12-14",
+    "episode": 2665
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1183108",
+      "program": "생생정보",
+      "title": "가수 미스김이 단골로 찾는 뜨끈한 오리백숙…'생생정보' 오늘 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "옛터"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-14T08:45:54.327Z"
+}
