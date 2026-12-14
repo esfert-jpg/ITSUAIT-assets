@@ -181,7 +181,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1815",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-14T09:16:35.979Z",
-  "preparedAt": "2026-12-14T09:16:35.979Z"
+  "preparedAt": "2026-12-14T09:16:35.979Z",
+  "publishedAt": "2026-12-14T09:17:56.479Z",
+  "result": {
+    "published": [
+      {
+        "id": "1815-1",
+        "name": "행복한소풍",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-14.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-14/naver/1815-1.html",
+        "naverTitle": "생방송 투데이 12월 14일 대식가 경기 성남 상적동 석쇠불고기 간장게장 보리굴비 맛집 행복한소풍 위치",
+        "dish": "석쇠불고기",
+        "card": "tvmatjip/2026-12-14/photos/1815-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1815-2",
+        "name": "참나무장작구이 갈막집",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-14_01599934887.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-14/naver/1815-2.html",
+        "naverTitle": "생방송 투데이 12월 14일 대식가 서울 영등포 참나무장작구이 된장밥 맛집 참나무장작구이 갈막집 위치",
+        "dish": "참나무장작구이",
+        "card": "tvmatjip/2026-12-14/photos/1815-2-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
