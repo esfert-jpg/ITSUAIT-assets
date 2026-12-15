@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571325",
+    "airDate": "2026-12-15",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571325",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' UDT, 신림·흑석동에서 만나는 색다른 맛의 조합",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571290",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 진도 아리랑전복, 바다에서 만나는 대표 수산물",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571263",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 영주 무섬마을, 옛 정취를 간직한 고택에서의 하룻밤",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "신림양면소",
+    "정묘당1987 중대 본점",
+    "만죽재"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1801",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-15T09:01:10.023Z"
+}
