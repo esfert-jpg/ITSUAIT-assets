@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-15",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224517023511",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ강남 한우 미나리곰탕 능이수육전골 맛집 강남구청역 미래옥",
+      "place": "미래옥",
+      "region": "서울 강남구",
+      "dishes": [
+        "한우 미나리곰탕",
+        "능이수육전골"
+      ],
+      "corner": "쌍두맛차",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224517023511",
+      "postedAt": "2026-12-15T05:18:44.000Z",
+      "dishVotes": {
+        "한우 미나리곰탕": 1,
+        "능이수육전골": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224517029595",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ화성 딸기체험농장 달콤한 수확이 가득한 화성 치유앤 농장",
+      "place": "치유앤 농장",
+      "region": "경기 화성시",
+      "dishes": [
+        "딸기"
+      ],
+      "corner": "해피 벌(고)쓰(고)데이",
+      "people": [
+        "서태훈"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224517029595",
+      "postedAt": "2026-12-15T05:23:15.000Z",
+      "dishVotes": {
+        "딸기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224517033836",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 화성 서신면 연포탕 낙지무침 맛집 화성 삼성낙지칼국수",
+      "place": "삼성낙지칼국수",
+      "region": "경기 화성시",
+      "dishes": [
+        "연포탕",
+        "낙지무침",
+        "칼국수"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224517033836",
+      "postedAt": "2026-12-15T05:26:30.000Z",
+      "dishVotes": {
+        "연포탕": 1,
+        "낙지무침": 1,
+        "칼국수": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1431b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-15",
+        "episode": null,
+        "corner": "쌍두맛차",
+        "episodeTitle": null,
+        "region": "서울 강남구",
+        "place": "미래옥",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224517023511",
+          "title": "2TV 생생정보 ㅣ강남 한우 미나리곰탕 능이수육전골 맛집 강남구청역 미래옥",
+          "postedAt": "2026-12-15T05:18:44.000Z"
+        },
+        "dishHints": [
+          "한우 미나리곰탕",
+          "능이수육전골"
+        ],
+        "dishVotes": {
+          "한우 미나리곰탕": 1,
+          "능이수육전골": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "미래옥",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%AF%B8%EB%9E%98%EC%98%A5-nj7kb14zfdkm/",
+        "address": "서울특별시 강남구 선릉로129길 25 (논현동)",
+        "category": "음식점 > 기타 음식점 > 기타 음식",
+        "roadAddress": "서울특별시 강남구 선릉로129길 25 (논현동)",
+        "jibunAddress": "서울특별시 강남구 논현동 243-3 제이제이포리원",
+        "phone": "050425303828",
+        "safePhone": null,
+        "hours": {
+          "월": "11:00~22:00",
+          "화": "11:00~22:00",
+          "수": "11:00~22:00",
+          "목": "11:00~22:00",
+          "금": "11:00~22:00",
+          "토": "11:00~22:00",
+          "일": "11:00~22:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.5157347321052,
+          "lng": 127.039495904511
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 952,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 953,
+          "fileId": "AgACAgUAAxUHayDQ62r6QVuYPaijdU8wjPG76F0AAp4Saxt8qwhVpqXJKNcZDVYBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEwMjRfMTIw/MDAxNzkyODQ3MDg4NTA0.f6PEY9mqNilvODC7GahPyFBO75nwynRisj6ktY692ecg.C4zd8wyJsUvYP0n0W2qGCJNhdwFwPY1TmVNzcc__8Jwg.JPEG/PostEncodingTask.3811D093-465C-47C1-B8CA-BF84EB32E1A1.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 954,
+          "fileId": "AgACAgUAAxUHayDQ6xYk6nGOUtE207KtTkyRvD0AApsSaxt8qwhVrPkuypB9AXwBAAMCAAN5AAM9BA",
+          "source": "https://www.bluer.co.kr/images/bluer_1e806dec3014473186e3990fe44d3f82.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 955,
+          "fileId": "AgACAgUAAxUHayDQ63IGuz19K5x8VKK47pXa45AAApwSaxt8qwhVcnvmB0C-170BAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEyMTRfMjQ0/MDAxNzk3MjExODM5NjUw.dSZ1ZLvJ7ADHh88cRyEyDdk6jorUS27tiZ2c87S-gPEg.9PI1_Ivp18_LMk0KPIXDHo_M0RkSg9BGdnaPkao2jiwg.JPEG/PostEncodingTask.759724F1-B46E-496C-845E-644C6E97E564.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 956,
+          "fileId": "AgACAgUAAxUHayDQ65neiwlJqzm6iPrXZnkts4kAAp0Saxt8qwhVHA2X4ui0QZ0BAAMCAAN5AAM9BA",
+          "source": "https://ugc-images.catchtable.co.kr/shop/manager/images/56ed5b94543a40dc9bb8692d4077e5f6"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1431b-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-15",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경기 화성시",
+        "place": "삼성낙지칼국수",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224517033836",
+          "title": "2TV 생생정보ㅣ 화성 서신면 연포탕 낙지무침 맛집 화성 삼성낙지칼국수",
+          "postedAt": "2026-12-15T05:26:30.000Z"
+        },
+        "dishHints": [
+          "연포탕",
+          "낙지무침",
+          "칼국수"
+        ],
+        "dishVotes": {
+          "연포탕": 1,
+          "낙지무침": 1,
+          "칼국수": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "삼성낙지칼국수",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%82%BC%EC%84%B1%EB%82%99%EC%A7%80%EC%B9%BC%EA%B5%AD%EC%88%98-78o7bsud8by4/",
+        "address": "경기 화성시 만세구 서신면 바다뜰길 100",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "경기 화성시 만세구 서신면 바다뜰길 100",
+        "jibunAddress": "경기 화성시 만세구 서신면 매화리 310-2",
+        "phone": "0313569077",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "낙지무침(작은접시)",
+            "price": 45000,
+            "maxPrice": null
+          },
+          {
+            "name": "연포탕(작은냄비)",
+            "price": 45000,
+            "maxPrice": null
+          },
+          {
+            "name": "바지락 칼국수",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "바지락 덮밥",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "칼국수 사리",
+            "price": 5000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.1672132,
+          "lng": 126.7057092
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 화성시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 957,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 958,
+          "fileId": "AgACAgUAAxUHayDQ-zz6rEqFHDQQ2RvnUsNB098AAqASaxt8qwhVNYQa-l9xVTMBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA1MDlfMTAw/MDAxNzc4MjU0NDM4NTk4.4c0HlSx3JG88n0O7T91MLzpSnINLH-Z-984V7Tpdcasg.plpqIhB48sk7iVLHvghT7PiipH2zYjfH-IPV_XsWn-Ig.JPEG/POST_IMAGE_ENCODING_20260509_003358_235.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 959,
+          "fileId": "AgACAgUAAxUHayDQ-_TBr_Dqvk55jETffVnwbocAAqESaxt8qwhVJVIDH-yrOQYBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA5MDdfMjcg/MDAxNzg4NzYyOTg1NzI4.eeJEi4qjKIbZuS0wK35vnui1yGfxSZy02_dowRAYfFMg.O4A5f_KFXXGdo-DKkbF9Fwqaj0-nL441LqQ0xdF4jvog.JPEG/PostEncodingTask.C0DB82EF-8815-4EEF-861A-7B37268000E9.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 960,
+          "fileId": "AgACAgUAAxUHayDQ-18yZSsbpARxWTRRK96fcjMAAp8Saxt8qwhVap6xCUufaGoBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20241129080915_photo1_7b6e45391d43.webp"
+        },
+        {
+          "no": 4,
+          "messageId": 961,
+          "fileId": "AgACAgUAAxUHayDQ-7zHLuHJ9Z-HI3kCJWa7IYMAAqISaxt8qwhVJs4x4XmloGQBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA1MDlfMTM4/MDAxNzc4MjU0NDQwMTgw.mqHIp4DNRFjUAmfFm-CDPUqnsxPDI6uyYZqplKykTEsg.OBvXF8wb1ZgGDnlUGndPibGAgYXDj2bDodss3pV1IAEg.JPEG/POST_IMAGE_ENCODING_20260509_003358_530.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "치유앤 농장",
+      "region": "경기 화성시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '앤농장' + '화성시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1431b",
+  "status": "pending",
+  "publishAfter": "2026-12-15T05:32:43.938Z",
+  "preparedAt": "2026-12-15T05:32:43.938Z"
+}
