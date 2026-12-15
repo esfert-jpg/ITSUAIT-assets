@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-15",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224517045192",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 효자 부부의 따뜻한 한옥 일기, 전남 영암 한옥스테이 영암 월인당",
+      "place": "월인당",
+      "region": "전남 영암군",
+      "dishes": [],
+      "corner": "나나랜드",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224517045192",
+      "postedAt": "2026-12-15T05:35:03.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "justlaben/224517058500",
+      "program": "생생정보",
+      "title": "[생생정보 가평 화덕빵집] 생생정보 시골빵집, 경기도 가평 수제 화덕빵집 맛집  주차 위치 예약 포장정보",
+      "place": "달과6펜스 베이커리 카페",
+      "region": "경기 가평군",
+      "dishes": [
+        "수제 화덕빵",
+        "사워도우",
+        "치아바타"
+      ],
+      "corner": "시골빵집",
+      "people": [],
+      "blog": "justlaben",
+      "link": "https://blog.naver.com/justlaben/224517058500",
+      "postedAt": "2026-12-15T05:45:07.000Z",
+      "dishVotes": {
+        "수제 화덕빵": 1,
+        "사워도우": 1,
+        "치아바타": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "달과6펜스 베이커리 카페"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "월인당",
+      "region": "전남 영암군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '월인당' + '영암군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1445b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-15T05:46:10.548Z"
+}
