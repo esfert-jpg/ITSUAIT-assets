@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571323",
+    "airDate": "2026-12-15",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571323",
+      "program": "생생정보",
+      "title": "'생생정보' 나나랜드, 김창오·김인순 부부의 한옥 생활",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571321",
+      "program": "생생정보",
+      "title": "'생생정보' 천태만상 현장 속으로, AI 부정행위 문제 조명",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571318",
+      "program": "생생정보",
+      "title": "'생생정보' 화성 가볼 만한 곳, 딸기농장·낙지칼국수·전곡항 요트",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571312",
+      "program": "생생정보",
+      "title": "'생생정보' 쌍두맛차, 향긋한 미나리곰탕 vs 능이수육전골",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571310",
+      "program": "생생정보",
+      "title": "'생생정보' 시골빵집, 가평에서 만나는 특별한 수제 화덕빵",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 1,
+  "skipped": [
+    "미래옥",
+    "달과6펜스 베이커리 카페"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "시골빵집",
+      "region": "경기도 가평군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 장티크 (서울 서초구 서초대로64길 50) — 상호 불일치 (찾은 것: '장티크') | 2. 햇쌀마루 (서울 서초구 서운로 22 1층 햇쌀마루) — 상호 불일치 (찾은 것: '햇쌀마루') | 3. 빵드미쉘 (서울 서초구 사임당로 58 1층) — 상호 불일치 (찾은 것: '빵드미쉘') | 4. 빵집 (null) — 주소 없음 | 5. 루스티크 (서울 서초구 반포대로21길 39 산해빌딩 1층) — 상호 불일치 (찾은 것: '루스티크') | 6. 밀밭제빵소 (서울특별시 서초구 서초대로38길 12 (서초동, 마제스타시티, 힐스테이트 서리풀)) — 상호 불일치 (찾은 것: '밀밭제빵소') | 7. 서초교대 디저트 에그타르트전문점 빵집 (서울특별시 서초구 반포대로24길 85 (서초동)) — 상호 불일치 (찾은 것: '서초교대 디저트 에그타르트전문점 빵집') | 8. 야호네 빵집 (null) — 상호 불일치 (찾은 것: '야호네 빵집') | 9. 모닝테이블 (서울특별시 강남구 도곡로18길 46) — 상호 불일치 (찾은 것: '모닝테이블') | 10. 크러스트 (서울특별시 서초구 서초대로51길 30) — 상호 불일치 (찾은 것: '크러스트')) / 인허가 '골빵집' + '가평군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-15T08:16:13.801Z"
+}
