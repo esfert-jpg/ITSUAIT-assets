@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-15",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "justlaben/224517061669",
+      "program": "생생정보",
+      "title": "[생생정보 화성 딸기농장] 생생정보 해피벌쓰데이, 화성 딸기체험농장 주차 위치 예약 포장정보",
+      "place": "치유앤농장",
+      "region": "경기 화성특례시",
+      "dishes": [
+        "딸기"
+      ],
+      "corner": "해피 벌(고)쓰(고)데이",
+      "people": [
+        "코미디언 서태훈"
+      ],
+      "blog": "justlaben",
+      "link": "https://blog.naver.com/justlaben/224517061669",
+      "postedAt": "2026-12-15T07:50:00.000Z",
+      "dishVotes": {
+        "딸기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "치유앤농장",
+      "region": "경기 화성특례시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '앤농장' + '화성특례시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1703b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-15T08:04:43.944Z"
+}
