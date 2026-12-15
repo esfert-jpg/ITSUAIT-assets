@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-15",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301328",
+    "airDate": "2026-12-15",
+    "episode": 2666
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301328",
+      "program": "생생정보",
+      "title": "'생생정보' 대학가 AI 부정행위·나나랜드 영암 한옥 부부 이야기",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301323",
+      "program": "생생정보",
+      "title": "'생생정보' 코미디언 서태훈의 화성 여행, 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301319",
+      "program": "생생정보",
+      "title": "'생생정보' 한우 미나리곰탕·능이수육전골 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 0,
+  "skipped": [
+    "치유앤 농장",
+    "삼성낙지칼국수",
+    "첫걸음요트",
+    "달과6펜스 베이커리 카페",
+    "미래옥"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-15T09:45:56.687Z"
+}
