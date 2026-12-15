@@ -107,7 +107,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1701",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-15T08:03:42.234Z",
-  "preparedAt": "2026-12-15T08:03:42.234Z"
+  "preparedAt": "2026-12-15T08:03:42.234Z",
+  "publishedAt": "2026-12-15T08:05:14.819Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701-1",
+        "name": "신림 양면소",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-15.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-15/naver/1701-1.html",
+        "naverTitle": "생방송 투데이 12월 15일 UDT 서울 관악 신림동 맛집 신림 양면소 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-15/photos/1701-1-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
