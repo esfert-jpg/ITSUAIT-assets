@@ -305,7 +305,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1431b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-15T05:32:43.938Z",
-  "preparedAt": "2026-12-15T05:32:43.938Z"
+  "preparedAt": "2026-12-15T05:32:43.938Z",
+  "publishedAt": "2026-12-15T05:33:49.340Z",
+  "result": {
+    "published": [
+      {
+        "id": "1431b-1",
+        "name": "미래옥",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_15.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-15/naver/1431b-1.html",
+        "naverTitle": "생생정보 쌍두맛차 서울 강남 논현동 한우 미나리곰탕 능이수육전골 맛집 미래옥 위치",
+        "dish": "한우 미나리곰탕",
+        "card": "tvmatjip/2026-12-15/photos/1431b-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1431b-2",
+        "name": "삼성낙지칼국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_824.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-15/naver/1431b-2.html",
+        "naverTitle": "생생정보 경기 화성 연포탕 낙지무침 칼국수 맛집 삼성낙지칼국수 위치",
+        "dish": "연포탕",
+        "card": "tvmatjip/2026-12-15/photos/1431b-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
