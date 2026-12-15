@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-15",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224517016296",
+      "program": "생생정보",
+      "title": "2TV 생생정보 가평 수제 화덕빵집 불맛 가득한 가평 달과6펜스 베이커리 카페",
+      "place": "달과6펜스",
+      "region": "경기 가평군",
+      "dishes": [
+        "화덕빵"
+      ],
+      "corner": "시골빵집",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224517016296",
+      "postedAt": "2026-12-15T05:13:26.000Z",
+      "dishVotes": {
+        "화덕빵": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1415b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-15",
+        "episode": null,
+        "corner": "시골빵집",
+        "episodeTitle": null,
+        "region": "경기 가평군",
+        "place": "달과6펜스",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224517016296",
+          "title": "2TV 생생정보 가평 수제 화덕빵집 불맛 가득한 가평 달과6펜스 베이커리 카페",
+          "postedAt": "2026-12-15T05:13:26.000Z"
+        },
+        "dishHints": [
+          "화덕빵"
+        ],
+        "dishVotes": {
+          "화덕빵": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "달과6펜스",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%8B%AC%EA%B3%BC6%ED%8E%9C%EC%8A%A4-yr59oj3fjk15/",
+        "address": "경기도 가평군 청평면 상지로 107",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "경기도 가평군 청평면 상지로 107",
+        "jibunAddress": "경기도 가평군 청평면 상천리 1451",
+        "phone": "050425453164",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "아메리카노",
+            "price": 5000,
+            "maxPrice": 5500
+          },
+          {
+            "name": "카페라떼",
+            "price": 6000,
+            "maxPrice": 6500
+          },
+          {
+            "name": "바닐라라떼",
+            "price": 6000,
+            "maxPrice": 6500
+          },
+          {
+            "name": "카푸치노",
+            "price": 6000,
+            "maxPrice": 6500
+          },
+          {
+            "name": "카라멜마끼아또",
+            "price": 6500,
+            "maxPrice": 7000
+          },
+          {
+            "name": "카페모카",
+            "price": 6500,
+            "maxPrice": 7000
+          },
+          {
+            "name": "핸드드립 커피",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "초코라떼",
+            "price": 5500,
+            "maxPrice": 6000
+          },
+          {
+            "name": "유자/레몬",
+            "price": 5500,
+            "maxPrice": 6000
+          },
+          {
+            "name": "탱자/개복숭아차",
+            "price": 5500,
+            "maxPrice": 6000
+          },
+          {
+            "name": "허브티",
+            "price": 5500,
+            "maxPrice": 6000
+          },
+          {
+            "name": "녹차라떼",
+            "price": 5500,
+            "maxPrice": 6000
+          },
+          {
+            "name": "생강차",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "아이스티(복숭아, 레몬)",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "블루레몬에이드",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "생과일주스",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "바닐라쉐이크",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "오디주스",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "케일주스",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "가평수제맥주",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "아포가토",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "팥빙수",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "치즈 치아바타",
+            "price": null,
+            "maxPrice": null
+          },
+          {
+            "name": "화덕소금빵",
+            "price": 3500,
+            "maxPrice": null
+          },
+          {
+            "name": "잣MOON캄파뉴",
+            "price": 9000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.7689275690361,
+          "lng": 127.464094662855
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "6순위 / 상호 완전 일치 / 경기 가평군 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 946,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 947,
+          "fileId": "AgACAgUAAxUHayDNGQdvm1qOAAE2Lx-TI8zRzsfSAAKPEmsbfKsIVbvSMyfknQ0OAQADAgADbQADPQQ",
+          "source": "https://img.siksinhot.com/place/1511092871151040.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 948,
+          "fileId": "AgACAgUAAxUHayDNGmiqcfo1ZVkK6nP8S42Ugt0AApESaxt8qwhV4Oc7QJesaBoBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20221129_20/1669700443922cJr44_JPEG/%B4%DE%B0%FA6%C6%E6%BD%BA_%281%29.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 949,
+          "fileId": "AgACAgUAAxUHayDNGmCaYoYK_h0dA9CIsTWZR70AApASaxt8qwhVH1nOhD12tiwBAAMCAAN5AAM9BA",
+          "source": "https://yt3.googleusercontent.com/MUk-DuIGojbkrLOlQXgr-OpsrbTOF9DvnfHNKl1sKJu1LmLtGKsH8kJ6tFVSaBVxRcPfOQ929w=s900-c-k-c0x00ffffff-no-rj"
+        },
+        {
+          "no": 4,
+          "messageId": 950,
+          "fileId": "AgACAgUAAxUHayDNGvxkxypiEsYhvlF-Kply1Y0AApISaxt8qwhVgmvAy-7ZUocBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230411_208/16812029957077fWGC_JPEG/1681202950481.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1415b",
+  "status": "pending",
+  "publishAfter": "2026-12-15T05:16:11.013Z",
+  "preparedAt": "2026-12-15T05:16:11.013Z"
+}
