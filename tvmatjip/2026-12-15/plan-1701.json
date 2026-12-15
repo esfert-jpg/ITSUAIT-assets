@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-15",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301460",
+    "airDate": "2026-12-15",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301460",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 서울 관악구·동작구 맛집 탐방",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301456",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 영주 무섬마을·진도 바다의 별미 전복, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 2,
+  "targets": 4,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-15",
+        "episode": null,
+        "corner": "UDT",
+        "episodeTitle": "색다른 조합의 세계",
+        "region": "서울 관악구",
+        "place": "신림양면소",
+        "description": "[UDT] 색다른 조합의 세계 이번 방송에서는 익숙한 먹거리를 색다른 조합으로 즐길 수 있는 서울의 맛집 두 곳을 찾아간다. 서울 관악구에 위치한 '신림양면소'는 이번 방송의 주요 취재 장소 중 하나이다. 음식의 색다른 조합을 주제로 기존의 먹거리와 차별화된 메뉴를 소개할 예정이다. 이어 서울 동작구 흑석동에 위치한 '정묘당1987 중대 본점'을 방문한다. 서로 다른 음식의 조합에서 발견할 수 있는 새로운 맛을 중심으로 이색적인 먹거리를 선보인다. 이번 방송에서는 관악구와 동작구에 자리한 두 음식점을 통해 익숙한 음식도 조합에 따라 색다르게 즐길 수 있는 미식의 세계를 소개한다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301460",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "신림 양면소",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%8B%A0%EB%A6%BC-%EC%96%91%EB%A9%B4%EC%86%8C-xom18v6tqczs/",
+        "address": "서울특별시 관악구 신림로 387 (신림동)",
+        "category": "음식점 > 양식 > 일반 양식",
+        "roadAddress": "서울특별시 관악구 신림로 387 (신림동)",
+        "jibunAddress": "서울특별시 관악구 신림동 1429-16",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.488704117597784,
+          "lng": 126.92807646618832
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 관악구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 963,
+      "photoCandidates": [],
+      "photoAuto": 0
+    }
+  ],
+  "held": [
+    {
+      "place": "정묘당1987 중대 본점",
+      "region": "서울 동작구",
+      "name": "정묘당1987 중대점",
+      "category": "기타",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '정묘당1' + '동작구' / 상호 불일치 (찾은 것: '정묘당1987 중대점')"
+    },
+    {
+      "place": "만죽재",
+      "region": "경북 영주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '만죽재' + '영주시' / 0건"
+    },
+    {
+      "place": "아리랑전복",
+      "region": "경북 영주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '랑전복' + '영주시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701",
+  "status": "pending",
+  "publishAfter": "2026-12-15T08:03:42.234Z",
+  "preparedAt": "2026-12-15T08:03:42.234Z"
+}
