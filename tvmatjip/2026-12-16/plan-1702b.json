@@ -132,7 +132,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1702b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-16T08:02:36.113Z",
-  "preparedAt": "2026-12-16T08:02:36.113Z"
+  "preparedAt": "2026-12-16T08:02:36.113Z",
+  "publishedAt": "2026-12-16T08:04:50.884Z",
+  "result": {
+    "published": [
+      {
+        "id": "1702b-1",
+        "name": "소먹날 소한마리 정육식당",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_16.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-16/naver/1702b-1.html",
+        "naverTitle": "생생정보 장사의 신 서울 중랑 망우동 소고기 구이 육회 해물탕 맛집 소먹날 소한마리 정육식당 위치",
+        "dish": "소고기 구이",
+        "card": "tvmatjip/2026-12-16/photos/1702b-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
