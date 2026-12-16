@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-16",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571592",
+    "airDate": "2026-12-16",
+    "episode": null
+  },
+  "programs": [
+    "생생정보",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571592",
+      "program": "생생정보",
+      "title": "'생생정보' 문경 가볼 만한 곳, 사과빵·산악바이크·봉천사",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571590",
+      "program": "생생정보",
+      "title": "'생생정보' 음식 X-파일, 국민 식재료 달걀의 모든 것",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571588",
+      "program": "생생정보",
+      "title": "'생생정보' 망우동 소고기 맛집, 푸짐한 소 한 마리 한 상",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571574",
+      "program": "생생정보",
+      "title": "'생생정보' 고양 왕돈가스 맛집, 얼굴보다 큰 돈가스 조회 수 121만 뷰",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302317",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강원 춘천 국수 식당·경북 포항 대게·경남 남해 여행, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 10,
+  "skipped": [
+    "소먹날소한마리정육식당 망우본점",
+    "1982성북동왕돈까스"
+  ],
+  "stores": [
+    {
+      "id": "1730-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-16",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "서울 중구",
+        "place": "서울고기집",
+        "description": "달걀은 단백질을 비롯해 다양한 영양소를 함유한 식재료로, 간단한 반찬부터 국물 요리, 디저트까지 폭넓게 활용된다. 조리 방법에 따라 맛과 식감이 달라지는 것도 특징이다. 이날 방송에서는 충북 청주시에 위치한 '등고개농장'을 비롯해 서울 중구의 '서울고기집', 종로구의 '한국전통음식연구소', 용산구의 '헤미안' 등을 소개한다. 달걀의 생산 현장부터 음식점과 전통음식 연구기관까지 다양한 장소를 통해 일상 속 식재료인 달걀을 여러 관점에서 살펴볼 예정이다. 달걀은 삶거나 굽는 간단한 조리법뿐만 아니라 다른 식재료와 조화를 이루는 부재료로도 활용된다. 흰자와 노른자의 서로 다른 특성은 다양한 음식을 만드는 데 중요한 역할을 한다. 이번 방송에는 단국대학교 식품공학과 김상오 교수와 유한나 칼럼니스트 등이 촬영에 협조했다. 우리 식탁에서 빼놓을 수 없는 국민 식재료 달걀의 이야기를 담은 KBS2 '2TV 생생정보' 2667회는 16일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=571590",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "서울고기집",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 중구 남대문로9길 12, 나전빌딩 1층 (다동)",
+        "jibunAddress": "서울특별시 중구 다동 117 나전빌딩",
+        "phone": "02-722-1005",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.56688458162548,
+          "lng": 126.98176098496036
+        },
+        "licenseDate": "1988-02-09",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '서울고기집' + '중구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 989,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 990,
+          "fileId": "AgACAgUAAxUHayJMtnGxyvkT58wxznnF1QEK7MUAAoIUaxsYshhVqDJocsBUK0UBAAMCAAN4AAM9BA",
+          "source": "https://fastly.4sqi.net/img/general/600x600/16801653_AkeupWRRRycKt48UK-xpa0zadldb4l1wCeg1DM2jNGo.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 991,
+          "fileId": "AgACAgUAAxUHayJMtti7lOTOQKomlZG_vPcBq5wAAoMUaxsYshhVQCz5dy28TjMBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20151229_258/1451316918637rLK9Y_JPEG/167179406537160_0.jpeg"
+        },
+        {
+          "no": 3,
+          "messageId": 992,
+          "fileId": "AgACAgUAAxUHayJMtZrZ18hNbRgRHUV1AAHTdQtnAAKBFGsbGLIYVRN5GB3wHTr5AQADAgADbQADPQQ",
+          "source": "https://img.siksinhot.com/place/1785913783292009.jpg"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1730-2",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-16",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "강원특별자치도 춘천시",
+        "place": "천 원의 국수",
+        "description": "강원특별자치도 춘천시에서는 국수 식당인 '천 원의 국수'를 소개한다. 국수는 밀가루나 메밀가루 등을 이용해 만든 면을 주재료로 하는 음식으로, 육수와 양념에 따라 다양한 맛을 즐길 수 있다. 대표적인 국수 요리로는 멸치 육수에 소면을 넣어 먹는 잔치국수와 매콤한 양념을 곁들인 비빔국수 등이 있다. 국수는 예로부터 혼례와 생일 등 특별한 날에도 즐겨 먹던 친숙한 음식이다. 경북 포항시에서는 구룡포읍에 자리한 대게 식당 '모리카세'를 소개한다. 구룡포는 대게와 과메기 등 다양한 수산물을 접할 수 있는 동해안의 항구 지역이다. 대게는 다리의 모양이 대나무와 비슷해 붙여진 이름으로, 부드러운 살과 은은한 단맛, 담백한 풍미가 특징이다. 찜과 구이, 탕 등 다양한 요리로 활용되며 겨울철 대표적인 수산물 가운데 하나로 꼽힌다. 경남 남해군에서는 금산에 위치한 보리암을 소개한다. 보리암은 우리나라의 대표적인 관음기도 도량 가운데 하나로, 금산의 기암괴석과 남해의 바다 풍경이 어우러지는 명소이다. 남해군 고현면에 자리한 이어어촌체험휴양마을도 찾아간다. 어촌의 자연환경과 지역 주민들의 생활 문화를 접할 수 있는 곳으로, 시금치 수확 체험과 굴 따기 체험 등 계절별 체험 활동을 즐길 수 있다. 멸치쌈밥과 관련해 방송에서 안내된 곳은 '배가네멸치쌈밥 남해본점'이다. 멸치쌈밥은 생멸치를 양념과 함께 자작하게 끓여낸 뒤 밥과 쌈 채소를 곁들여 먹는 남해의 대표적인 향토 음식이다. 멸치 특유의 감칠맛과 양념의 매콤한 풍미가 특징이다. 강원 춘천의 국수 식당부터 경북 포항의 대게 식당, 경남 남해의 보리암과 이어어촌체험휴양마을, 멸치쌈밥까지 각 지역의 먹거리와 여행 명소에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302317",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "천원의국수",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "강원특별자치도 춘천시 소양고개길 14, 1층 (소양로2가)",
+        "jibunAddress": "강원특별자치도 춘천시 소양로2가 146-7",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.88433583353107,
+          "lng": 127.72492666331982
+        },
+        "licenseDate": "2026-10-23",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '천원의국수' + '춘천시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 993,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 994,
+          "fileId": "AgACAgUAAxUHayJMxGHalAABUuYKMF3tPu1daCNTAAKEFGsbGLIYVd72-AZFtmfoAQADAgADeAADPQQ",
+          "source": "http://imgnews.naver.net/image/654/2026/11/17/0000211601_001_20261117000631319.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 995,
+          "fileId": "AgACAgUAAxUHayJMxGH88CgQJPyTYCwhlaYNwcoAAoUUaxsYshhVzrSTjfLdqwIBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261117_159/1794888571861517Wp_JPEG/%C3%E1%C3%B5_%C3%B5%BF%F8%C0%C7_%B1%B9%BC%F6_%B3%AA%B4%AE%BD%C4%B4%E7_%AC%E6%AC%D1%AC%E3%B5%E5.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 996,
+          "fileId": "AgACAgUAAxUHayJMxRVXqmxlhPWnTe9IeQUAAUw8AAKGFGsbGLIYVUOqeRXcwciqAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20261025_226/1792888160269gAnND_JPEG/%C3%B5%BF%F8%C0%C7_%B5%FB%B6%E6%C7%D1_%C0%DC%C4%A1%B1%B9%BC%F6.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 997,
+          "fileId": "AgACAgUAAxUHayJMxarcTohqeoHkDOTwd_QsZnAAAocUaxsYshhVlo0FV__mKOQBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261117_190/1794888533897ckeFA_JPEG/KakaoTalk_20261116_144540491_10.jpg"
+        }
+      ],
+      "photoAuto": 3
+    },
+    {
+      "id": "1730-3",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-16",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경남 남해군",
+        "place": "배가네멸치쌈밥 남해본점",
+        "description": "강원특별자치도 춘천시에서는 국수 식당인 '천 원의 국수'를 소개한다. 국수는 밀가루나 메밀가루 등을 이용해 만든 면을 주재료로 하는 음식으로, 육수와 양념에 따라 다양한 맛을 즐길 수 있다. 대표적인 국수 요리로는 멸치 육수에 소면을 넣어 먹는 잔치국수와 매콤한 양념을 곁들인 비빔국수 등이 있다. 국수는 예로부터 혼례와 생일 등 특별한 날에도 즐겨 먹던 친숙한 음식이다. 경북 포항시에서는 구룡포읍에 자리한 대게 식당 '모리카세'를 소개한다. 구룡포는 대게와 과메기 등 다양한 수산물을 접할 수 있는 동해안의 항구 지역이다. 대게는 다리의 모양이 대나무와 비슷해 붙여진 이름으로, 부드러운 살과 은은한 단맛, 담백한 풍미가 특징이다. 찜과 구이, 탕 등 다양한 요리로 활용되며 겨울철 대표적인 수산물 가운데 하나로 꼽힌다. 경남 남해군에서는 금산에 위치한 보리암을 소개한다. 보리암은 우리나라의 대표적인 관음기도 도량 가운데 하나로, 금산의 기암괴석과 남해의 바다 풍경이 어우러지는 명소이다. 남해군 고현면에 자리한 이어어촌체험휴양마을도 찾아간다. 어촌의 자연환경과 지역 주민들의 생활 문화를 접할 수 있는 곳으로, 시금치 수확 체험과 굴 따기 체험 등 계절별 체험 활동을 즐길 수 있다. 멸치쌈밥과 관련해 방송에서 안내된 곳은 '배가네멸치쌈밥 남해본점'이다. 멸치쌈밥은 생멸치를 양념과 함께 자작하게 끓여낸 뒤 밥과 쌈 채소를 곁들여 먹는 남해의 대표적인 향토 음식이다. 멸치 특유의 감칠맛과 양념의 매콤한 풍미가 특징이다. 강원 춘천의 국수 식당부터 경북 포항의 대게 식당, 경남 남해의 보리암과 이어어촌체험휴양마을, 멸치쌈밥까지 각 지역의 먹거리와 여행 명소에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302317",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "배가네 멸치쌈밥",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경상남도 남해군 삼동면 동부대로 1773",
+        "jibunAddress": "경상남도 남해군 삼동면 금송리 1400-1",
+        "phone": "055-867-7337",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 34.828955332993594,
+          "lng": 128.0084932450249
+        },
+        "licenseDate": "2001-06-05",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '치쌈밥' + '남해군' / 입력 상호의 일부만 상호로 씀 ('배가네 멸치쌈밥')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 998,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 999,
+          "fileId": "AgACAgUAAxUHayJMzxOKvQ0eqvP6ZfaqR36XijQAAogUaxsYshhV-ES8p__ypAMBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20231115040816452_photo_23cbf15b4760.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 1000,
+          "fileId": "AgACAgUAAxUHayJM0HRrXizT6s_6ZzJkuK4DS_0AAooUaxsYshhVGnmRAAHBrAVsAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20210414_19/1618388678506VjA47_JPEG/xXmk6UtaTgcDpQONzIyTElCb.JPG.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1001,
+          "fileId": "AgACAgUAAxUHayJM0ARBaGXX0SPGYTIrbWKPaAwAAosUaxsYshhVHmH6ySex_9cBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20210414_230/161838852705087xuC_JPEG/dco0aqQuAtFWrk_be18ewOys.JPG.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1002,
+          "fileId": "AgACAgUAAxUHayJM0OaLILQVCzY0gdeIfw3biIYAAokUaxsYshhVLPgnwCplI8sBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261127_295/1795742757662lGK1s_JPEG/%B8%DE%B4%BA%C6%C7.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "문경사과빵새재샌드",
+      "region": "경북 문경시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '재샌드' + '문경시' / 0건"
+    },
+    {
+      "place": "문경레저투어산악바이크",
+      "region": "경북 문경시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '문경레저' + '문경시' / 5건이라 자동 선택 안 함: (주)아워홈 문경레저 리조트, (주)아워홈 문경레저GC(경서하우스), (주)아워홈 문경레저GC(스타트하우스), (주)아워홈 문경레저GC(문희하우스), (주)아워홈 문경레저GC"
+    },
+    {
+      "place": "등고개농장",
+      "region": "충북 청주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 1개 중 상호·시군구가 다 맞는 곳 없음: 1. 농업회사법인 등고개농장 (충청북도 청주시 상당구 남일면 교육원로 11) — 입력이 장소 이름 — 완전 일치만 받음 ('농업회사법인 등고개농장')) / 인허가 '개농장' + '청주시' / 0건"
+    },
+    {
+      "place": "한국전통음식연구소",
+      "region": "서울 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 한국전통음식연구소 (서울특별시 종로구 돈화문로 71 인산빌딩) — 다른 시군구 (서울특별시 종로구 돈화문로 71 인산빌딩) | 2. 한국전통음식연구소 (충청북도 제천시 용두천로 188) — 다른 시군구 (충청북도 제천시 용두천로 188) | 3. 변희영의 궁중음식 연구소 (서울특별시 서초구 법원로2길 7-4 동용빌딩) — 상호 불일치 (찾은 것: '변희영의 궁중음식 연구소') | 4. 화춘당전통한방연구소 (서울특별시 서초구 사임당로8길 13 제일빌딩) — 상호 불일치 (찾은 것: '화춘당전통한방연구소') | 5. 한국전통발효아카데미학원 (서울특별시 서초구 남부순환로333길 36) — 상호 불일치 (찾은 것: '한국전통발효아카데미학원') | 6. 한국음식인문학연구원 (서울특별시 서초구 사평대로 140) — 상호 불일치 (찾은 것: '한국음식인문학연구원') | 7. 박은향의례음식연구원 (서울특별시 강남구 테헤란로32길 27) — 상호 불일치 (찾은 것: '박은향의례음식연구원') | 8. 집밥연구소오늘 (서울특별시 강남구 언주로98길 19) — 상호 불일치 (찾은 것: '집밥연구소오늘') | 9. 음식치유요리연구소 (서울특별시 관악구 청룡9길 22) — 상호 불일치 (찾은 것: '음식치유요리연구소') | 10. 토리외식연구소 (서울특별시 서초구 마방로10길 15) — 상호 불일치 (찾은 것: '토리외식연구소')) / 인허가 '연구소' + '중구' / 0건"
+    },
+    {
+      "place": "스페셜 한 마리",
+      "region": "서울 중랑구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '한마리' + '중랑구' / 0건"
+    },
+    {
+      "place": "모리카세",
+      "region": "경북 포항시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 만복회해산물 뱅뱅사거리점 (서울 강남구 강남대로62길 7 1층) — 상호 불일치 (찾은 것: '만복회해산물 뱅뱅사거리점') | 2. 갓포쿠모 양재 (서울 서초구 강남대로41길 15-19 2층) — 상호 불일치 (찾은 것: '갓포쿠모 양재') | 3. 스시마카세 (서울 서초구 서초중앙로 26 래미안서초유니빌 1층108호) — 상호 불일치 (찾은 것: '스시마카세') | 4. 사츠키 (서울 서초구 반포대로19길 10 지하1층 B104,105호) — 상호 불일치 (찾은 것: '사츠키') | 5. 유와 (서울특별시 서초구 서초대로58길 18 (서초동)) — 상호 불일치 (찾은 것: '유와') | 6. 가마 (서울특별시 서초구 서초대로 254 LL층 b103호) — 상호 불일치 (찾은 것: '가마') | 7. 목연 (서울 서초구 서초대로53길 25 1층(서초동, 티유빌딩)) — 상호 불일치 (찾은 것: '목연') | 8. 아카사카일식 (서울특별시 서초구 서초대로74길 23 (서초동, 서초타운트라팰리스)) — 상호 불일치 (찾은 것: '아카사카일식') | 9. 스시이찌 강남점 (서울 서초구 강남대로 321 대우디오빌프라임 2층 213호) — 상호 불일치 (찾은 것: '스시이찌 강남점') | 10. 우니도 강남점 (서울 서초구 서초대로78길 28 2층) — 상호 불일치 (찾은 것: '우니도 강남점')) / 인허가 '리카세' + '포항시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "헤미안",
+      "region": "서울 중구",
+      "name": "보헤미안코튼",
+      "category": "교육 > 클래스 > 공방"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1730",
+  "status": "pending",
+  "publishAfter": "2026-12-16T08:33:20.870Z",
+  "preparedAt": "2026-12-16T08:33:20.870Z"
+}
