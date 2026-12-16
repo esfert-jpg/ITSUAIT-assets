@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-16",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1183829",
+    "airDate": "2026-12-16",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1183829",
+      "program": "생방송 투데이",
+      "title": "서울 도심에서 이런 맛이?…16일 '생방송 투데이' 태국 음식 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 4,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1700-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-16",
+        "episode": null,
+        "corner": "이유 있는 맛플리",
+        "episodeTitle": "태국 음식 어떤 것이 있을까?",
+        "region": "서울 강남구",
+        "place": "영동포차나",
+        "description": "이날 '이유 있는 맛플리 - 서울 도심에서 즐기는 태국의 맛 편'에서는 서울 강남구에 위치한 태국음식 전문점 '영동포차나'가 소개된다. 이곳은 한돈 오겹살을 소재로 한 '크리스피 포크와 쏨땀 세트', 탄력 있고 부드러운 질감의 등뼈찜과 고추 마늘 라임 소스를 곁들인 '랭쎕'을 비롯해 닭날개 튀김, 푸팟퐁커리, 똠얌꿍, 직화소고기 우엉 쌀국수 등 다양한 태국 요리들을 판매하고 있다. 네이버 리뷰에서 방문객들은 \"음식 퀄리티도 좋고 아무거나 시켜도 다 맛있을 거 같다\" \"타이 음식점을 오래 운영하신 내공이 느껴지는 곳이라 메뉴는 취향대로 골라도 웬만하면 성공이다\" \"태국 음식 특유의 매력을 제대로 느낄 수 있는 곳이다\" \"태국 현지 느낌이 나고 음식 하나하나 맛있어서 만족스러운 식사였다\" 등의 후기를 공유했다. '영동포차나'의 영업시간은 오전 11시 30분부터 오후 10시까지다. 매주 주말은 정기휴무다. 영업시간과 메뉴는 매장 사정에 따라 달라질 수 있어 방문 전 확인하는 것이 좋다. '생방송 투데이'는 맛집과 생활 정보, 최신 트렌드, 우리 이웃의 이야기 등을 폭넓게 전하는 SBS의 생활 정보 프로그램이다. 매주 평일 오후 6시에 방송된다. <태국 음식 어떤 것이 있을까?> 쏨땀은 덜 익은 파파야를 가늘게 채 썰어 라임즙과 피시소스, 고추 등으로 버무린 샐러드다. 아삭한 식감에 새콤하고 매콤한 맛이 더해져 기름진 고기 요리와 잘 어울린다. 바삭하게 익힌 돼지고기에 쏨땀을 곁들이면 느끼함을 덜 수 있다. 랭쎕은 푹 익힌 돼지 등뼈를 수북하게 쌓고 고추와 라임, 마늘 등으로 맛을 낸 요리다. 등뼈를 쓴다는 점에서 한국의 감자탕이나 뼈찜을 떠올리게 하지만, 라임의 신맛과 고추의 매운맛이 앞선다는 점에서 차이가 있다. 여럿이 나눠 먹기에도 좋다. 똠얌꿍은 태국을 대표하는 새우 수프다. '똠'은 끓이다, '얌'은 새콤하게 무치다, '꿍'은 새우를 뜻한다. 레몬그라스와 라임 잎 등을 넣어 끓여 신맛과 매운맛, 감칠맛이 함께 난다. 푸팟퐁커리는 게를 커리 가루, 달걀 등과 함께 볶아낸 요리다. 향이 강하지 않고 맛이 부드러워 태국 음식을 처음 접하는 사람도 비교적 부담 없이 즐길 수 있다. 남은 소스에 밥을 비벼 먹는 경우도 많다. 이 밖에 쌀국수 면을 새우, 숙주, 달걀 등과 볶은 팟타이도 널리 알려진 태국 음식이다.",
+        "url": "https://www.wikitree.co.kr/articles/1183829",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "영동포차나",
+        "url": null,
+        "address": null,
+        "category": "경양식",
+        "roadAddress": "서울특별시 강남구 언주로148길 14, 청호불교문화원 나동 지상2층 208호,209호 (논현동)",
+        "jibunAddress": "서울특별시 강남구 논현동 98-12 청호불교문화원",
+        "phone": "02-540-1123",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.5204068610681,
+          "lng": 127.0360954534694
+        },
+        "licenseDate": "1996-12-14",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '영동포차나' + '강남구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 972,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 973,
+          "fileId": "AgACAgUAAxUHayJFaTG3lDkd_Hg3svMiA2GVhrAAAmEUaxsYshhVTXzHQVC46-ABAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261121_160/1795269754794fr5n3_JPEG/%BF%B5%B5%BF%C6%F7%C2%F7%B3%AA_%B8%DE%B4%BA_%C3%A5%C0%DA%C7%FC_261109-11.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 974,
+          "fileId": "AgACAgUAAxUHayJFatXhaUq8gcACHUnu3157oMoAAmIUaxsYshhVa3KV9z0Yp6EBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260501_283/1777625053007T5Pha_PNG/%BF%B5%B5%BF%C6%F7%C2%F7%B3%AA_%C4%ED%C6%CE_%B8%DE%C0%CE%C4%C6.png"
+        },
+        {
+          "no": 3,
+          "messageId": 975,
+          "fileId": "AgACAgUAAxUHayJFava5WWjx2Ol_ZaqdjKxkycAAAmQUaxsYshhVqkry5e_vlu0BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260609_12/1780998198763O0Gwu_JPEG/%BF%B5%B5%BF%C6%F7%C2%F7%B3%AA_%B6%BC%BC%A6_%BF%A9%B8%A7.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 976,
+          "fileId": "AgACAgUAAxUHayJFaqF96fXf7y29n3AK-fPzj4YAAmMUaxsYshhVboinyc2wg38BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261021_68/1792576543067hlhAb_JPEG/%BA%ED%B7%E7%B8%AE%BA%BB_2%B0%B3.jpg"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1700-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-16",
+        "episode": null,
+        "corner": "이유 있는 맛플리",
+        "episodeTitle": "태국 음식 어떤 것이 있을까?",
+        "region": "서울 강남구",
+        "place": "꿍",
+        "description": "이날 '이유 있는 맛플리 - 서울 도심에서 즐기는 태국의 맛 편'에서는 서울 강남구에 위치한 태국음식 전문점 '영동포차나'가 소개된다. 이곳은 한돈 오겹살을 소재로 한 '크리스피 포크와 쏨땀 세트', 탄력 있고 부드러운 질감의 등뼈찜과 고추 마늘 라임 소스를 곁들인 '랭쎕'을 비롯해 닭날개 튀김, 푸팟퐁커리, 똠얌꿍, 직화소고기 우엉 쌀국수 등 다양한 태국 요리들을 판매하고 있다. 네이버 리뷰에서 방문객들은 \"음식 퀄리티도 좋고 아무거나 시켜도 다 맛있을 거 같다\" \"타이 음식점을 오래 운영하신 내공이 느껴지는 곳이라 메뉴는 취향대로 골라도 웬만하면 성공이다\" \"태국 음식 특유의 매력을 제대로 느낄 수 있는 곳이다\" \"태국 현지 느낌이 나고 음식 하나하나 맛있어서 만족스러운 식사였다\" 등의 후기를 공유했다. '영동포차나'의 영업시간은 오전 11시 30분부터 오후 10시까지다. 매주 주말은 정기휴무다. 영업시간과 메뉴는 매장 사정에 따라 달라질 수 있어 방문 전 확인하는 것이 좋다. '생방송 투데이'는 맛집과 생활 정보, 최신 트렌드, 우리 이웃의 이야기 등을 폭넓게 전하는 SBS의 생활 정보 프로그램이다. 매주 평일 오후 6시에 방송된다. <태국 음식 어떤 것이 있을까?> 쏨땀은 덜 익은 파파야를 가늘게 채 썰어 라임즙과 피시소스, 고추 등으로 버무린 샐러드다. 아삭한 식감에 새콤하고 매콤한 맛이 더해져 기름진 고기 요리와 잘 어울린다. 바삭하게 익힌 돼지고기에 쏨땀을 곁들이면 느끼함을 덜 수 있다. 랭쎕은 푹 익힌 돼지 등뼈를 수북하게 쌓고 고추와 라임, 마늘 등으로 맛을 낸 요리다. 등뼈를 쓴다는 점에서 한국의 감자탕이나 뼈찜을 떠올리게 하지만, 라임의 신맛과 고추의 매운맛이 앞선다는 점에서 차이가 있다. 여럿이 나눠 먹기에도 좋다. 똠얌꿍은 태국을 대표하는 새우 수프다. '똠'은 끓이다, '얌'은 새콤하게 무치다, '꿍'은 새우를 뜻한다. 레몬그라스와 라임 잎 등을 넣어 끓여 신맛과 매운맛, 감칠맛이 함께 난다. 푸팟퐁커리는 게를 커리 가루, 달걀 등과 함께 볶아낸 요리다. 향이 강하지 않고 맛이 부드러워 태국 음식을 처음 접하는 사람도 비교적 부담 없이 즐길 수 있다. 남은 소스에 밥을 비벼 먹는 경우도 많다. 이 밖에 쌀국수 면을 새우, 숙주, 달걀 등과 볶은 팟타이도 널리 알려진 태국 음식이다.",
+        "url": "https://www.wikitree.co.kr/articles/1183829",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "꿍탈레",
+        "url": "https://www.daangn.com/kr/local-profile/%EA%BF%8D%ED%83%88%EB%A0%88-hahhut3zw9ec/",
+        "address": "서울 강남구 압구정로10길 14 2층",
+        "category": "음식점 > 아시아 요리 > 기타 아시아 음식",
+        "roadAddress": "서울 강남구 압구정로10길 14 2층",
+        "jibunAddress": "서울 강남구 신사동 531-1",
+        "phone": null,
+        "safePhone": "050713415358",
+        "hours": {
+          "월": null,
+          "화": "11:30~21:00",
+          "수": null,
+          "목": "11:30~21:00",
+          "금": "11:30~21:00",
+          "토": null,
+          "일": "11:30~21:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "월",
+          "수",
+          "토"
+        ],
+        "menu": [
+          {
+            "name": "똠양쌀국수 / ก๋วยเตี๋ยวต้มยำกุ้ง",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "팟타이 / ผัดไทกุ้ง",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "팟끄라파오무쌉 /กระเพราหมูสับราดข้าว",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "소고기쌀국수/ ก๋วยเตี๋ยวเนื้อ",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "뿌님팟퐁커리(태국커리)/ปูนิ่มผัดผงกระหรี่",
+            "price": 30000,
+            "maxPrice": null
+          },
+          {
+            "name": "솜땀/ตำไท",
+            "price": 14000,
+            "maxPrice": null
+          },
+          {
+            "name": "누들 샐러드 얌운센/ยำวุ้นเส้น",
+            "price": 16000,
+            "maxPrice": null
+          },
+          {
+            "name": "모닝글로리/ผักบุ้งไฟแดง",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "그린커리/ แกงเขียวหวานไก่",
+            "price": 16000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.5227858,
+          "lng": 127.0217654
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "2순위 / 입력 상호로 시작 ('꿍탈레') / 서울 강남구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 977,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 978,
+          "fileId": "AgACAgUAAxUHayJFdl13Bcp8zK_kdmN0sz1cbQQAAmUUaxsYshhVsM4B8kxeDA8BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260917_268/1789571769357P55SS_JPEG/kungthale-poonim-04-crab-closeup.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 979,
+          "fileId": "AgACAgUAAxUHayJFdqdLaq4GDHLI2HsZytH6zNgAAmgUaxsYshhVCq6A7xVFQUUBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260830_10/17880179930405vbUz_JPEG/%B9%AB%C1%A6-1-03.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 980,
+          "fileId": "AgACAgUAAxUHayJFdv85emAok8IiNyOjqrins0YAAmcUaxsYshhVMEV9lzi-9ykBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260830_233/1788017987726Qag0u_JPEG/%B9%AB%C1%A6-1-04.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 981,
+          "fileId": "AgACAgUAAxUHayJFdgdZb9TzVYuGR81VI9U0akwAAmYUaxsYshhVporoqyRjSY8BAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAyMDJfMjkz/MDAxNzcwMDEyOTQzMzYw.lLn7J0NmGI_qi_WhDXcbiXpeGTay91Hy0Z7kW7dnZFcg.RwLmV-lmMBIDqpTg1tVvwY5HuPBWlRMJwcfG-SUk9NYg.JPEG/0EB227E3-44EB-4497-B4DD-06DABFB875A2.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "똠",
+      "region": "서울 강남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 4개 중 상호·시군구가 다 맞는 곳 없음: 1. 아시안퀴진 똠 판교점 (경기 성남시 분당구 대왕판교로645번길 36 NS홈쇼핑별관 지하1층) — 다른 시군구 (경기 성남시 분당구 대왕판교로645번길 36 NS홈쇼핑별관 지하1층) | 2. 반똠 (경기도 수원시 영통구 대학1로50번길 21 (이의동)) — 다른 시군구 (경기도 수원시 영통구 대학1로50번길 21 (이의동)) | 3. 타이똠 (경기 화성시 병점구 병점노을4로 5 병점노블레스 2층 208호) — 다른 시군구 (경기 화성시 병점구 병점노을4로 5 병점노블레스 2층 208호) | 4. 똠뚠 (경기 수원시 영통구 아주로 34 1층 똠뚠) — 다른 시군구 (경기 수원시 영통구 아주로 34 1층 똠뚠)) / 인허가 '똠' + '강남구' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "얌",
+      "region": "서울 강남구",
+      "name": "얌엔터테인먼트",
+      "category": "기업/기관/단체 > 기업 > 기업 본사"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1700",
+  "status": "pending",
+  "publishAfter": "2026-12-16T08:02:00.022Z",
+  "preparedAt": "2026-12-16T08:02:00.022Z"
+}
