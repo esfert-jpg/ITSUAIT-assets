@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571605",
+    "airDate": "2026-12-16",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571605",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 삼촌 어디가요, 제주 감귤 수확 현장을 찾아서",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571603",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 이유 있는 맛플리, 이국적인 태국 요리의 매력",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571598",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 남해 여행, 금산 보리암부터 굴 따기 체험과 멸치쌈밥까지",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571597",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 포항 대게, 겨울철 동해안의 대표적인 별미",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571595",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강원 춘천 국수 식당, 천 원의 국수 소개",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 0,
+  "skipped": [
+    "윤진숲의 제주감귤소녀",
+    "영동포차나",
+    "배가네멸치쌈밥 남해본점",
+    "모리카세",
+    "천 원의 국수"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1830",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-16T09:31:05.123Z"
+}
