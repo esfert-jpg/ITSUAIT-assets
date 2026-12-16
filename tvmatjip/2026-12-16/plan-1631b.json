@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-16",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "msu6242/224519037706",
+      "program": "생생정보",
+      "title": "[생생정보 고양시 왕돈가스] 생생정보 SNS화제영상, 경기도 고양시 얼굴보다 큰 왕돈까스 맛집  위치어디",
+      "place": "1982성북동왕돈까스",
+      "region": "경기 고양시",
+      "dishes": [
+        "왕돈까스"
+      ],
+      "corner": "SNS 화제 영상",
+      "people": [],
+      "blog": "msu6242",
+      "link": "https://blog.naver.com/msu6242/224519037706",
+      "postedAt": "2026-12-16T07:22:34.000Z",
+      "dishVotes": {
+        "왕돈까스": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1631b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-16",
+        "episode": null,
+        "corner": "SNS 화제 영상",
+        "episodeTitle": null,
+        "region": "경기 고양시",
+        "place": "1982성북동왕돈까스",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "msu6242",
+          "link": "https://blog.naver.com/msu6242/224519037706",
+          "title": "[생생정보 고양시 왕돈가스] 생생정보 SNS화제영상, 경기도 고양시 얼굴보다 큰 왕돈까스 맛집  위치어디",
+          "postedAt": "2026-12-16T07:22:34.000Z"
+        },
+        "dishHints": [
+          "왕돈까스"
+        ],
+        "dishVotes": {
+          "왕돈까스": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "1982성북동왕돈까스",
+        "url": "https://www.daangn.com/kr/local-profile/1982%EC%84%B1%EB%B6%81%EB%8F%99%EC%99%95%EB%8F%88%EA%B9%8C%EC%8A%A4-94jy6be4gvce/",
+        "address": "경기도 고양시 덕양구 충장로282번길 128 (성사동)",
+        "category": "음식점 > 일식 > 돈까스",
+        "roadAddress": "경기도 고양시 덕양구 충장로282번길 128 (성사동)",
+        "jibunAddress": "경기도 고양시 덕양구 성사동 130-2",
+        "phone": "050893037897",
+        "safePhone": null,
+        "hours": {
+          "월": "11:00~20:50",
+          "화": "11:00~20:50",
+          "수": "11:00~20:50",
+          "목": "11:00~20:50",
+          "금": "11:00~20:50",
+          "토": "11:00~20:50",
+          "일": "11:00~20:50"
+        },
+        "breakTime": {
+          "월": "15:00~16:30",
+          "화": "15:00~16:30",
+          "수": "15:00~16:30",
+          "목": "15:00~16:30",
+          "금": "15:00~16:30",
+          "토": "15:00~16:30",
+          "일": "15:00~16:30"
+        },
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "왕돈까스",
+            "price": 12000,
+            "maxPrice": null
+          },
+          {
+            "name": "매운왕돈까스",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "불돈까스",
+            "price": 13500,
+            "maxPrice": null
+          },
+          {
+            "name": "눈꽃치즈돈까스",
+            "price": 14000,
+            "maxPrice": null
+          },
+          {
+            "name": "생선까스",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "치킨까스",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "생반까스",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "치반까스",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "돈까스정식",
+            "price": 14000,
+            "maxPrice": null
+          },
+          {
+            "name": "돈까스스파게티",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "치즈돈까스",
+            "price": 14000,
+            "maxPrice": null
+          },
+          {
+            "name": "고구마치즈돈까스",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "함박까스",
+            "price": 13500,
+            "maxPrice": null
+          },
+          {
+            "name": "치즈함박까스",
+            "price": 14500,
+            "maxPrice": null
+          },
+          {
+            "name": "어묵우동",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "얼큰우동",
+            "price": 8500,
+            "maxPrice": null
+          },
+          {
+            "name": "냉모밀",
+            "price": 8500,
+            "maxPrice": null
+          },
+          {
+            "name": "비빔모밀",
+            "price": 9000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.64109930251837,
+          "lng": 126.84320211721392
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경기 고양시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 966,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 967,
+          "fileId": "AgACAgUAAxUHayI-TbyX2CeagjUzxbdlHkn1vG4AAj0UaxsYshhVmQY_VTXBcGgBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAzMjJfNDYg/MDAxNzc0MTc3MjYxNzM1.S216a3fyVYG52gWk3xEAgKwfPUPhvWWUonDVjLGbV0wg.eeGJTaI7SbK0ZkLOvC9BJ_OW6INJrDwp2suJjTZnli8g.JPEG/5A7CC325-05FC-4A42-9C79-4DCD841FA91A.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 968,
+          "fileId": "AgACAgUAAxUHayI-Tls4vgfW9Ctz_kYjAALlpOUAAj8UaxsYshhVqJypPjw5UhoBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MjhfMTQ0/MDAxNzg3ODgxMTkwNDA5.UqyT2dA56LuwKSnq7nU4lF_bvSB2UMIiRTeJhCfT8osg.pa2vSjS15L76ih8Vkhj4SDs8_1pz8u_cb6SKYjmMCVEg.JPEG/PostEncodingTask.FDCE4C06-19AC-4D7B-8D3F-2E9E0A690CE1.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 969,
+          "fileId": "AgACAgUAAxUHayI-TbPKikTXE0J0DobINpUGJQsAAj4UaxsYshhVWi3Ji_UTkUoBAAMCAAN4AAM9BA",
+          "source": "https://www.bluer.co.kr/images/es_9fd109e167d4461e9169978ff6f1f1ea.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 970,
+          "fileId": "AgACAgUAAxUHayI-Tij7tLsmPyFTCJbE2vGUC2oAAkAUaxsYshhVJs7cyJ8nM0UBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAyMDZfMTM3/MDAxNzcwMzc4OTQ2ODIz.tz4TUz8MyNu-9hmLGADF6HO8kTicdh5_Ch4V5gqptGgg.ovuvDjLkQcriSwMMtPUubnCayYTHFrfhm6nFEQWYutMg.JPEG/9AFCE350-7873-45BF-AF03-031F1B991337.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1631b",
+  "status": "pending",
+  "publishAfter": "2026-12-16T07:31:26.881Z",
+  "preparedAt": "2026-12-16T07:31:26.881Z"
+}
