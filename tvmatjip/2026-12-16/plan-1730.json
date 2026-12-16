@@ -319,7 +319,50 @@
   "retry": [],
   "blocked": null,
   "batch": "1730",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-16T08:33:20.870Z",
-  "preparedAt": "2026-12-16T08:33:20.870Z"
+  "preparedAt": "2026-12-16T08:33:20.870Z",
+  "publishedAt": "2026-12-16T08:35:07.738Z",
+  "result": {
+    "published": [
+      {
+        "id": "1730-1",
+        "name": "서울고기집",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-16_01416700888.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-16/naver/1730-1.html",
+        "naverTitle": "생생정보 12월 16일 서울 중구 다동 맛집 서울고기집 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-16/photos/1730-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-2",
+        "name": "천원의국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6-12-16.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-16/naver/1730-2.html",
+        "naverTitle": "6시 내고향 12월 16일 강원 춘천 잔치국수 비빔국수 맛집 천원의국수 위치",
+        "dish": "잔치국수",
+        "card": "tvmatjip/2026-12-16/photos/1730-2-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-3",
+        "name": "배가네 멸치쌈밥",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6-12-16_0765214559.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-16/naver/1730-3.html",
+        "naverTitle": "6시 내고향 12월 16일 경남 남해 멸치쌈밥 맛집 배가네 멸치쌈밥 위치",
+        "dish": "멸치쌈밥",
+        "card": "tvmatjip/2026-12-16/photos/1730-3-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
