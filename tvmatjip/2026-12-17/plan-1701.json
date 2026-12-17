@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-17",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303185",
+    "airDate": "2026-12-17",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303185",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 꼬막 오이 요리 3종·장수 청국장·철원 매운탕, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 5,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-17",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "강원특별자치도 철원군",
+        "place": "버드나무아래서",
+        "description": "충남 보령시에서는 호박조청과 관련해 '배정숙발효명가'를 소개한다. 조청은 쌀 등의 곡물을 엿기름으로 당화시킨 뒤 오랜 시간 졸여 만드는 전통 감미료이다. 호박조청은 호박 특유의 은은한 단맛과 조청의 깊은 풍미가 특징으로, 떡에 곁들이거나 각종 요리에 활용할 수 있다. 전남광주통합특별시 순천에서는 새꼬막과 취청오이를 소개한다. 새꼬막과 관련해 방송에서 안내된 곳은 '반도수산'이다. 새꼬막은 쫄깃한 식감과 감칠맛을 지닌 겨울철 대표 수산물로 무침과 비빔밥, 전 등 다양한 요리에 활용된다. 취청오이와 관련해서는 '순천낙안원예영농조합법인'을 소개한다. 취청오이는 짙은 녹색의 껍질과 길쭉한 형태가 특징인 오이 품종으로, 아삭한 식감과 산뜻한 풍미를 지니고 있다. '식재료 원정대'에서는 꼬막과 오이를 활용한 깐풍 꼬막 오이, 꼬막 오이 달걀볶음, 꼬막 오이 비빔면을 소개한다. 깐풍 꼬막 오이는 꼬막을 바삭하게 튀긴 뒤 오이와 깐풍소스를 함께 버무려 만드는 요리이다. 꼬막 오이 달걀볶음은 부드럽게 볶은 달걀에 꼬막과 오이를 더한 음식이며, 꼬막 오이 비빔면은 고추기름과 향신 채소를 활용한 비빔소스에 꼬막과 오이, 생면을 버무려 완성한다. 전북특별자치도 장수군에서는 청국장과 청국장가루, 옹기를 소개한다. 관련 장소로 방송에서 안내된 곳은 '옹기마을'이다. 청국장은 삶은 콩을 발효시켜 만드는 전통 발효식품으로 특유의 향과 구수한 풍미가 특징이다. 청국장가루는 청국장을 건조해 분말 형태로 가공한 식품이다. 함께 소개되는 옹기는 흙을 빚어 구운 전통 생활 용기로 된장과 간장, 김치 등 발효식품을 저장하는 데 활용돼 왔다. 강원특별자치도 철원군에서는 고석정 일대에 자리한 매운탕 식당 '버드나무아래서'를 소개한다. 매운탕은 생선에 고추장과 고춧가루 등의 양념을 더해 얼큰하게 끓여낸 국물 요리로, 생선의 감칠맛과 채소의 풍미를 함께 즐길 수 있는 음식이다. 충남 보령의 호박조청부터 순천의 새꼬막과 취청오이, 전북 장수의 청국장과 옹기, 강원 철원의 매운탕까지 각 지역의 먹거리와 전통 문화에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303185",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "버드나무아래서",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "강원특별자치도 철원군 동송읍 태봉로 1825",
+        "jibunAddress": "강원특별자치도 철원군 동송읍 장흥리 20-24",
+        "phone": "033-455-6618",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 38.18648064643205,
+          "lng": 127.28894770641604
+        },
+        "licenseDate": "2000-05-01",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '버드나무아래서' + '철원군' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1006,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1007,
+          "fileId": "AgACAgUAAxUHayOW-TLA-ZmX9rd7sS0IPUxJhEUAAqYTaxsYsiBVvrpUkq2qB3sBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20200620122117260_photo_ac7bf24c9117.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 1008,
+          "fileId": "AgACAgUAAxUHayOW-SMptc0HhfZFUyUkEd9rYn8AAqgTaxsYsiBVeJ-r6CxzX5EBAAMCAAN4AAM9BA",
+          "source": "https://i.pinimg.com/originals/e0/0e/7c/e00e7cdabe228cd79d27f1868214c03e.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1009,
+          "fileId": "AgACAgUAAxUHayOW-ukTChFqmWvZX0DwwiGcWNgAAqkTaxsYsiBVXgQYaZ9U8moBAAMCAAN5AAM9BA",
+          "source": "http://imgnews.naver.net/image/003/2021/03/24/NISI20210324_0017279296_web_20210324160413_20210324160615601.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1010,
+          "fileId": "AgACAgUAAxUHayOW-VTeJ3mN9TAtLcsa94j5b04AAqcTaxsYsiBV1ng9rGVC4cIBAAMCAANtAAM9BA",
+          "source": "https://img1.kakaocdn.net/thumb/R1280x0.fwebp/?fname=http://t1.kakaocdn.net/brunch/service/user/etno/image/7mwU6Flkx_Ir7yIGfWTFdlDGdQE.JPG"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "배정숙발효명가",
+      "region": "충남 보령시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '효명가' + '보령시' / 0건"
+    },
+    {
+      "place": "반도수산",
+      "region": "충남 보령시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 8개 중 상호·시군구가 다 맞는 곳 없음: 1. 반도수산 (전라남도 순천시 해룡면 당두길 2) — 다른 시군구 (전라남도 순천시 해룡면 당두길 2) | 2. 한반도수산 (경기도 하남시 덕풍남로 11 하남풍산아이파크1단지) — 다른 시군구 (경기도 하남시 덕풍남로 11 하남풍산아이파크1단지) | 3. 반도수산 (강원특별자치도 동해시 향로복개로 36) — 다른 시군구 (강원특별자치도 동해시 향로복개로 36) | 4. 반도 수산 (충남 태안군 태안읍 시장4길 29) — 다른 시군구 (충남 태안군 태안읍 시장4길 29) | 5. 반도수산활어유통 (충청북도 청주시 서원구 남이면 대림로 309) — 다른 시군구 (충청북도 청주시 서원구 남이면 대림로 309) | 6. 한반도수산 (충청북도 음성군 맹동면 진성로 719) — 다른 시군구 (충청북도 음성군 맹동면 진성로 719) | 7. 한반도수산 (경상북도 경주시 감포읍 감포로11길 5-1) — 다른 시군구 (경상북도 경주시 감포읍 감포로11길 5-1) | 8. 반도샌드 (서울특별시 강남구 개포로20길 8 (개포동)) — 상호 불일치 (찾은 것: '반도샌드')) / 인허가 '도수산' + '보령시' / 0건"
+    },
+    {
+      "place": "순천낙안원예영농조합법인",
+      "region": "충남 보령시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '합법인' + '보령시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "옹기마을",
+      "region": "전북특별자치도 장수군",
+      "name": "옹기마을",
+      "category": "시설 > 산업시설 > 제조시설"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701",
+  "status": "pending",
+  "publishAfter": "2026-12-17T08:02:02.931Z",
+  "preparedAt": "2026-12-17T08:02:02.931Z"
+}
