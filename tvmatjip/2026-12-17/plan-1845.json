@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-17",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303143",
+    "airDate": "2026-12-17",
+    "episode": 2668
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303143",
+      "program": "생생정보",
+      "title": "'생생정보' 제주 비양도 가볼 만한 곳",
+      "corners": 3
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303097",
+      "program": "생생정보",
+      "title": "'생생정보' 겨울 제철 아귀·안성 쥐눈이콩 청국장 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 0,
+  "skipped": [
+    "찬홈케어",
+    "은혜 청과",
+    "서가네",
+    "두리봉시골청국장"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-17T09:45:51.797Z"
+}
