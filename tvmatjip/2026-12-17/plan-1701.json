@@ -132,7 +132,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1701",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-17T08:02:02.931Z",
-  "preparedAt": "2026-12-17T08:02:02.931Z"
+  "preparedAt": "2026-12-17T08:02:02.931Z",
+  "publishedAt": "2026-12-17T08:02:46.556Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701-1",
+        "name": "버드나무아래서",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6-12-17.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-17/naver/1701-1.html",
+        "naverTitle": "6시 내고향 12월 17일 강원 철원 매운탕 맛집 버드나무아래서 위치",
+        "dish": "매운탕",
+        "card": "tvmatjip/2026-12-17/photos/1701-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
