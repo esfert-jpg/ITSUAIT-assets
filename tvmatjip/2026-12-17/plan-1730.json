@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-17",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571901",
+    "airDate": "2026-12-17",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향",
+    "생생정보",
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571901",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강원 철원에서 만나는 별미 매운탕, 지역 먹거리 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571899",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 장수 옹기마을, 구수한 청국장과 전통 옹기의 만남",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571896",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 순천 새꼬막과 취청오이, 쫄깃하고 아삭한 제철 먹거리",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571894",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 충남 보령 호박조청, 깊은 풍미와 다양한 활용법",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571891",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 식재료 원정대, 깐풍 꼬막 오이·달걀볶음·비빔면 레시피 공개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571822",
+      "program": "생생정보",
+      "title": "'생생정보' 궁금한 건 못 참지, 산에서 발견한 특별한 쌀",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571820",
+      "program": "생생정보",
+      "title": "'생생정보' 한눈에 반했섬, 제주 비양도 섬 총각의 새로운 도전",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571818",
+      "program": "생생정보",
+      "title": "'생생정보' 독한 인생, 보일러 배관 청소 전문가의 이야기",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571815",
+      "program": "생생정보",
+      "title": "'생생정보' 할매 밥 됩니까, 구수한 쥐눈이콩 청국장 한 상",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571812",
+      "program": "생생정보",
+      "title": "'생생정보' 지금이 딱 제철, 못생겨도 맛은 최고인 겨울 아귀",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303196",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' SNS 스타 아빠들의 인생 2막·인천 중식 세트 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 12,
+  "targets": 4,
+  "skipped": [
+    "버드나무아래서",
+    "옹기마을",
+    "배정숙발효명가",
+    "찬홈케어",
+    "은혜 청과",
+    "두리봉시골청국장",
+    "서가네",
+    "개항춘 구월동 본점"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "독한 인생",
+      "region": "서울 강서구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '한인생' + '강서구' / 0건"
+    },
+    {
+      "place": "할매~ 밥 됩니까?",
+      "region": "경기도 안성시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '니까?' + '안성시' / 0건"
+    },
+    {
+      "place": "하늘호수 키즈풀빌라",
+      "region": "강원 홍천군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 3개 중 상호·시군구가 다 맞는 곳 없음: 1. 하늘별키즈풀빌라1 (경상북도 칠곡군 석적읍 도개7길 61-45) — 상호 불일치 (찾은 것: '하늘별키즈풀빌라1') | 2. 하늘내음키즈풀빌라 (경상북도 경주시 하동1길 21-24) — 상호 불일치 (찾은 것: '하늘내음키즈풀빌라') | 3. 하늘꼬마키즈풀빌라 (경상남도 하동군 북천면 경서대로 1943-15) — 상호 불일치 (찾은 것: '하늘꼬마키즈풀빌라')) / 인허가 '풀빌라' + '홍천군' / 0건"
+    },
+    {
+      "place": "찌페토의 수제찌",
+      "region": "강원 홍천군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '수제찌' + '홍천군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1730",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-17T08:32:16.124Z"
+}
