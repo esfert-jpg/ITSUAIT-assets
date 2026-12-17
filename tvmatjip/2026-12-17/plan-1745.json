@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-17",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=571933",
+    "airDate": "2026-12-17",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571933",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 맛있는 퇴근, 다채로운 중화요리를 한 상에",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571931",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 관심집중 줌인, 자녀와 함께 새로운 인생을 시작한 아빠들",
+      "corners": 1
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1184127",
+      "program": "생생정보",
+      "title": "매콤하고 쫄깃한 아귀찜, 밥도둑 청국장…'생생정보' 오늘 맛집",
+      "corners": 5
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 7,
+  "targets": 0,
+  "skipped": [
+    "개항춘 구월동 본점",
+    "하늘호수 키즈풀빌라",
+    "찌페토의 수제찌",
+    "서가네",
+    "두리봉시골청국장",
+    "찬홈케어",
+    "은혜청과"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-17T08:45:51.266Z"
+}
