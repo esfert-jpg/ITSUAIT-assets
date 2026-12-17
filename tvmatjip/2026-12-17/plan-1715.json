@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-17",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1184176",
+    "airDate": "2026-12-17",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1184176",
+      "program": "생방송 투데이",
+      "title": "인천 중식당...17일 '생방송 투데이' 퇴근길 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 1,
+  "skipped": [
+    "개항춘 구월동본점"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "개항춘 구월동 본점",
+      "region": "인천 남동구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '구월동' + '남동구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-17T08:15:59.752Z"
+}
