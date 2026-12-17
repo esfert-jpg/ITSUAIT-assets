@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224520259401",
+      "program": "생생정보",
+      "title": "[2TV 생생정보 2668회] 할매 밥 됩니까 영희 할매의 쥐눈이콩 청국장 맛집 안성 두리봉시골청국장",
+      "place": "두리봉시골청국장",
+      "region": "경기 안성시",
+      "dishes": [
+        "쥐눈이콩 청국장"
+      ],
+      "corner": null,
+      "people": [
+        "영희 할매"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224520259401",
+      "postedAt": "2026-12-17T05:32:57.000Z",
+      "dishVotes": {
+        "쥐눈이콩 청국장": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224520264788",
+      "program": "생생정보",
+      "title": "[2TV 생생정보 2668회] 독한 인생 월 매출 천만 원 강서구 보일러배관청소 찬홈케어",
+      "place": "찬홈케어",
+      "region": "서울 강서구",
+      "dishes": [],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224520264788",
+      "postedAt": "2026-12-17T05:36:32.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224520269625",
+      "program": "생생정보",
+      "title": "[2TV 생생정보 2668회] 강서구 우장산 힐스테이트 상가 추천 발산역 과일가게 은혜청과",
+      "place": "은혜청과",
+      "region": "서울 강서구",
+      "dishes": [],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224520269625",
+      "postedAt": "2026-12-17T05:39:48.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 3,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "두리봉시골청국장",
+      "region": "경기 안성시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '청국장' + '안성시' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "찬홈케어",
+      "region": "서울 강서구",
+      "name": "찬홈케어",
+      "category": "서비스 > 건설/인테리어 > 배관/난방 공사"
+    },
+    {
+      "place": "은혜청과",
+      "region": "서울 강서구",
+      "name": "은혜청과",
+      "category": "상품 판매 > 식품 > 과일/채소"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1445b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-17T05:46:24.077Z"
+}
