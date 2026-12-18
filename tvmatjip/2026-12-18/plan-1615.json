@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-18",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304101",
+    "airDate": "2026-12-18",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304101",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 서울 서대문구·경남 산청 식당과 공주 알밤 떡·밤 라테, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 5,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1615-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경남 산청군",
+        "place": "약초와버섯골식당",
+        "description": "서울 서대문구에서는 연세대학교 인근에 자리한 식당 '이로운 밥상'을 소개한다. 대학가와 주택가 등이 어우러진 서대문구를 찾아 지역 식당과 일상 속 먹거리에 관한 이야기를 전한다. 경기도 부천시에서는 소사구에 위치한 댄스 교습소 '김연순댄스스쿨'을 소개한다. 댄스는 음악의 리듬에 맞춰 신체를 움직이는 활동으로, 전문적인 공연 예술뿐만 아니라 생활체육과 취미 활동으로도 즐길 수 있다. 이번 방송에서는 춤을 소재로 지역의 여가 문화를 살펴본다. 경남 산청군에서는 금서면에 자리한 '약초와버섯골식당'을 소개한다. 산청은 지리산 자락에 위치한 지역으로 다양한 약용식물과 임산물을 접할 수 있는 곳이다. 약초와 버섯은 특유의 향과 풍미를 지닌 식재료로 국물 요리와 전골, 볶음 등 다양한 음식에 활용된다. 전북특별자치도 임실군에서는 삼계면에 자리한 학정마을을 찾아간다. 전국 각지의 농어촌과 지역 주민들의 생활상을 소개해 온 프로그램은 이번 임실 편을 통해 학정마을에 관한 이야기를 전할 예정이다. 충남 공주시에서는 지역 특산물인 알밤을 활용한 다양한 먹거리를 소개한다. 알밤 약과와 알밤 오란다, 알밤 강정바와 관련해 방송에서 안내된 곳은 '농업회사법인 주식회사 공주팜'이다. 공주는 국내 대표적인 밤 생산지 가운데 하나로, 알밤은 특유의 고소한 풍미와 달콤한 맛을 지녀 다양한 가공식품의 재료로 활용된다. 약과와 오란다, 강정바는 전통 간식에 지역 특산물을 접목한 먹거리이다. 알밤 떡과 밤 라테와 관련해서는 공주시에 위치한 '하루카페&밤떡명가'를 소개한다. 알밤 떡은 쌀의 담백한 맛과 밤의 고소한 풍미를 함께 즐길 수 있는 먹거리이며, 밤 라테는 밤을 활용한 현대적인 카페 음료이다. 서울 서대문구의 식당부터 경기 부천의 댄스 교습소, 경남 산청의 식당, 전북 임실의 학정마을, 충남 공주의 알밤 디저트까지 각 지역의 먹거리와 생활 문화에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304101",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "약초와버섯골식당",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%95%BD%EC%B4%88%EC%99%80%EB%B2%84%EC%84%AF%EA%B3%A8%EC%8B%9D%EB%8B%B9-knnqt61jcg2k/",
+        "address": "경남 산청군 금서면 동의보감로555번길 35 약초와버섯골",
+        "category": "음식점 > 한식 > 샤브샤브",
+        "roadAddress": "경남 산청군 금서면 동의보감로555번길 35 약초와버섯골",
+        "jibunAddress": "경남 산청군 금서면 특리 1300-5",
+        "phone": "0559734479",
+        "safePhone": null,
+        "hours": {
+          "월": "11:30~13:00",
+          "화": "11:30~19:00",
+          "수": null,
+          "목": "11:30~19:00",
+          "금": "11:30~19:00",
+          "토": null,
+          "일": "10:30~19:30"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "수",
+          "토"
+        ],
+        "menu": [
+          {
+            "name": "약초와버섯샤브샤브",
+            "price": 19000,
+            "maxPrice": null
+          },
+          {
+            "name": "한우불고기전골",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "모둠버섯전골(순한맛 얼큰한맛 된장맛)",
+            "price": 12000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 35.4418037,
+          "lng": 127.8308941
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 경남 산청군 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1028,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1029,
+          "fileId": "AgACAgUAAxUHayTd6QQYuEG8GleMPVTOiwrQfpEAAlUSaxsacylVu5ehyzS6d7cBAAMCAAN4AAM9BA",
+          "source": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=6539a0b0-3e0d-4ce7-9828-99e6c5b04c4d"
+        },
+        {
+          "no": 2,
+          "messageId": 1030,
+          "fileId": "AgACAgUAAxUHayTd6VR9dgPpKOge5Bla9UyMoyMAAlYSaxsacylVw5_aUSTYILUBAAMCAAN4AAM9BA",
+          "source": "https://ssproxy.ucloudbiz.olleh.com/v1/AUTH_e59809eb-bdc9-44d7-9d8f-2e7f0e47ba91/store16/8615ffe02cd7be94f7627109a1b65026_646x620.JPG"
+        },
+        {
+          "no": 3,
+          "messageId": 1031,
+          "fileId": "AgACAgUAAxUHayTd6nKFgxk8CGH8zofznREqBPoAAlcSaxsacylV6pOv2NDZ1UsBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260101_124/1767228925520pTsD2_JPEG/1767228900701.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "이로운 밥상",
+      "region": "서울 서대문구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '운밥상' + '서대문구' / 0건"
+    },
+    {
+      "place": "김연순댄스스쿨",
+      "region": "경기도 부천시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '스스쿨' + '부천시' / 0건"
+    },
+    {
+      "place": "농업회사법인 주식회사 공주팜",
+      "region": "충남 공주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '농업회사' + '공주시' / 2건이라 자동 선택 안 함: 농업회사법인미마지(주), 농업회사법인팜스피아(주)"
+    },
+    {
+      "place": "하루카페&밤떡명가",
+      "region": "충남 공주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '떡명가' + '공주시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1615",
+  "status": "pending",
+  "publishAfter": "2026-12-18T07:16:58.904Z",
+  "preparedAt": "2026-12-18T07:16:58.904Z"
+}
