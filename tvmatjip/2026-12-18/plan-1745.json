@@ -194,7 +194,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1745",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-18T08:46:17.736Z",
-  "preparedAt": "2026-12-18T08:46:17.736Z"
+  "preparedAt": "2026-12-18T08:46:17.736Z",
+  "publishedAt": "2026-12-18T08:47:08.075Z",
+  "result": {
+    "published": [
+      {
+        "id": "1745-1",
+        "name": "사랑방칼국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-18_01438644222.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1745-1.html",
+        "naverTitle": "생방송 투데이 12월 18일 인생분식 인천 검단 왕길동 손칼국수 맛집 사랑방칼국수 위치 메뉴",
+        "dish": "손칼국수",
+        "card": "tvmatjip/2026-12-18/photos/1745-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
