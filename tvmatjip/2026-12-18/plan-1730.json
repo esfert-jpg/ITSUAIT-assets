@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-18",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1184488",
+    "airDate": "2026-12-18",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1184488",
+      "program": "생방송 투데이",
+      "title": "황홀한 연말 코스 요리...18일 SBS '생방송 투데이' 맛불 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1730-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": "눈과 입이 황홀한 연말 코스 요리 대전 편",
+        "region": "인천 연수구",
+        "place": "촌놈횟집",
+        "description": "이날 '맛불 작전 - 눈과 입이 황홀한 연말 코스 요리 대전 편'에서는 인천 연수구에 위치한 '촌놈횟집'이 소개된다. 이곳에는 제철 생선회와 랍스타 가리비 치즈버터, 해산물, 튀김, 구이, 매운탕 등으로 구성된 A코스와 랍스타 꼬리회 등의 구성이 변주된 B코스가 있다. 이 밖에도 대방어 머리살과 모듬부위회, 내장수육, 구이, 튀김, 방어 매운탕 등의 대방어 코스와 대하 코스, 전어 코스, 꽃게 코스 등 다양한 해산물 바탕의 코스 메뉴를 즐길 수 있다. 네이버 리뷰에서 일부 방문객들은 \"대방어 코스로 주문했는데 회도 신선하고 전체적으로 구성이 알차서 만족스러웠다\" \"적은 인원이 먹을 때 다양하게 먹기 힘든데 이런 코스가 있다는 게 너무 좋다\" \"가족이랑 해산물 당길 때 자주 오는 곳이다\" \"전어 코스 먹었는데 살면서 먹었던 전어 중 1등이다\" 등의 후기를 공유했다. '촌놈횟집'의 영업시간은 매일 오전 11시 30분부터 오후 10시 30분까지다. 서울 성동구에 위치한 '옥스라이브파이어그릴 성수'도 소개된다. 이곳은 올해 연말을 맞아 특별 코스 메뉴를 선보이는 것으로도 알려졌다. 기념일 등 특별한 날을 맞은 연인이나 가족 단위의 방문객도 눈에 띈다. 네이버 리뷰에서 일부 방문객들은 \"맛있고 코스 구성이 알차서 기념일을 특별하게 보낼 수 있다\" \"양도 많고 너무 맛있고 분위기 최고다\" \"시작부터 화려한 퍼포먼스에 눈을 뗄 수 없었고 단순한 밥 한끼가 아니라 예술을 구경하는 기분이었다\" \"분위기 좋고 음식 맛있다\" 등의 후기를 남겼다. '옥스라이브파이어그릴 성수'의 영업시간은 정오부터 오후 10시까지다. '생방송 투데이'는 2003년 첫 방송을 시작한 SBS의 데일리 생활 정보 프로그램이다. 화제의 현장과 사회 이슈부터 전국 각지의 먹거리, 이웃들의 이야기까지 일상과 가까운 소재를 폭넓게 다룬다. 방송에 소개된 식당은 방문객이 한꺼번에 몰릴 수 있다. 특히 연말에는 모임 예약이 많고 제철 재료를 쓰는 코스는 수급 상황에 따라 구성이 달라질 수 있어, 방문 전 예약 가능 여부와 메뉴, 영업시간을 확인하는 것이 좋다. '생방송 투데이'는 매주 월요일부터 금요일까지 오후 6시에 SBS에서 방송된다. *위 내용은 특정 가게 및 프로그램 홍보를 목적으로 작성된 것이 아닙니다.",
+        "url": "https://www.wikitree.co.kr/articles/1184488",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "촌놈횟집",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%B4%8C%EB%86%88%ED%9A%9F%EC%A7%91-cde8upkg3h78/",
+        "address": "인천광역시 연수구 옥련로99번길 44(옥련동, 아주아파트)",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "인천광역시 연수구 옥련로99번길 44(옥련동, 아주아파트)",
+        "jibunAddress": "인천광역시 연수구 옥련동 640-1 아주아파트",
+        "phone": "050425463558",
+        "safePhone": null,
+        "hours": {
+          "월": "12:00~21:00",
+          "화": "12:00~21:00",
+          "수": "12:00~21:00",
+          "목": "12:00~21:00",
+          "금": "12:00~21:00",
+          "토": "12:00~21:00",
+          "일": "12:00~21:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "장어셋트 2인 2인",
+            "price": 79000,
+            "maxPrice": null
+          },
+          {
+            "name": "장어셋트 3인 3인",
+            "price": 99000,
+            "maxPrice": null
+          },
+          {
+            "name": "장어셋트 4인 4인",
+            "price": 119000,
+            "maxPrice": null
+          },
+          {
+            "name": "민물장어 2인 (500g) 2인",
+            "price": 63000,
+            "maxPrice": null
+          },
+          {
+            "name": "민물장어 3인 (700g) 3인",
+            "price": 83000,
+            "maxPrice": null
+          },
+          {
+            "name": "민물장어 4인 (1kg) 4인",
+            "price": 103000,
+            "maxPrice": null
+          },
+          {
+            "name": "민물장어 추가 (400g)",
+            "price": 37000,
+            "maxPrice": null
+          },
+          {
+            "name": "바다장어 셋트 2인 2인",
+            "price": 59000,
+            "maxPrice": null
+          },
+          {
+            "name": "바다장어 셋트 3인 3인",
+            "price": 79000,
+            "maxPrice": null
+          },
+          {
+            "name": "바다장어 셋트 4인 4인",
+            "price": 99000,
+            "maxPrice": null
+          },
+          {
+            "name": "바다장어 추가 (400g)",
+            "price": 37000,
+            "maxPrice": null
+          },
+          {
+            "name": "갯장어 (하모하모샤브샤브) 小 2~3인분",
+            "price": 100000,
+            "maxPrice": null
+          },
+          {
+            "name": "갯장어 (하모하모샤브샤브) 中 3~4인분",
+            "price": 120000,
+            "maxPrice": null
+          },
+          {
+            "name": "산꼼장어 小 ( 600g )",
+            "price": 66000,
+            "maxPrice": null
+          },
+          {
+            "name": "산꼼장어 中 ( 800g )",
+            "price": 76000,
+            "maxPrice": null
+          },
+          {
+            "name": "산꼼장어 大 ( 1kg )",
+            "price": 86000,
+            "maxPrice": null
+          },
+          {
+            "name": "촌장원 장어덮밥 1인분",
+            "price": 23000,
+            "maxPrice": null
+          },
+          {
+            "name": "장어탕 1인분",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "우니",
+            "price": 35000,
+            "maxPrice": null
+          },
+          {
+            "name": "캠핑장어 1kg 순살",
+            "price": 55000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.4272220266108,
+          "lng": 126.652527903105
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 인천 연수구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1033,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1034,
+          "fileId": "AgACAgUAAxUHayTvXnoBt_0y7vEL4NnYPYG6-6kAAooSaxsacylVaPu4LFr7C0gBAAMCAAN4AAM9BA",
+          "source": "https://www.yeonsu.go.kr/upfiles/board_3/2026.1.7.%EC%9D%BC%EC%9E%90_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C%5D_%EC%B4%8C%EB%86%88%ED%9A%9F%EC%A7%91,_%EC%98%A5%EB%A0%A82%EB%8F%99%EC%97%90_%EC%9D%B4%EC%9B%83%EB%8F%95%EA%B8%B0_%EC%84%B1%EA%B8%88_50%EB%A7%8C_%EC%9B%90_%EA%B8%B0%EB%B6%80.jpeg"
+        },
+        {
+          "no": 2,
+          "messageId": 1035,
+          "fileId": "AgACAgUAAxUHayTvX-YiASNRK0bANdnnkTI5rWsAAosSaxsacylVt6yjiYpICUsBAAMCAAN5AAM9BA",
+          "source": "https://www.yeonsu.go.kr/upfiles/board_3/2024.4.8%EC%9D%BC%EC%9E%90_(%EC%B4%8C%EB%86%88%ED%9A%9F%EC%A7%91,_%EC%98%A5%EB%A0%A82%EB%8F%99%EC%97%90_%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5_%EC%9C%84%ED%95%9C_%EA%B3%A0%EB%93%B1%EC%96%B4_%EA%B8%B0%ED%83%81).jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1036,
+          "fileId": "AgACAgUAAxUHayTvXyKrhnlcX4IdFH0KZaeSFEIAAowSaxsacylV8f71UkC1tSMBAAMCAAN3AAM9BA",
+          "source": "https://www.yeonsu.go.kr/upfiles/board_3/origin_img/2024.12.30.%EC%9D%BC%EC%9E%90_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C%5D%EC%B4%8C%EB%86%88%ED%9A%9F%EC%A7%91,_%EC%98%A5%EB%A0%A82%EB%8F%99%EC%97%90_%EC%98%A8%EA%B8%B0_%EB%82%98%EB%88%94_50%EB%A7%8C_%EC%9B%90_%EA%B8%B0%EB%B6%80.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 1037,
+          "fileId": "AgACAgUAAxUHayTvX5E97dgrIoHOUnVexHHspcMAAo0SaxsacylVnNOVhBO5ZQsBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250815_202/1755250836366fni3T_JPEG/1000001924.jpg"
+        }
+      ],
+      "photoAuto": 4
+    },
+    {
+      "id": "1730-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": "맛불 작전",
+        "episodeTitle": "눈과 입이 황홀한 연말 코스 요리 대전 편",
+        "region": "서울 성동구",
+        "place": "옥스라이브파이어그릴 성수",
+        "description": "이날 '맛불 작전 - 눈과 입이 황홀한 연말 코스 요리 대전 편'에서는 인천 연수구에 위치한 '촌놈횟집'이 소개된다. 이곳에는 제철 생선회와 랍스타 가리비 치즈버터, 해산물, 튀김, 구이, 매운탕 등으로 구성된 A코스와 랍스타 꼬리회 등의 구성이 변주된 B코스가 있다. 이 밖에도 대방어 머리살과 모듬부위회, 내장수육, 구이, 튀김, 방어 매운탕 등의 대방어 코스와 대하 코스, 전어 코스, 꽃게 코스 등 다양한 해산물 바탕의 코스 메뉴를 즐길 수 있다. 네이버 리뷰에서 일부 방문객들은 \"대방어 코스로 주문했는데 회도 신선하고 전체적으로 구성이 알차서 만족스러웠다\" \"적은 인원이 먹을 때 다양하게 먹기 힘든데 이런 코스가 있다는 게 너무 좋다\" \"가족이랑 해산물 당길 때 자주 오는 곳이다\" \"전어 코스 먹었는데 살면서 먹었던 전어 중 1등이다\" 등의 후기를 공유했다. '촌놈횟집'의 영업시간은 매일 오전 11시 30분부터 오후 10시 30분까지다. 서울 성동구에 위치한 '옥스라이브파이어그릴 성수'도 소개된다. 이곳은 올해 연말을 맞아 특별 코스 메뉴를 선보이는 것으로도 알려졌다. 기념일 등 특별한 날을 맞은 연인이나 가족 단위의 방문객도 눈에 띈다. 네이버 리뷰에서 일부 방문객들은 \"맛있고 코스 구성이 알차서 기념일을 특별하게 보낼 수 있다\" \"양도 많고 너무 맛있고 분위기 최고다\" \"시작부터 화려한 퍼포먼스에 눈을 뗄 수 없었고 단순한 밥 한끼가 아니라 예술을 구경하는 기분이었다\" \"분위기 좋고 음식 맛있다\" 등의 후기를 남겼다. '옥스라이브파이어그릴 성수'의 영업시간은 정오부터 오후 10시까지다. '생방송 투데이'는 2003년 첫 방송을 시작한 SBS의 데일리 생활 정보 프로그램이다. 화제의 현장과 사회 이슈부터 전국 각지의 먹거리, 이웃들의 이야기까지 일상과 가까운 소재를 폭넓게 다룬다. 방송에 소개된 식당은 방문객이 한꺼번에 몰릴 수 있다. 특히 연말에는 모임 예약이 많고 제철 재료를 쓰는 코스는 수급 상황에 따라 구성이 달라질 수 있어, 방문 전 예약 가능 여부와 메뉴, 영업시간을 확인하는 것이 좋다. '생방송 투데이'는 매주 월요일부터 금요일까지 오후 6시에 SBS에서 방송된다. *위 내용은 특정 가게 및 프로그램 홍보를 목적으로 작성된 것이 아닙니다.",
+        "url": "https://www.wikitree.co.kr/articles/1184488",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "옥스라이브파이어그릴 성수",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%98%A5%EC%8A%A4%EB%9D%BC%EC%9D%B4%EB%B8%8C%ED%8C%8C%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%A6%B4-%EC%84%B1%EC%88%98-w4jx8h7tjqgr/",
+        "address": "서울특별시 성동구 둘레15길 11",
+        "category": "음식점 > 기타 음식점 > 기타 외국 음식",
+        "roadAddress": "서울특별시 성동구 둘레15길 11",
+        "jibunAddress": "서울특별시 성동구 성수동2가 700-1",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "OX 디너 코스",
+            "price": 98000,
+            "maxPrice": null
+          },
+          {
+            "name": "OX 런치 시즌4",
+            "price": 67000,
+            "maxPrice": null
+          },
+          {
+            "name": "OX 런치 시즌4 주중 할인 이벤트",
+            "price": 58000,
+            "maxPrice": null
+          },
+          {
+            "name": "OX 룸 코스 시즌4",
+            "price": 148000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.535792063101404,
+          "lng": 127.05551343375292
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 서울 성동구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1038,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1039,
+          "fileId": "AgACAgUAAxUHayTvbqzx6nSOUWCuxBTQ0yXUn1oAApASaxsacylVaMSwpwzncsIBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTEyMjFfMjQz/MDAxNzY2MzI0ODY5MjYx.FH8Dc7zoIOkQJJNJUGI4n4s_FFymis8IPKVcpIfb-jEg.y7NhFO5gk0TJoJF80EVGPYFqTYc1gld1z--ZbcmmmDcg.JPEG/AC4351EF-DCAD-4ED4-9C5A-C9A67B9D7705.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1040,
+          "fileId": "AgACAgUAAxUHayTvb8OFoQEGMlHmsl-1ZBZ2Ld0AAo4SaxsacylV571v2h4UEvYBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAxMDhfMTc2/MDAxNzY3ODI5NzI4ODQ1.jPx9ONtMjJQX5ndZ3F6yUC1xlZCCSO9heaM60gGDB84g.Bbt0Dvv460YScAu5YNAFVTD-wHYSOj_pinOQ0hz9s98g.JPEG/49BBE311-BF6A-47D2-A426-34B9BE043A2E.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1041,
+          "fileId": "AgACAgUAAxUHayTvb3fckgerI4Ng791Ok5JGlggAAo8SaxsacylVC0iLK9f5Cb0BAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA5MjZfMjE3/MDAxNzkwNDMwMDcyMzIz.n3L-q6FIp1p0222C7L3KShVAhsqOfkFi6LivCVIYbB4g._VdfHFkDB1XhBcWNBJEBVGFfrZ5Tj3F57hbDGP5V2Fog.JPEG/PostEncodingTask.669DD5B0-4F5D-4DEE-902A-A3FF8F3F7567.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1042,
+          "fileId": "AgACAgUAAxUHayTvbwTzOjgSajGu6HOfwHAIp6wAApESaxsacylVJo8omc-WuosBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20231231_147/1704011637033kFX9k_JPEG/KakaoTalk_20231230_220941758_01.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1730",
+  "status": "pending",
+  "publishAfter": "2026-12-18T08:31:43.796Z",
+  "preparedAt": "2026-12-18T08:31:43.796Z"
+}
