@@ -536,7 +536,50 @@
   "retry": [],
   "blocked": null,
   "batch": "1545",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-18T06:48:50.032Z",
-  "preparedAt": "2026-12-18T06:48:50.032Z"
+  "preparedAt": "2026-12-18T06:48:50.032Z",
+  "publishedAt": "2026-12-18T06:50:36.907Z",
+  "result": {
+    "published": [
+      {
+        "id": "1545-1",
+        "name": "문화장",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-18.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1545-1.html",
+        "naverTitle": "생생정보 12월 18일 대구 중구 문화동 맛집 문화장 위치 메뉴 영업시간",
+        "dish": null,
+        "card": "tvmatjip/2026-12-18/photos/1545-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1545-2",
+        "name": "고려제과",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-18_0441428861.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1545-2.html",
+        "naverTitle": "생생정보 12월 18일 충남 아산 온양1동 맛집 고려제과 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-18/photos/1545-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1545-3",
+        "name": "초심회포차",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-18_0316777092.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1545-3.html",
+        "naverTitle": "생생정보 12월 18일 전남 목포 산정동 굴찜 가리비찜 맛집 초심회포차 위치 메뉴 영업시간",
+        "dish": "굴찜",
+        "card": "tvmatjip/2026-12-18/photos/1545-3-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
