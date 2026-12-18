@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-18",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=572209",
+    "airDate": "2026-12-18",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572209",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 인천 검단 손칼국수 맛집, 30년 사랑이 담긴 한 그릇",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572208",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 맛불 작전, 눈과 입을 사로잡는 연말 코스 요리 대전",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572207",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 대반지, 부산 해운대에서 만난 이색 동호회",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572168",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 공주 알밤 디저트, 전통 간식부터 이색 음료까지",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572166",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 임실 학정마을 찾아 농촌의 생활 문화 조명",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572163",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경남 산청에서 만나는 약초와 버섯, 지역 식문화 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572162",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경기 부천에서 만나는 춤과 일상, 댄스 교습소 탐방",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572160",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 서울 서대문구 먹거리 탐방",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304185",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 연말 코스 요리 대전, 인천 30년 손칼국수 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 11,
+  "targets": 1,
+  "skipped": [
+    "촌놈횟집",
+    "옥스라이브파이어그릴 성수",
+    "농업회사법인 주식회사 공주팜",
+    "하루카페&밤떡명가",
+    "약초와버섯골식당",
+    "김연순댄스스쿨",
+    "이로운 밥상",
+    "촌놈횟집",
+    "옥스라이브파이어그릴 성수",
+    "사랑방칼국수"
+  ],
+  "stores": [
+    {
+      "id": "1745-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": "인생분식",
+        "episodeTitle": null,
+        "region": "인천광역시 검단구",
+        "place": "사랑방칼국수",
+        "description": "이날 방송에서는 인천광역시 검단구에 위치한 '사랑방칼국수'를 찾아 30년이라는 시간과 정성이 담긴 손칼국수의 매력을 살펴본다. 손칼국수는 밀가루 반죽을 직접 밀고 칼로 썰어 면을 만드는 음식이다. 손으로 빚어낸 면 특유의 식감과 따뜻한 국물이 어우러져 추운 겨울철 더욱 생각나는 먹거리로 꼽힌다. 화려한 음식은 아니지만 소박하고 친숙한 맛을 지닌 칼국수는 일상에서 부담 없이 즐길 수 있는 대표적인 서민 음식이다. 반죽과 면을 만드는 과정에 담긴 정성 역시 손칼국수의 매력을 이루는 요소다. 이번 방송에서는 30년이라는 세월을 중심으로 손칼국수에 담긴 사랑과 음식 이야기를 전한다. 오랜 시간 이어온 음식의 가치와 한 그릇의 따뜻한 칼국수가 지닌 의미를 조명할 예정이다. 소박한 음식에 담긴 추억과 사람들의 이야기를 소개하는 '인생분식'에서는 사랑방칼국수를 통해 정겨운 먹거리의 매력을 만나본다. 30년의 세월과 사랑이 담긴 손칼국수 이야기는 18일 저녁 SBS '생방송 투데이'에서 공개된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572209",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "사랑방칼국수",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%82%AC%EB%9E%91%EB%B0%A9%EC%B9%BC%EA%B5%AD%EC%88%98-ic5ibyuj37fp/",
+        "address": "인천 검단구 원당대로480번길 2",
+        "category": "음식점 > 한식 > 국수/냉면",
+        "roadAddress": "인천 검단구 원당대로480번길 2",
+        "jibunAddress": "인천 검단구 왕길동 128-103",
+        "phone": "0325673633",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "콩국수",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "김치만두",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "빈대떡(녹두)",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "새우찜",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "소라",
+            "price": 10000,
+            "maxPrice": null
+          },
+          {
+            "name": "사랑방생면칼국수",
+            "price": 8000,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 37.5910446,
+          "lng": 126.6544571
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "6순위 / 상호 완전 일치 / 인천 검단구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1044,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1045,
+          "fileId": "AgACAgUAAxUHayTy2NbmMwRPMKcB-FSVjq8fT-kAApUSaxsacylVk7PV0LxBWCgBAAMCAAN5AAM9BA",
+          "source": "https://4.bp.blogspot.com/-MK7O9OKRqjQ/V-CjTIKXP5I/AAAAAAAAB6M/kAetBi-yOKYq0pYC0Vx1tHjKgujRv3zLwCLcB/s1600/file-CC80A5A0-A307-444F-A298-4C0A1BFBBAF7-5694-0000057EB44632AB.JPG"
+        },
+        {
+          "no": 2,
+          "messageId": 1046,
+          "fileId": "AgACAgUAAxUHayTy2RD1Qt9GgVVux8MhwhsDxeYAApYSaxsacylVVtka42WQMKwBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250716_78/1752666141390Y3S46_JPEG/2_%B3%AA%C8%A5%C0%DA%BB%EA%B4%D9.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1047,
+          "fileId": "AgACAgUAAxUHayTy2fPJRJn76EYanqaTsAtXRWsAApgSaxsacylVP8aJLhh5iBYBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250607_275/1749260958723r3lzH_JPEG/%B9%E9%BC%F7%B9%E9%B9%DD%C7%D1%BB%F3_%B8%DE%B4%BA.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1048,
+          "fileId": "AgACAgUAAxUHayTy2YHjPLDM7QGCE6gQ_L1tQOEAApcSaxsacylVVktmnkDf0TUBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20160225_278/1456385566327sLDXD_JPEG/176175566265755_1.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "pending",
+  "publishAfter": "2026-12-18T08:46:17.736Z",
+  "preparedAt": "2026-12-18T08:46:17.736Z"
+}
