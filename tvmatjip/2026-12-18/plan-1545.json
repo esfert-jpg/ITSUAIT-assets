@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-18",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=572152",
+    "airDate": "2026-12-18",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572152",
+      "program": "생생정보",
+      "title": "'생생정보' 달라야 사는 크리에이터, 고물의 가치를 재발견하는 청년",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572151",
+      "program": "생생정보",
+      "title": "'생생정보' 장PD의 AI 여행기, 대구에서 만나는 예술과 미식",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572150",
+      "program": "생생정보",
+      "title": "'생생정보' 요즘 시장 24시, 넉넉한 인심 가득한 온양온천전통시장",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572149",
+      "program": "생생정보",
+      "title": "'생생정보' 가격파괴 Why, 굴찜과 가리비찜을 무한리필로",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572147",
+      "program": "생생정보",
+      "title": "'생생정보' 숙소를 찾아 줘, 별빛 가득한 경남 의령 숙소",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 11,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1545-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "대구 중구",
+        "place": "문화장",
+        "description": "이날 방송에서는 대구 수성구에 위치한 대구간송미술관을 찾아 한국의 문화유산과 예술을 만나는 시간을 마련한다. 이어 대구 남구의 '청산예술공간'에서는 혁필화를 소개한다. 혁필화는 가죽으로 만든 붓을 활용해 글씨와 그림을 표현하는 전통 예술로, 독특한 표현 방식과 조형미가 특징이다. 대구 중구에 위치한 카페 '문화장'도 이번 여행에 등장한다. 미술관과 전통 예술 공간에 이어 도심 속 카페를 둘러보며 대구의 다양한 문화 공간을 살펴본다. 지역 먹거리 탐방에서는 수성구에 자리한 '울진참가자미'를 소개한다. 참가자미를 소재로 한 먹거리와 함께 대구에서 즐기는 미식 여행의 매력을 전할 예정이다. 대구의 대표적인 테마파크인 이월드도 이번 여행의 주요 장소다. 겨울을 맞아 진행되는 빛축제에서는 화려한 조명으로 물든 계절의 풍경을 만나볼 수 있다. 이월드 겨울 빛축제는 내년 2월 28일까지 진행된다. 전통 예술과 현대적인 문화 공간, 먹거리와 겨울 축제까지 아우르는 대구 여행 이야기는 KBS2 '2TV 생생정보' 2669회에서 공개된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572151",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "문화장",
+        "url": "https://www.daangn.com/kr/local-profile/%EB%AC%B8%ED%99%94%EC%9E%A5-qn7c1b2f2fjr/",
+        "address": "대구 중구 동성로12길 51 1층-4층루프탑",
+        "category": "음식점 > 카페/디저트 > 카페",
+        "roadAddress": "대구 중구 동성로12길 51 1층-4층루프탑",
+        "jibunAddress": "대구 중구 문화동 10-33",
+        "phone": null,
+        "safePhone": "050714420755",
+        "hours": {
+          "월": "13:00~20:00",
+          "화": "13:00~20:00",
+          "수": null,
+          "목": "13:00~20:00",
+          "금": "13:00~20:00",
+          "토": "13:00~20:00",
+          "일": "13:00~20:00"
+        },
+        "breakTime": null,
+        "closedDays": [
+          "수"
+        ],
+        "menu": [
+          {
+            "name": "쟁이트리플말차",
+            "price": 6800,
+            "maxPrice": null
+          },
+          {
+            "name": "아메리카노",
+            "price": 4500,
+            "maxPrice": null
+          },
+          {
+            "name": "ICE쟁이목장라떼",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "쟁이말차",
+            "price": 6500,
+            "maxPrice": null
+          },
+          {
+            "name": "순수한 얼그레이밀크티",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "초록행성말차",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "붉은행성말차",
+            "price": 6000,
+            "maxPrice": null
+          },
+          {
+            "name": "카페라떼",
+            "price": 5000,
+            "maxPrice": null
+          },
+          {
+            "name": "스웨덴귀리라떼",
+            "price": 6500,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 35.8712051,
+          "lng": 128.5985537
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 대구 중구 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1013,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1014,
+          "fileId": "AgACAgUAAxUHayTXMiKySK8NPyT0_pQlIkBz7_UAAkUSaxsacylVQlj0f2KvHb0BAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1540864916118748.png"
+        },
+        {
+          "no": 2,
+          "messageId": 1015,
+          "fileId": "AgACAgUAAxUHayTXMzaEiw1NR_fs-Bfg-zcu49YAAkYSaxsacylVQER2LOolrAYBAAMCAAN5AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/jz0qMLtA3dQ_pHlLqD_qdw/m.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1016,
+          "fileId": "AgACAgUAAxUHayTXMj5rk9pLnc-QtyvabE2bwDsAAkQSaxsacylVvxsZAVBWrpEBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20181117081247160_photo0_3el7hGvSZLeT.webp"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1545-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충남 아산시",
+        "place": "고려제과",
+        "description": "이날 방송은 '넉넉한 인심에 추위 녹이는 온양온천전통시장'이라는 주제로 시장 상인들의 일상과 지역 전통시장 특유의 정겨운 분위기를 담아낸다. 시장 먹거리로는 '미영이네팥죽'의 냉이떡볶이가 등장한다. 향긋한 풍미를 지닌 냉이를 떡볶이에 활용한 메뉴로, 익숙한 분식에 색다른 식재료를 더했다는 점이 특징이다. 시장 내 제과점인 '고려제과'도 소개된다. 전통시장에서 만날 수 있는 빵과 제과류를 통해 시장 먹거리의 다양한 매력을 살펴본다. 이와 함께 채소를 취급하는 '용산식품'과 반찬을 판매하는 '채움먹거리'를 찾아 일상적인 장보기 풍경과 상인들의 이야기를 전할 예정이다. 간식부터 식재료, 반찬까지 다양한 먹거리를 한자리에서 만날 수 있는 온양온천전통시장을 중심으로 지역 상권의 활기와 전통시장 특유의 인심을 조명한다. 아산 온양온천전통시장의 겨울 이야기를 담은 KBS2 '2TV 생생정보' 2669회는 18일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572150",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "고려제과",
+        "url": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EB%A0%A4%EC%A0%9C%EA%B3%BC-29otimpxfafu/",
+        "address": "충남 아산시 시장길 8",
+        "category": "음식점 > 카페/디저트 > 베이커리",
+        "roadAddress": "충남 아산시 시장길 8",
+        "jibunAddress": "충남 아산시 온양1동 219-14",
+        "phone": "0415464768",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.7834296,
+          "lng": 127.0015892
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "5순위 / 상호 완전 일치 / 충남 아산시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1017,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1018,
+          "fileId": "AgACAgUAAxUHayTXRgq7YscLY6P33XNQVVS1yvAAAkkSaxsacylV91Ox6S09TocBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA5MDZfODkg/MDAxNzg4Njk1NzI0OTE5.TmsUcIe1mAWTu7L0nLZ-BxN92jraUdIA5R1OyAE2kVYg.Oq14TGQzms5PrjqYv2f1wq1YQ1W6YFdeunNjuLe59Q4g.JPEG/POST_IMAGE_ENC_20260906_205348_758.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1019,
+          "fileId": "AgACAgUAAxUHayTXRvq2VIm7RlAFInsPDFRveYQAAkgSaxsacylViMRRwKaIaPgBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MTBfMTE4/MDAxNzg2MzY5NDk2NDM3.UJFjf2gooWDlLLrSYoF6N3vFEX3LFz1DHtNBwR-Squgg.M1QlUhy7iPSHK6Cb05HPkxmuh-p5PzMASBXZkschDBYg.JPEG/PostEncodingTask.ED2AA635-1F00-4DA1-B2F0-B860BC83F1EE.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1020,
+          "fileId": "AgACAgUAAxUHayTXRg8Z3JL49l3tDO3RIh3qik8AAkoSaxsacylVhGMNmEjlEggBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20201013_269/1602530652017LeeJ6_PNG/7c0VyGh2ox4s36fzG6bSJb2r.png"
+        },
+        {
+          "no": 4,
+          "messageId": 1021,
+          "fileId": "AgACAgUAAxUHayTXRcnYUkZnfzR8Q9jaQcpRT0QAAkcSaxsacylVc7XNSffqXF4BAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261031112901_photo1_17caf99e82c5.webp"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1545-3",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-18",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "전남광주통합특별시 목포시",
+        "place": "초심회포차",
+        "description": "이날 방송에서는 전남광주통합특별시 목포시에 위치한 '초심회포차'를 찾아 겨울철 대표 해산물인 굴과 가리비를 활용한 무한리필 메뉴를 선보인다. 굴은 겨울철 즐겨 찾는 대표적인 수산물로, 특유의 부드러운 식감과 바다의 풍미를 느낄 수 있는 식재료다. 찜으로 조리하면 따뜻하게 즐길 수 있어 추운 계절에 어울리는 먹거리로 꼽힌다. 가리비 역시 쫄깃하면서도 부드러운 식감과 은은한 단맛을 지닌 해산물이다. 굴과 함께 찜 요리로 즐기면 서로 다른 식감과 풍미를 비교하며 맛볼 수 있다. 이번 방송에서는 두 가지 해산물을 무한리필로 제공하는 메뉴 구성을 집중적으로 소개한다. 굴찜과 가리비찜을 한자리에서 즐길 수 있다는 점이 특징이다. 합리적인 가격에 다양한 음식을 즐길 수 있는 식당을 소개하는 '가격파괴 Why'에서는 해당 무한리필 메뉴의 1인 가격도 공개할 예정이다. 겨울철 해산물의 매력을 담은 KBS2 '2TV 생생정보' 2669회는 18일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572149",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "초심회포차",
+        "url": "https://www.daangn.com/kr/local-profile/%EC%B4%88%EC%8B%AC%ED%9A%8C%ED%8F%AC%EC%B0%A8-z68ugwks5vtv/",
+        "address": "전남광주 목포시 자유로 50",
+        "category": "음식점 > 한식 > 수산물/횟집",
+        "roadAddress": "전남광주 목포시 자유로 50",
+        "jibunAddress": "전남광주 목포시 산정동 1080-94",
+        "phone": null,
+        "safePhone": "050713064864",
+        "hours": {
+          "월": "17:00~24:00",
+          "화": "17:00~24:00",
+          "수": "17:00~24:00",
+          "목": "17:00~24:00",
+          "금": "17:00~24:00",
+          "토": "17:00~24:00",
+          "일": "17:00~24:00"
+        },
+        "breakTime": null,
+        "closedDays": null,
+        "menu": [
+          {
+            "name": "BEST 산오징어회",
+            "price": 55000,
+            "maxPrice": null
+          },
+          {
+            "name": "병어회",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "붉바리 회",
+            "price": 73000,
+            "maxPrice": null
+          },
+          {
+            "name": "돌돔[갯바위의 제왕]",
+            "price": 83000,
+            "maxPrice": null
+          },
+          {
+            "name": "BEST 광어회(중)",
+            "price": 43000,
+            "maxPrice": null
+          },
+          {
+            "name": "BEST 광어회(대)",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "바다의 여왕, 참돔회(중)(중)",
+            "price": 43000,
+            "maxPrice": null
+          },
+          {
+            "name": "바다의 여왕, 참돔회(대)",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "(추천) 쥐치세꼬시(1kg)",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "(추천) 3가지맛 모듬세꼬시",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "봄제철 우럭회(1kg)",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "여름보양식, 농어회",
+            "price": 68000,
+            "maxPrice": null
+          },
+          {
+            "name": "1인 광어 Set",
+            "price": 28000,
+            "maxPrice": null
+          },
+          {
+            "name": "1인 우럭 Set",
+            "price": 28000,
+            "maxPrice": null
+          },
+          {
+            "name": "산오징어+광어Set",
+            "price": 75000,
+            "maxPrice": null
+          },
+          {
+            "name": "산오징어+참돔Set",
+            "price": 75000,
+            "maxPrice": null
+          },
+          {
+            "name": "산오징어+쥐치 Set",
+            "price": 75000,
+            "maxPrice": null
+          },
+          {
+            "name": "광어+참돔 Set",
+            "price": 75000,
+            "maxPrice": null
+          },
+          {
+            "name": "광어+쥐치 Set",
+            "price": 75000,
+            "maxPrice": null
+          },
+          {
+            "name": "멍게",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "참소라(데침)",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "새우튀김(10마리)",
+            "price": 15000,
+            "maxPrice": null
+          },
+          {
+            "name": "삶은 새우 5마리",
+            "price": 7000,
+            "maxPrice": null
+          },
+          {
+            "name": "삶은 새우 10마리",
+            "price": 13000,
+            "maxPrice": null
+          },
+          {
+            "name": "생우럭매운탕(1마리)",
+            "price": 40000,
+            "maxPrice": null
+          },
+          {
+            "name": "회덮밥(일반회)(1인(생선회))",
+            "price": 8000,
+            "maxPrice": null
+          },
+          {
+            "name": "공기밥",
+            "price": 1000,
+            "maxPrice": null
+          },
+          {
+            "name": "마늘",
+            "price": 500,
+            "maxPrice": null
+          },
+          {
+            "name": "고추",
+            "price": 500,
+            "maxPrice": null
+          },
+          {
+            "name": "락교",
+            "price": 500,
+            "maxPrice": null
+          }
+        ],
+        "coordinates": {
+          "lat": 34.7932988,
+          "lng": 126.395015
+        },
+        "licenseDate": null,
+        "source": "daangn",
+        "matjip": true,
+        "reason": "1순위 / 상호 완전 일치 / 전남 목포시 주소 확인 / 대분류 '음식점'",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1022,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1023,
+          "fileId": "AgACAgUAAxUHayTXUW0MJBtkHhTzs4rQ2MDm8rsAAksSaxsacylVMOwtUkMEJjkBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20240323071333701_photo_7636895ea2d3.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 1024,
+          "fileId": "AgACAgUAAxUHayTXUTd3Rie4KEfmZH-6bjjcNzwAAk0SaxsacylVruBrJyAx9nEBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAxMTFfMTYw/MDAxNzY4MDk4Njk4MTQ0.Im79S8m_RtiVY0TtGuMnu1TBdzTwko0oGo2tTednuHMg.ZvArelSZ54NXVFjRjGcSyY_tAtNCPiS4Kc_-W5pedJEg.JPEG/POST_IMAGE_ENCODING_20260111_113137_443.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1025,
+          "fileId": "AgACAgUAAxUHayTXUapWNQHdswtqfLYxRGpQucQAAkwSaxsacylVy1rmr8eppK4BAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1795079104304079.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1026,
+          "fileId": "AgACAgUAAxUHayTXURVKqpdlXBUkrWbhYQR2nh0AAk4SaxsacylVuHK6sVMOROwBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAxMTFfMjY3/MDAxNzY4MDk4Njk4ODQw.BVs_emQMKTJlIUMiqNrfyE-EKvIYNjvzERoHF8CATtcg.pwydORL0E-xiKFceSr0yHWrTE9pojvSgwsiy8rI-dFcg.JPEG/POST_IMAGE_ENCODING_20260111_113137_643.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "청산예술공간",
+      "region": "대구 남구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '술공간' + '남구' / 0건"
+    },
+    {
+      "place": "울진참가자미",
+      "region": "대구 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(상위 10개 중 상호·시군구가 다 맞는 곳 없음: 1. 영덕집 (서울 서초구 법원로2길 7-4 지하2층) — 상호 불일치 (찾은 것: '영덕집') | 2. 후포항세꼬시 (서울 서초구 사평대로55길 8) — 상호 불일치 (찾은 것: '후포항세꼬시') | 3. 어패가있네 교대점 (서울 서초구 사임당로17길 65 . 1층 일부) — 상호 불일치 (찾은 것: '어패가있네 교대점') | 4. 동해안참가자미활어 (서울 구로구 경인로33길 75 동해안참가자미활어) — 상호 불일치 (찾은 것: '동해안참가자미활어') | 5. 큰집포항물회 (서울 서초구 서초대로48길 32) — 상호 불일치 (찾은 것: '큰집포항물회') | 6. 교대장간장새우 교대본점 (서울 서초구 서초대로50길 24 청화빌딩) — 상호 불일치 (찾은 것: '교대장간장새우 교대본점') | 7. 서청미역 서초점 (서울 서초구 서초대로40길 41 1층) — 상호 불일치 (찾은 것: '서청미역 서초점') | 8. 해담 (서울 서초구 사임당로 39 한성빌딩 2층 201호 해담(교대)) — 상호 불일치 (찾은 것: '해담') | 9. 진해만어부 (null) — 상호 불일치 (찾은 것: '진해만어부') | 10. 남산터 신논현점 (서울특별시 서초구 사평대로56길 8 (서초동)) — 상호 불일치 (찾은 것: '남산터 신논현점')) / 인허가 '가자미' + '중구' / 0건"
+    },
+    {
+      "place": "미영이네팥죽",
+      "region": "충남 아산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '네팥죽' + '아산시' / 0건"
+    },
+    {
+      "place": "용산식품",
+      "region": "충남 아산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '산식품' + '아산시' / 0건"
+    },
+    {
+      "place": "가격파괴 Why",
+      "region": "전남광주통합특별시 목포시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 'Why' + '목포시' / 0건"
+    },
+    {
+      "place": "숙소를 찾아 줘!",
+      "region": "경남 의령군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '아줘!' + '의령군' / 0건"
+    }
+  ],
+  "excluded": [
+    {
+      "place": "채움먹거리",
+      "region": "충남 아산시",
+      "name": "온천동채움먹거리",
+      "category": "상품 판매 > 식품 > 반찬 가게"
+    },
+    {
+      "place": "한우산 별천지",
+      "region": "경남 의령군",
+      "name": "한우산별천지",
+      "category": "서비스 > 숙박 > 리조트"
+    }
+  ],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1545",
+  "status": "pending",
+  "publishAfter": "2026-12-18T06:48:50.032Z",
+  "preparedAt": "2026-12-18T06:48:50.032Z"
+}
