@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304048",
+    "airDate": "2026-12-18",
+    "episode": 2669
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304048",
+      "program": "생생정보",
+      "title": "'생생정보' 목포 굴찜·가리비찜 무한리필 맛집",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304042",
+      "program": "생생정보",
+      "title": "'생생정보' 의령 한우산 별천지·대구간송미술관·이월드 빛축제 가볼 만한 곳",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 1,
+  "skipped": [
+    "초심회포차",
+    "고려제과",
+    "용산식품",
+    "채움먹거리",
+    "한우산 별천지",
+    "대구간송미술관",
+    "문화장",
+    "울진참가자미",
+    "이월드"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "청산예술공간",
+      "region": "대구 수성구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '술공간' + '수성구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-18T09:46:04.666Z"
+}
