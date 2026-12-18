@@ -153,7 +153,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1615",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-18T07:16:58.904Z",
-  "preparedAt": "2026-12-18T07:16:58.904Z"
+  "preparedAt": "2026-12-18T07:16:58.904Z",
+  "publishedAt": "2026-12-18T07:17:47.338Z",
+  "result": {
+    "published": [
+      {
+        "id": "1615-1",
+        "name": "약초와버섯골식당",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6-12-18.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1615-1.html",
+        "naverTitle": "6시 내고향 12월 18일 경남 산청 국물 요리 전골 볶음 맛집 약초와버섯골식당 위치 메뉴 영업시간",
+        "dish": "국물 요리",
+        "card": "tvmatjip/2026-12-18/photos/1615-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
