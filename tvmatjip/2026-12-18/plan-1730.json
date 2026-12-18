@@ -305,7 +305,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1730",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-18T08:31:43.796Z",
-  "preparedAt": "2026-12-18T08:31:43.796Z"
+  "preparedAt": "2026-12-18T08:31:43.796Z",
+  "publishedAt": "2026-12-18T08:33:06.752Z",
+  "result": {
+    "published": [
+      {
+        "id": "1730-1",
+        "name": "촌놈횟집",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-18_01988871934.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1730-1.html",
+        "naverTitle": "생방송 투데이 12월 18일 맛불 작전 인천 연수 옥련동 제철 생선회 랍스타 가리비 치즈버터 대방어 코스 맛집 촌놈횟집 위치 메뉴 영업시간",
+        "dish": "제철 생선회",
+        "card": "tvmatjip/2026-12-18/photos/1730-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1730-2",
+        "name": "옥스라이브파이어그릴 성수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-18_0908176127.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-18/naver/1730-2.html",
+        "naverTitle": "생방송 투데이 12월 18일 맛불 작전 서울 성동 코스 메뉴 맛집 옥스라이브파이어그릴 성수 위치 메뉴",
+        "dish": "코스 메뉴",
+        "card": "tvmatjip/2026-12-18/photos/1730-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
