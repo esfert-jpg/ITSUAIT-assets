@@ -99,7 +99,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1845",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-21T09:46:06.594Z",
-  "preparedAt": "2026-12-21T09:46:06.594Z"
+  "preparedAt": "2026-12-21T09:46:06.594Z",
+  "publishedAt": "2026-12-21T09:47:13.124Z",
+  "result": {
+    "published": [
+      {
+        "id": "1845-1",
+        "name": "핀초",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-21_01656858947.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-21/naver/1845-1.html",
+        "naverTitle": "생생정보 12월 21일 생생현장 서울 영등포 맛집 핀초 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-21/photos/1845-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
