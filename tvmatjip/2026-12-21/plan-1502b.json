@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224525120854",
+      "program": "생생정보",
+      "title": "생생정보 ㅣ결정적 한 수 의왕 주꾸미 곤드레나물밥 정식 맛집 의왕 오월의 곤드레 후기",
+      "place": "오월의곤드레",
+      "region": "경기 의왕시",
+      "dishes": [
+        "주꾸미 곤드레나물밥 정식"
+      ],
+      "corner": "결정적 한 수",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224525120854",
+      "postedAt": "2026-12-21T05:53:50.000Z",
+      "dishVotes": {
+        "주꾸미 곤드레나물밥 정식": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224525126161",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 모래판 위의 괴력 소년! 태안 백화초등학교 씨름 꿈나무 & 태안군 전용 씨름장 정보",
+      "place": "백화초등학교",
+      "region": "충남 태안군",
+      "dishes": [],
+      "corner": "엄청난 친구들의 아찔한 재능",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224525126161",
+      "postedAt": "2026-12-21T05:57:45.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "오월의곤드레"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "백화초등학교",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '등학교' + '태안군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1502b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-21T06:02:31.834Z"
+}
