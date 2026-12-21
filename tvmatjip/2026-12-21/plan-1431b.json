@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-21",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224525070917",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 은평구 머리 잘하는 곳 루아헤어앤스토어 응암점 솔직 후기",
+      "place": "루아헤어앤스토어 응암점",
+      "region": "서울 은평구",
+      "dishes": [],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224525070917",
+      "postedAt": "2026-12-21T05:18:40.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "루아헤어앤스토어 응암점",
+      "region": "서울 은평구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류('루아헤어앤스토어 응암점' 검색 결과 없음 / '루아헤어앤스토어' 검색 결과 없음) / 인허가 '스토어' + '은평구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1431b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-21T05:31:32.062Z"
+}
