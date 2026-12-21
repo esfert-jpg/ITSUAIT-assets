@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-21",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=572644",
+    "airDate": "2026-12-21",
+    "episode": null
+  },
+  "programs": [
+    "생생정보",
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572644",
+      "program": "생생정보",
+      "title": "'생생정보' 엄청난 친구들의 아찔한 재능, 어린 씨름 유망주 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572638",
+      "program": "생생정보",
+      "title": "'생생정보' 결정적 한 수, 주꾸미와 곤드레나물밥의 만남",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572636",
+      "program": "생생정보",
+      "title": "'생생정보' 생생현장, 소상공인의 새로운 도약을 돕는 서울시 지원 사업",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306105",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 부천 초대형 해산물 샤부샤부·해산물 삼합, 종로 한식 다이닝",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306098",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 오늘 방송, 통영 1박 3식 숙박·양양 표고버섯·논산 딸기",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 6,
+  "targets": 8,
+  "skipped": [
+    "오월의 곤드레",
+    "루아헤어&스토어 응암점",
+    "핀초",
+    "어부의밥상 송내본",
+    "도취 하녹식당"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "엄청난 친구들의 아찔한 재능",
+      "region": "충남 태안군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '한재능' + '태안군' / 0건"
+    },
+    {
+      "place": "결정적 한 수",
+      "region": "경기도 의왕시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '적한수' + '의왕시' / 0건"
+    },
+    {
+      "place": "만지봉 횟집&펜션",
+      "region": "경남 통영시",
+      "name": "만지도만지봉횟집",
+      "category": "횟집",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '만지봉횟' + '통영시' / 상호 불일치 (찾은 것: '만지도만지봉횟집')"
+    },
+    {
+      "place": "양양킹버섯",
+      "region": "강원특별자치도 양양군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '킹버섯' + '양양군' / 0건"
+    },
+    {
+      "place": "허부만 농장",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '만농장' + '논산시' / 0건"
+    },
+    {
+      "place": "세종육묘장",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '육묘장' + '논산시' / 0건"
+    },
+    {
+      "place": "초록이들",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '록이들' + '논산시' / 0건"
+    },
+    {
+      "place": "더 좋은 농원",
+      "region": "충남 논산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '은농원' + '논산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1730",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-21T08:32:39.362Z"
+}
