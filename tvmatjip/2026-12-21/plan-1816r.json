@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "삼단 합체 해산물 삼합",
+      "region": "경기도 부천시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '물삼합' + '부천시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1816r",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-21T09:16:18.368Z"
+}
