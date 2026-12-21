@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-21",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "msu6242/224525247789",
+      "program": "생방송 투데이",
+      "title": "[생방송투데이 부천 삼합샤브샤브] 생방송투데이 대식가, 경기 부천시 초대형 삼단 합체 해산물 삼합 샤브샤브 맛집  주차 위치 예약 포장정보",
+      "place": "어부의밥상 송내본점",
+      "region": "경기 부천시",
+      "dishes": [
+        "삼합 샤브샤브",
+        "초대형 바다 한 판 샤부샤부",
+        "삼단 합체 해산물 삼합"
+      ],
+      "corner": "대식가",
+      "people": [],
+      "blog": "msu6242",
+      "link": "https://blog.naver.com/msu6242/224525247789",
+      "postedAt": "2026-12-21T07:18:56.000Z",
+      "dishVotes": {
+        "삼합 샤브샤브": 1,
+        "초대형 바다 한 판 샤부샤부": 1,
+        "삼단 합체 해산물 삼합": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1631b-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-21",
+        "episode": null,
+        "corner": "대식가",
+        "episodeTitle": null,
+        "region": "경기 부천시",
+        "place": "어부의밥상 송내본점",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "msu6242",
+          "link": "https://blog.naver.com/msu6242/224525247789",
+          "title": "[생방송투데이 부천 삼합샤브샤브] 생방송투데이 대식가, 경기 부천시 초대형 삼단 합체 해산물 삼합 샤브샤브 맛집  주차 위치 예약 포장정보",
+          "postedAt": "2026-12-21T07:18:56.000Z"
+        },
+        "dishHints": [
+          "삼합 샤브샤브",
+          "초대형 바다 한 판 샤부샤부",
+          "삼단 합체 해산물 삼합"
+        ],
+        "dishVotes": {
+          "삼합 샤브샤브": 1,
+          "초대형 바다 한 판 샤부샤부": 1,
+          "삼단 합체 해산물 삼합": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "어부의밥상 송내본점",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 부천시 소사구 송내대로 33, 2층 (송내동)",
+        "jibunAddress": "경기도 부천시 소사구 송내동 709-5 ,2층",
+        "phone": "032-666-6669",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.48648218412602,
+          "lng": 126.75280276635112
+        },
+        "licenseDate": "2003-12-01",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류('어부의밥상 송내본점' 검색 결과 없음 / '어부의밥상' 검색 결과 없음) / 인허가 '어부의밥상' + '부천시' / 상호 완전 일치",
+        "requests": 2,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1058,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1059,
+          "fileId": "AgACAgUAAxUHayjV5iW9pL5TZLqyUmPTj0SIDpQAAg8VaxtbdkhVO7dBDM_05UgBAAMCAAN5AAM9BA",
+          "source": "http://imgnews.naver.net/image/5614/2024/12/24/0000027776_001_20241224170010090.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1060,
+          "fileId": "AgACAgUAAxUHayjV582tw3RMEIyHGLvVeF5Q9mkAAhIVaxtbdkhVpV2Zd0XY5qEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260504_120/17778658024477YozH_JPEG/%C7%C3%B7%B9%C0%CC%BD%BA001.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1061,
+          "fileId": "AgACAgUAAxUHayjV50HbRUUgBhJviT3oUQqG1hQAAhEVaxtbdkhVmD2Hno1WovcBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260504_121/1777865802022mQpK7_JPEG/%C7%C3%B7%B9%C0%CC%BD%BA127.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1062,
+          "fileId": "AgACAgUAAxUHayjV552aD5C3Aphy9P833KT-vjIAAhAVaxtbdkhVVOUg5byd_eoBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20171130_86/1512041830727nxsa2_JPEG/IMG.JPG"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1631b",
+  "status": "pending",
+  "publishAfter": "2026-12-21T07:31:52.016Z",
+  "preparedAt": "2026-12-21T07:31:52.016Z"
+}
