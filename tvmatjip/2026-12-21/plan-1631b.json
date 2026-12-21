@@ -132,7 +132,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1631b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-21T07:31:52.016Z",
-  "preparedAt": "2026-12-21T07:31:52.016Z"
+  "preparedAt": "2026-12-21T07:31:52.016Z",
+  "publishedAt": "2026-12-21T07:32:35.341Z",
+  "result": {
+    "published": [
+      {
+        "id": "1631b-1",
+        "name": "어부의밥상 송내본점",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_21.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-21/naver/1631b-1.html",
+        "naverTitle": "생방송 투데이 대식가 경기 부천 송내동 삼합 샤브샤브 초대형 바다 한 판 샤부샤부 삼단 합체 해산물 삼합 맛집 어부의밥상 송내본점 위치",
+        "dish": "삼합 샤브샤브",
+        "card": "tvmatjip/2026-12-21/photos/1631b-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
