@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-21",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1185069",
+    "airDate": "2026-12-21",
+    "episode": 2670
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1185069",
+      "program": "생생정보",
+      "title": "쫄깃한 주꾸미에 향긋한 나물밥 한입…'생생정보' 오늘 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1501-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-21",
+        "episode": 2670,
+        "corner": "결정적 한 수",
+        "episodeTitle": null,
+        "region": "경기도 의왕시",
+        "place": "오월의 곤드레",
+        "description": "'결정적 한 수'에서는 경기도 의왕시 청계동에 자리한 한식 전문점 '오월의 곤드레'를 찾아간다. 백운호수 인근에 위치한 식당으로 강원도산 곤드레를 활용한 정갈한 한상차림을 선보이는 곳이다. 이날 방송에서는 매콤한 직화 주꾸미볶음을 곁들인 곤드레나물밥 정식이 소개된다. 대표 메뉴인 '오월밥상'은 곤드레밥과 간장새우장, 수제 반찬, 청국장 등으로 구성된다. 갓 지은 곤드레밥에 짭조름한 간장새우장과 구수한 청국장을 곁들이면 산나물 특유의 향긋함과 다채로운 한식의 풍미를 즐길 수 있다. 곤드레는 고려엉겅퀴라고도 불리는 산나물로 강원도 정선과 평창 등의 대표적인 특산물이다. 과거 식량이 부족했던 시절에는 쌀에 곤드레를 섞어 밥의 양을 늘리기도 했다. 부드러운 식감과 은은한 향이 특징이며 식이섬유도 함유하고 있다. 곤드레밥과 함께 즐기는 직화 주꾸미볶음은 매콤한 양념과 진한 불향이 어우러진 메뉴다. 통통하고 쫄깃한 주꾸미를 따뜻한 곤드레밥 위에 올려 먹거나 남은 양념에 밥을 비벼 먹으면 색다른 풍미를 느낄 수 있다. 여기에 구수한 청국장 한 숟갈을 곁들이면 매운맛과 담백한 맛을 번갈아 즐길 수 있다. 공개된 메뉴 가격에 따르면 기본 정식인 오월밥상은 1인 1만 4000원이며 직화 주꾸미볶음은 1만 원이다. 오월밥상은 인원수에 맞춰 주문해야 하는 필수 메뉴다. 성인 두 명이 오월밥상 2인분과 직화 주꾸미볶음 하나를 주문하면 총 3만 8000원이다. 주꾸미볶음 외에도 다양한 추가 메뉴를 판매한다. 직화 돼지숯불구이는 1만 3000원, 시래기 코다리조림은 1만 5000원, 제주 금게장은 2만 원이다. 직접 만든 왕새우튀김은 6000원이며 간장새우장은 5000원에 추가할 수 있다. 매콤한 해산물 요리부터 불향을 입힌 돼지고기, 짭조름한 게장과 바삭한 새우튀김까지 취향에 따라 기본 한상차림에 원하는 요리를 더할 수 있는 것이 특징이다. 식당은 의왕시 안양판교로에 있으며 영업시간은 매일 오전 11시부터 오후 9시까지다. 경영 위기를 새로운 기회로…서울시 소상공인 종합지원 사업",
+        "url": "https://www.wikitree.co.kr/articles/1185069",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "오월의곤드레",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 의왕시 안양판교로 254, 1층 (청계동, 가원빌딩)",
+        "jibunAddress": "경기도 의왕시 청계동 790-23 가원빌딩 1층",
+        "phone": "031-421-8886",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.388361385233836,
+          "lng": 126.99950001090602
+        },
+        "licenseDate": "2013-05-02",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '오월의곤드레' + '의왕시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1052,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1053,
+          "fileId": "AgACAgUAAxUHayjA2TadeAbuzz8QzmsykeC8UiAAAvEUaxtbdkhVOn-agVWRT3IBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTEyMDVfMTIw/MDAxNzY0OTM2NzQzODM0.N6TjtLrmPldgRBCeWo-q79o43QBk8xVLwz-v1Dk4GlQg.UWxputyfKaaFsmaRuHLrBpuXMuJRMFzHH6bYZzrZO7gg.JPEG/F8F735AD-762C-47ED-A5C5-16B7FACD4A37.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1054,
+          "fileId": "AgACAgUAAxUHayjA2npqvy5Kcz6YyJkDdq0maIwAAvIUaxtbdkhVvutaFiZZhTkBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTEyMDVfMTAz/MDAxNzY0OTM2NzQ0Njc3.UcYM3ty4BBv5gdERLge3EgRDWqvDMfMg76pd1zTQ2QIg.58kZ6x3kjZhcRruRkg2Okvk9x0qvMv7djZ1NCbfmYP4g.JPEG/EFBB6B09-719B-4DD0-B395-4BAFD1D505EC.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1055,
+          "fileId": "AgACAgUAAxUHayjA2lGja4fYwkpBYAsDyZmkFmkAAvMUaxtbdkhV65sy8tu4FyIBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAxMDhfNTgg/MDAxNzY3ODc4NzQ4NjA1.pXkeAyUzj8O6L9To3cf2KY_7mzm5Z7f6_ceB7twKqVEg._KXYYAHBN_TDjf0VFmjFj8wRomc6uoSHlIXDC-hYnrcg.JPEG/86F1F0ED-AE73-443F-A1FC-0B66590D21EF.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1056,
+          "fileId": "AgACAgUAAxUHayjA2thhAyi0glNnIWdSF0sQLl0AAvQUaxtbdkhVP0jvLKsibeABAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20231110_57/1699617648678BgDhj_PNG/1000011994.png"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "루아헤어&스토어 응암점",
+      "region": "서울 은평구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류('루아헤어&스토어 응암점' 검색 결과 없음 / '루아헤어&스토어' 검색 결과 없음) / 인허가 '스토어' + '은평구' / 0건"
+    },
+    {
+      "place": "핀초",
+      "region": "서울 은평구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '핀초' + '은평구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1501",
+  "status": "pending",
+  "publishAfter": "2026-12-21T06:02:03.337Z",
+  "preparedAt": "2026-12-21T06:02:03.337Z"
+}
