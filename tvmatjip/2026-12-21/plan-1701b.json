@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-21",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "msu6242/224525248693",
+      "program": "생방송 투데이",
+      "title": "[생방송투데이 한식다이닝] 생방송투데이 대식가, 서울 종로구 한옥 한식 코스요리 한식다이닝 맛집  주차 위치 예약 포장정보",
+      "place": "도취 하녹식당",
+      "region": "서울 종로구",
+      "dishes": [
+        "한식 코스요리"
+      ],
+      "corner": "대식가",
+      "people": [],
+      "blog": "msu6242",
+      "link": "https://blog.naver.com/msu6242/224525248693",
+      "postedAt": "2026-12-21T07:50:00.000Z",
+      "dishVotes": {
+        "한식 코스요리": 1
+      },
+      "votes": {
+        "생방송 투데이": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701b-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-21",
+        "episode": null,
+        "corner": "대식가",
+        "episodeTitle": null,
+        "region": "서울 종로구",
+        "place": "도취 하녹식당",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "msu6242",
+          "link": "https://blog.naver.com/msu6242/224525248693",
+          "title": "[생방송투데이 한식다이닝] 생방송투데이 대식가, 서울 종로구 한옥 한식 코스요리 한식다이닝 맛집  주차 위치 예약 포장정보",
+          "postedAt": "2026-12-21T07:50:00.000Z"
+        },
+        "dishHints": [
+          "한식 코스요리"
+        ],
+        "dishVotes": {
+          "한식 코스요리": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "도취 하녹식당",
+        "url": null,
+        "address": null,
+        "category": "경양식",
+        "roadAddress": "서울특별시 종로구 사직로9가길 12 (필운동,1층)",
+        "jibunAddress": "서울특별시 종로구 필운동 118 1층",
+        "phone": "02-523-4619",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.57684482133863,
+          "lng": 126.96886198824146
+        },
+        "licenseDate": "2009-10-14",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '녹식당' + '종로구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1064,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1065,
+          "fileId": "AgACAgUAAxUHayjc5y3IHZuqXOZsDkbpX7keeCEAAhsVaxtbdkhV_6KzHb_0DowBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230714_295/1689298577919yweKX_JPEG/%BC%AD%C3%CC%B8%C0%C1%FD_%2814%29.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1066,
+          "fileId": "AgACAgUAAxUHayjc6BlgAeytMpYHO_F4in3CODYAAhwVaxtbdkhVitjELhIAAXbMAQADAgADeQADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20240506_282/17149674640233ye7y_JPEG/%B5%B5%C3%EB%C7%CF%B3%EC_%BC%AD%C3%CC_%283%29.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1067,
+          "fileId": "AgACAgUAAxUHayjc6FiuRFqtp_nwQ21e9JBHB68AAh4VaxtbdkhVpYNKGBp8vgQBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240506_286/1714967464045eaaVK_JPEG/%B5%B5%C3%EB%C7%CF%B3%EC_%BC%AD%C3%CC_%288%29.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1068,
+          "fileId": "AgACAgUAAxUHayjc6BXalTfpZYF0pUj1gO25ZPUAAh0VaxtbdkhVFhr0bqExvQkBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240506_9/1714967464071NAdVN_JPEG/%B5%B5%C3%EB%C7%CF%B3%EC_%BC%AD%C3%CC_%289%29.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701b",
+  "status": "pending",
+  "publishAfter": "2026-12-21T08:01:44.984Z",
+  "preparedAt": "2026-12-21T08:01:44.984Z"
+}
