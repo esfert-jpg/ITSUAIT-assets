@@ -124,7 +124,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1701b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-21T08:01:44.984Z",
-  "preparedAt": "2026-12-21T08:01:44.984Z"
+  "preparedAt": "2026-12-21T08:01:44.984Z",
+  "publishedAt": "2026-12-21T08:02:30.610Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701b-1",
+        "name": "도취 하녹식당",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_971.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-21/naver/1701b-1.html",
+        "naverTitle": "생방송 투데이 대식가 서울 종로 필운동 한식 코스요리 맛집 도취 하녹식당 위치",
+        "dish": "한식 코스요리",
+        "card": "tvmatjip/2026-12-21/photos/1701b-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
