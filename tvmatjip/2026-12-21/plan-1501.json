@@ -118,7 +118,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1501",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-21T06:02:03.337Z",
-  "preparedAt": "2026-12-21T06:02:03.337Z"
+  "preparedAt": "2026-12-21T06:02:03.337Z",
+  "publishedAt": "2026-12-21T06:03:11.674Z",
+  "result": {
+    "published": [
+      {
+        "id": "1501-1",
+        "name": "오월의곤드레",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-21.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-21/naver/1501-1.html",
+        "naverTitle": "생생정보 12월 21일 결정적 한 수 경기 의왕 청계동 곤드레나물밥 정식 오월밥상 직화 주꾸미볶음 맛집 오월의곤드레 위치",
+        "dish": "곤드레나물밥 정식",
+        "card": "tvmatjip/2026-12-21/photos/1501-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
