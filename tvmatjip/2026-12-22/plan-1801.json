@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-22",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=572974",
+    "airDate": "2026-12-22",
+    "episode": null
+  },
+  "programs": [
+    "생생정보",
+    "6시 내고향",
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572974",
+      "program": "생생정보",
+      "title": "'생생정보' 어메이징 코리안, 북유럽 핀란드에서 빛나는 한국인의 기술",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572973",
+      "program": "생생정보",
+      "title": "'생생정보' 떠나요 이야기로, 동지 풍습과 함께하는 경주 여행",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572972",
+      "program": "생생정보",
+      "title": "'생생정보' 스타밥집, 듀록 목살과 트러플 명란 솥밥의 만남",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572971",
+      "program": "생생정보",
+      "title": "'생생정보' 생생현장, 낭만 가득한 단양 겨울 나들이",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572968",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경북 영주 가볼 만한 곳, 희방사·국립산림치유원·태평초·선비세상",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572967",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강진 권대중 농민의 콜라비, 겨울철 이색 농산물 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572966",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경남 남해 가볼 만한 곳, 카페부터 유람선까지",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572965",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경북 경주 시금치, 겨울철 달콤한 제철 채소 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307076",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 동묘 골목 나들이, 창신동의 개성 넘치는 가볼 만한 곳",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307067",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 오늘의 맛집과 여행 명소, 남해·영주",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 10,
+  "targets": 5,
+  "skipped": [
+    "교촌가람",
+    "월화고기 보라매점",
+    "단양흑마늘닭강정",
+    "다온농장",
+    "브니엘 카페",
+    "남해대교유람선해상랜드",
+    "태평성대"
+  ],
+  "stores": [
+    {
+      "id": "1801-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-22",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충북 단양군",
+        "place": "비원쏘가리매운탕 회 소노문 본점",
+        "description": "이날 방송에서는 단양의 자연경관을 감상할 수 있는 만천하스카이워크를 찾아 겨울 여행의 매력을 살펴본다. 높은 곳에서 내려다보는 단양의 풍경을 중심으로 일상에서 벗어나 즐기는 겨울 나들이를 선보일 예정이다. 지역 먹거리 탐방도 이어진다. 단양읍에 위치한 '비원쏘가리매운탕 회 소노문 본점'을 찾아 쏘가리매운탕을 소개한다. 민물고기인 쏘가리를 활용한 매운탕은 따뜻하고 얼큰한 국물을 즐길 수 있는 음식으로, 추운 겨울철에 어울리는 먹거리다. 또 다른 먹거리로는 흑마늘닭강정이 등장한다. 방송에서는 '단양흑마늘닭강정'을 찾아 흑마늘을 활용한 닭강정의 매력을 조명한다. 지역의 특색을 담은 먹거리를 통해 단양 여행의 즐거움을 더할 예정이다. 겨울철 자연경관부터 따뜻한 매운탕, 간식으로 즐기기 좋은 닭강정까지 다채로운 여행 소재를 한데 모아 단양의 매력을 전한다. 낭만 가득한 겨울 단양 나들이를 담은 KBS2 '2TV 생생정보' 2671회는 22일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572971",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "비원쏘가리",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "충청북도 단양군 단양읍 삼봉로 179",
+        "jibunAddress": "충청북도 단양군 단양읍 상진리 1013",
+        "phone": "043-421-6000",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.97591393554179,
+          "lng": 128.36238936111485
+        },
+        "licenseDate": "2006-02-06",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류('비원쏘가리매운탕 회 소노문 본점' 검색 결과 없음 / '비원쏘가리매운탕 회 소노문' 검색 결과 없음 / '비원쏘가리매운탕 회' 검색 결과 없음) / 인허가 '비원쏘가' + '단양군' / 입력 상호의 일부만 상호로 씀 ('비원쏘가리')",
+        "requests": 3,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1092,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1093,
+          "fileId": "AgACAgUAAxUHayo8qO2JcgQqYq0f4vaEnlqRRUUAAq0Xaxv1vlFVL2K1DchGZwgBAAMCAAN4AAM9BA",
+          "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/be/7b/47/restaurant.jpg?w=600&h=600&s=1"
+        },
+        {
+          "no": 2,
+          "messageId": 1094,
+          "fileId": "AgACAgUAAxUHayo8qChqWyMlXBWSnR5rKFemNnMAAq8Xaxv1vlFVHZepVp3X7iEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20231003_132/1696331100612dwRz9_JPEG/DSCF1822.JPG"
+        },
+        {
+          "no": 3,
+          "messageId": 1095,
+          "fileId": "AgACAgUAAxUHayo8qDgJ_UU-uL2mQIjQtV9JmE4AArAXaxv1vlFVgidVN8lU898BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240912_273/1726072514122h9GH1_JPEG/KakaoTalk_20240912_012856679_05.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1096,
+          "fileId": "AgACAgUAAxUHayo8qNONGDlynJNbED6b2k7Wx6QAAq4Xaxv1vlFV73chCiLkBYoBAAMCAAN5AAM9BA",
+          "source": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=8d42ede2-7fc8-4f9f-800e-3a7805cc4517"
+        }
+      ],
+      "photoAuto": 3
+    },
+    {
+      "id": "1801-2",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-22",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경북 영주시",
+        "place": "태평성대",
+        "description": "희방사와 국립산림치유원, 향토 음식인 태평초, 선비세상까지 영주의 다채로운 매력을 전할 예정이다. 경북 영주시 풍기읍에서는 소백산 자락에 자리한 희방사를 소개한다. 희방사는 산림과 계곡이 어우러진 자연환경 속에 위치한 사찰이다. 인근에는 희방폭포가 자리하고 있어 소백산의 자연경관과 사찰의 고즈넉한 분위기를 함께 느낄 수 있다. 영주시 봉현면에서는 국립산림치유원을 소개한다. 국립산림치유원은 숲이 지닌 다양한 환경 요소를 활용해 심신의 휴식과 건강 증진을 돕는 산림복지시설이다. 자연 속에서 휴식을 취하며 산림 치유를 경험할 수 있는 공간으로 조성됐다. 영주시 순흥면에서는 지역 향토 음식인 태평초와 관련해 '태평성대'를 소개한다. 태평초는 메밀묵과 돼지고기, 김치 등을 넣고 끓여 먹는 경북 지역의 전통 음식이다. 메밀묵의 부드러운 식감과 돼지고기의 고소한 풍미, 김치의 칼칼한 맛이 어우러지는 것이 특징이다. 따뜻한 국물과 함께 즐길 수 있는 태평초는 추운 겨울철에 잘 어울리는 음식으로, 지역의 소박한 식문화를 엿볼 수 있는 향토 먹거리이다. 순흥면에 자리한 선비세상도 소개한다. 선비세상은 한국의 전통문화와 선비 정신을 주제로 조성된 문화 체험 공간이다. 한옥과 한복, 한식, 한글, 한지, 한음악 등 한국의 전통문화를 다양한 방식으로 접할 수 있다. 경북 영주의 희방사와 국립산림치유원, 향토 음식 태평초, 선비세상에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572968",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "태평성대",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경상북도 영주시 순흥면 회헌로 913",
+        "jibunAddress": "경상북도 영주시 순흥면 지동리 538-1",
+        "phone": "054-631-8432",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.9014072556123,
+          "lng": 128.57913382139327
+        },
+        "licenseDate": "2005-05-04",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '태평성대' + '영주시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1097,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1098,
+          "fileId": "AgACAgUAAxUHayo8tPLBazQNWchlWaFTKvXbjCoAArQXaxv1vlFVWU2VOxvbGmMBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEwMzBfMjg4/MDAxNzkzMzMzNjE2NzA3.kgg2G64Sn4mdkbgT1y3r8ZaLJhA3JzASKVexB7lJ3wYg.QbWddJuInvICb6r01bDf8lSGqe7VvMkYErZnJI1Vvc0g.JPEG/POST_IMAGE_ENC_20261030_130944_510.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1099,
+          "fileId": "AgACAgUAAxUHayo8s_j8e86Vb1nFXCTYQ88QDmgAArEXaxv1vlFVQ1posTQnmxABAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260115_267/1768484801663yOLSl_JPEG/Screenshot_20251227_133634_Gallery.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1100,
+          "fileId": "AgACAgUAAxUHayo8sz3iIdMpMbN1Q7ofcV3GFKcAArMXaxv1vlFVSXDkI4TzkRABAAMCAAN4AAM9BA",
+          "source": "https://i.pinimg.com/736x/9d/39/8b/9d398bc0bf20fb66bc25cc2248e8bc42.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1101,
+          "fileId": "AgACAgUAAxUHayo8s3EVjBJzhXzD4KQ-i8EdzGwAArIXaxv1vlFVONVqLrxXexgBAAMCAANtAAM9BA",
+          "source": "https://image.msscdn.net/thumbnails/images/goods_img/20261119/7850193/7850193_17950578363696_big.jpg?w=780"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "브니엘 카페",
+      "region": "경남 남해군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '엘카페' + '남해군' / 0건"
+    },
+    {
+      "place": "남해대교유람선해상랜드",
+      "region": "경남 남해군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '상랜드' + '남해군' / 0건"
+    },
+    {
+      "place": "다온농장",
+      "region": "경북 경주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '온농장' + '경주시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1801",
+  "status": "pending",
+  "publishAfter": "2026-12-22T09:02:44.650Z",
+  "preparedAt": "2026-12-22T09:02:44.650Z"
+}
