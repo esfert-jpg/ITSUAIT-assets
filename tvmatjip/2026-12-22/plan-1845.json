@@ -191,7 +191,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1845",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-22T09:46:56.246Z",
-  "preparedAt": "2026-12-22T09:46:56.246Z"
+  "preparedAt": "2026-12-22T09:46:56.246Z",
+  "publishedAt": "2026-12-22T09:49:47.284Z",
+  "result": {
+    "published": [
+      {
+        "id": "1845-1",
+        "name": "경주계림밀면",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-22_01715098908.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-22/naver/1845-1.html",
+        "naverTitle": "생생정보 12월 22일 떠나요 이야기로 경북 경주 황성동 팥죽 맛집 경주계림밀면 위치",
+        "dish": "팥죽",
+        "card": "tvmatjip/2026-12-22/photos/1845-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1845-2",
+        "name": "경주십원빵 첨성대",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-22_0389053195.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-22/naver/1845-2.html",
+        "naverTitle": "생생정보 12월 22일 떠나요 이야기로 경북 경주 인왕동 맛집 경주십원빵 첨성대 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-22/photos/1845-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
