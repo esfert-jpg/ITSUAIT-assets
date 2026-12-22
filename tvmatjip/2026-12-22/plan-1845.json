@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-22",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307007",
+    "airDate": "2026-12-22",
+    "episode": 2671
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307007",
+      "program": "생생정보",
+      "title": "'생생정보' 단양 만천하스카이워크·경주 교촌한옥마을 겨울 가볼 만한 곳",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307004",
+      "program": "생생정보",
+      "title": "'생생정보' 마츠다 단골 밥집, 보라매 듀록 목살·트러플 명란 솥밥 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 6,
+  "skipped": [
+    "비원쏘가리매운탕 회 소노문 본점",
+    "단양흑마늘닭강정",
+    "교촌가람",
+    "월화고기 보라매점"
+  ],
+  "stores": [
+    {
+      "id": "1845-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-22",
+        "episode": 2671,
+        "corner": "떠나요~ 이야기로(路)",
+        "episodeTitle": "동지에 왜 팥죽을 먹을까?",
+        "region": "경북 경주시",
+        "place": "경주계림",
+        "description": "[떠나요~ 이야기로(路)] 동지에 왜 팥죽을 먹을까? 경상북도 경주시를 찾아 동지와 팥죽에 얽힌 전통 풍습을 살펴본다. 경주의 역사문화 명소를 둘러보며 우리 조상들의 생활문화와 동지의 의미를 조명할 예정이다. 신라의 역사와 문화를 간직한 '동궁과 월지'를 비롯해 전통 한옥의 운치를 느낄 수 있는 '경주 교촌한옥마을'을 방문한다. 교촌한옥마을에 위치한 '교촌가람'도 이번 여행의 취재 장소에 포함된다. 이어 경주시 산내면에 위치한 '보광사'를 찾아 동지 팥죽과 관련된 이야기를 살펴본다. 경주의 역사적 명소인 '경주계림'과 '첨성대'도 소개하며 전통문화와 역사 이야기가 어우러진 여행을 선보인다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307007",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "경주계림밀면",
+        "url": null,
+        "address": null,
+        "category": "냉면집",
+        "roadAddress": "경상북도 경주시 용담로54번길 17-19, 1층 (황성동)",
+        "jibunAddress": "경상북도 경주시 황성동 472-4",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 35.86486851150238,
+          "lng": 129.2149148755551
+        },
+        "licenseDate": "2024-03-06",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '경주계림' + '경주시' / 입력 상호로 시작 ('경주계림밀면')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1103,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1104,
+          "fileId": "AgACAgUAAxUHaypHCBHTMEhEgV6c-CzdReDkEuEAAiIYaxv1vlFVQgky4I3Jt00BAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250417_185/1744871031111SE8Qu_PNG/1744870911102.png"
+        },
+        {
+          "no": 2,
+          "messageId": 1105,
+          "fileId": "AgACAgUAAxUHaypHCKR9Xwd_uOXgph9DuSEyRlsAAiQYaxv1vlFVmyVIukmkMRABAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240313_71/1710328466712akWGO_PNG/002.png"
+        },
+        {
+          "no": 3,
+          "messageId": 1106,
+          "fileId": "AgACAgUAAxUHaypHCGxfGTXvDGK_UVypGcSEFEUAAiMYaxv1vlFVxKdZAu_pXngBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250417_227/17448689809326goXA_PNG/1744866492024.png"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1845-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-22",
+        "episode": 2671,
+        "corner": "떠나요~ 이야기로(路)",
+        "episodeTitle": "동지에 왜 팥죽을 먹을까?",
+        "region": "경북 경주시",
+        "place": "첨성대",
+        "description": "[떠나요~ 이야기로(路)] 동지에 왜 팥죽을 먹을까? 경상북도 경주시를 찾아 동지와 팥죽에 얽힌 전통 풍습을 살펴본다. 경주의 역사문화 명소를 둘러보며 우리 조상들의 생활문화와 동지의 의미를 조명할 예정이다. 신라의 역사와 문화를 간직한 '동궁과 월지'를 비롯해 전통 한옥의 운치를 느낄 수 있는 '경주 교촌한옥마을'을 방문한다. 교촌한옥마을에 위치한 '교촌가람'도 이번 여행의 취재 장소에 포함된다. 이어 경주시 산내면에 위치한 '보광사'를 찾아 동지 팥죽과 관련된 이야기를 살펴본다. 경주의 역사적 명소인 '경주계림'과 '첨성대'도 소개하며 전통문화와 역사 이야기가 어우러진 여행을 선보인다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307007",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "경주십원빵 첨성대",
+        "url": null,
+        "address": null,
+        "category": "기타",
+        "roadAddress": "경상북도 경주시 첨성로 161 (인왕동)",
+        "jibunAddress": "경상북도 경주시 인왕동 815-1",
+        "phone": "054-771-5888",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 35.83586778632681,
+          "lng": 129.2185748115889
+        },
+        "licenseDate": "2015-11-06",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '첨성대' + '경주시' / 입력 상호를 포함 ('경주십원빵 첨성대')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1107,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1108,
+          "fileId": "AgACAgUAAxkDAAIEVGsqRw-X-UiYTSNO9YDsaBtLK5kYAAIlGGsb9b5RVTMQiGmc9VEsAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20220325_178/1648204748143d9e7E_JPEG/BFD775BA-2084-4F2C-9D6F-9DDF79BA1E71.jpeg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "만천하스카이워크",
+      "region": "충북 단양군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '이워크' + '단양군' / 0건"
+    },
+    {
+      "place": "동궁과 월지",
+      "region": "경북 경주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '과월지' + '경주시' / 0건"
+    },
+    {
+      "place": "경주 교촌한옥마을",
+      "region": "경북 경주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '옥마을' + '경주시' / 0건"
+    },
+    {
+      "place": "보광사",
+      "region": "경북 경주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '보광사' + '경주시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "pending",
+  "publishAfter": "2026-12-22T09:46:56.246Z",
+  "preparedAt": "2026-12-22T09:46:56.246Z"
+}
