@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-22",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1185477",
+    "airDate": "2026-12-22",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1185477",
+      "program": "생방송 투데이",
+      "title": "창신동 맛집…22일 '생방송 투데이' 족발 등 개성 넘치는 이색 가게",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 7,
+  "skipped": [
+    "존앤마크동묘"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "고사리 링귀니",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '링귀니' + '종로구' / 0건"
+    },
+    {
+      "place": "토마토 스지떡찜",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '지떡찜' + '종로구' / 0건"
+    },
+    {
+      "place": "앞다리 냉 제육",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '냉제육' + '종로구' / 0건"
+    },
+    {
+      "place": "소보로 부추전",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '부추전' + '종로구' / 0건"
+    },
+    {
+      "place": "전 플래터",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '플래터' + '종로구' / 0건"
+    },
+    {
+      "place": "감자칩 전",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '자칩전' + '종로구' / 0건"
+    },
+    {
+      "place": "팻레그 동묘",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '그동묘' + '종로구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1731",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-22T08:31:54.195Z"
+}
