@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-22",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224526717681",
+      "program": "생생정보",
+      "title": "2tv 생생정보 ㅣ[오늘 또 방문: 스타밥집] 관악구 고기 맛집 월화고기 보라매점 듀록 목살 후기",
+      "place": "월화고기 보라매점",
+      "region": "서울 관악구",
+      "dishes": [
+        "듀록 목살"
+      ],
+      "corner": "오늘 또 방문: 스타밥집",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224526717681",
+      "postedAt": "2026-12-22T07:49:20.000Z",
+      "dishVotes": {
+        "듀록 목살": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224526728534",
+      "program": "생생정보",
+      "title": "2tv 생생정보 ㅣ경주 한옥마을 전통 디저트 교촌가람 인절미아이스크림 후기",
+      "place": "교촌가람",
+      "region": "경북 경주시",
+      "dishes": [
+        "인절미아이스크림"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224526728534",
+      "postedAt": "2026-12-22T07:57:08.000Z",
+      "dishVotes": {
+        "인절미아이스크림": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-22",
+        "episode": null,
+        "corner": "오늘 또 방문: 스타밥집",
+        "episodeTitle": null,
+        "region": "서울 관악구",
+        "place": "월화고기 보라매점",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224526717681",
+          "title": "2tv 생생정보 ㅣ[오늘 또 방문: 스타밥집] 관악구 고기 맛집 월화고기 보라매점 듀록 목살 후기",
+          "postedAt": "2026-12-22T07:49:20.000Z"
+        },
+        "dishHints": [
+          "듀록 목살"
+        ],
+        "dishVotes": {
+          "듀록 목살": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "월화고기",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 관악구 보라매로3길 16 (봉천동)",
+        "jibunAddress": "서울특별시 관악구 봉천동 732-3",
+        "phone": "02-873-3319",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.49158669065252,
+          "lng": 126.9262151047224
+        },
+        "licenseDate": "2002-08-06",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '월화고기' + '관악구' / 입력 상호의 일부만 상호로 씀 ('월화고기')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1086,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1087,
+          "fileId": "AgACAgUAAxUHayoubMURpPnq9eS1wzyOm4J-hLMAAl8Xaxv1vlFVTCLXYKzgx6gBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1494914763147169.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1088,
+          "fileId": "AgACAgUAAxUHayoubEqMPsgTbcbCVSbML_Z8hhMAAl4Xaxv1vlFVMU94zw1EgoMBAAMCAAN5AAM9BA",
+          "source": "https://www.bluer.co.kr/images/es_2dd2716559754f54bad033cdb1ffb938.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1089,
+          "fileId": "AgACAgUAAxUHayoubeprjob4NlM0U6WLhkCmg88AAmAXaxv1vlFVfUjF8i9RCVEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20170103_127/1483428257673WRfrL_JPEG/186053565434440_11.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 1090,
+          "fileId": "AgACAgUAAxUHayoubb0SJHXXeCTHZEuvDdBfSUwAAmEXaxv1vlFV4WXSyRUMriQBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20191226_223/1577347939633eyYHg_JPEG/k3vE17YgMLEUNhfMmdMfRLOa.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "교촌가람",
+      "region": "경북 경주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '촌가람' + '경주시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701b",
+  "status": "pending",
+  "publishAfter": "2026-12-22T08:01:50.613Z",
+  "preparedAt": "2026-12-22T08:01:50.613Z"
+}
