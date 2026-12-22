@@ -233,7 +233,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1646b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-22T07:46:51.687Z",
-  "preparedAt": "2026-12-22T07:46:51.687Z"
+  "preparedAt": "2026-12-22T07:46:51.687Z",
+  "publishedAt": "2026-12-22T07:47:44.081Z",
+  "result": {
+    "published": [
+      {
+        "id": "1646b-1",
+        "name": "존앤마크",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_22.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-22/naver/1646b-1.html",
+        "naverTitle": "생방송 투데이 UDT 서울 종로 창신동 모듬전 부추전 감자칩전 맛집 존앤마크 위치",
+        "dish": "모듬전",
+        "card": "tvmatjip/2026-12-22/photos/1646b-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1646b-2",
+        "name": "단양흑마늘닭강정",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_637.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-22/naver/1646b-2.html",
+        "naverTitle": "생생정보 충북 단양 닭강정 맛집 단양흑마늘닭강정 위치",
+        "dish": "닭강정",
+        "card": "tvmatjip/2026-12-22/photos/1646b-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
