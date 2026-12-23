@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-23",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224527903410",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 대구 서구 돼지고기 쌈밥 정식 맛집 대구 서구 쌈뜰식당",
+      "place": "쌈뜰식당",
+      "region": "대구 서구",
+      "dishes": [
+        "돼지고기 쌈밥 정식"
+      ],
+      "corner": "쌍두맛차",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224527903410",
+      "postedAt": "2026-12-23T05:06:43.000Z",
+      "dishVotes": {
+        "돼지고기 쌈밥 정식": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "쌈뜰식당",
+      "region": "대구 서구",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-23",
+        "episode": null,
+        "corner": "쌍두맛차",
+        "episodeTitle": null,
+        "region": "대구 서구",
+        "place": "쌈뜰식당",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224527903410",
+          "title": "[2TV 생생정보] 대구 서구 돼지고기 쌈밥 정식 맛집 대구 서구 쌈뜰식당",
+          "postedAt": "2026-12-23T05:06:43.000Z"
+        },
+        "dishHints": [
+          "돼지고기 쌈밥 정식"
+        ],
+        "dishVotes": {
+          "돼지고기 쌈밥 정식": 1
+        },
+        "people": []
+      },
+      "tries": 1
+    }
+  ],
+  "blocked": null,
+  "batch": "1416b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-23T05:16:37.446Z"
+}
