@@ -172,7 +172,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1715",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-23T08:16:33.122Z",
-  "preparedAt": "2026-12-23T08:16:33.122Z"
+  "preparedAt": "2026-12-23T08:16:33.122Z",
+  "publishedAt": "2026-12-23T08:17:51.666Z",
+  "result": {
+    "published": [
+      {
+        "id": "1715-1",
+        "name": "존앤마크",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_22.html",
+        "skipped": true,
+        "naverUrl": null,
+        "naverTitle": null,
+        "dish": null,
+        "card": "tvmatjip/2026-12-22/photos/1715-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1715-2",
+        "name": "팻레그 동묘",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-22_0680619626.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-22/naver/1715-2.html",
+        "naverTitle": "생방송 투데이 12월 22일 UDT 서울 종로 창신동 맛집 팻레그 동묘 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-22/photos/1715-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
