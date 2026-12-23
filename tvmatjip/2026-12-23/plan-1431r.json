@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-23",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1431r-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-23",
+        "episode": null,
+        "corner": "쌍두맛차",
+        "episodeTitle": null,
+        "region": "대구 서구",
+        "place": "쌈뜰식당",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224527903410",
+          "title": "[2TV 생생정보] 대구 서구 돼지고기 쌈밥 정식 맛집 대구 서구 쌈뜰식당",
+          "postedAt": "2026-12-23T05:06:43.000Z"
+        },
+        "dishHints": [
+          "돼지고기 쌈밥 정식"
+        ],
+        "dishVotes": {
+          "돼지고기 쌈밥 정식": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "쌈뜰식당",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "대구광역시 서구 국채보상로49길 19 (평리동)",
+        "jibunAddress": "대구광역시 서구 평리동 1088-37",
+        "phone": "053-564-3392",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 35.872759851041806,
+          "lng": 128.5572084506964
+        },
+        "licenseDate": "1999-06-23",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '쌈뜰식당' + '서구' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1111,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1112,
+          "fileId": "AgACAgUAAxkDAAIEWGsrXK5d3a4uN9ZbjfyKdOgCInGmAAKZFmsb9b5ZVXss1uxxvTczAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20251227_47/1766806474732ONeK8_JPEG/19775.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1431r",
+  "status": "pending",
+  "publishAfter": "2026-12-23T05:31:27.035Z",
+  "preparedAt": "2026-12-23T05:31:27.035Z"
+}
