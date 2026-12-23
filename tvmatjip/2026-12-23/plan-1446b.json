@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-23",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224527944790",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 강원 정선 한우 숯불구이 맛집 정선 사북 명성한우실비",
+      "place": "명성한우실비",
+      "region": "강원 정선군",
+      "dishes": [
+        "한우",
+        "숯불구이"
+      ],
+      "corner": "해피 벌(고)쓰(고)데이",
+      "people": [
+        "서태훈 님"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224527944790",
+      "postedAt": "2026-12-23T05:35:23.000Z",
+      "dishVotes": {
+        "한우": 1,
+        "숯불구이": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224527952374",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 강원 정선 이색 탄광 역사 및 갱차 체험 명소 정선 사북 M650 박물관",
+      "place": "M650 박물관",
+      "region": "강원 정선군",
+      "dishes": [],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224527952374",
+      "postedAt": "2026-12-23T05:40:51.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1446b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-23",
+        "episode": null,
+        "corner": "해피 벌(고)쓰(고)데이",
+        "episodeTitle": null,
+        "region": "강원 정선군",
+        "place": "명성한우실비",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224527944790",
+          "title": "[2TV 생생정보] 강원 정선 한우 숯불구이 맛집 정선 사북 명성한우실비",
+          "postedAt": "2026-12-23T05:35:23.000Z"
+        },
+        "dishHints": [
+          "한우",
+          "숯불구이"
+        ],
+        "dishVotes": {
+          "한우": 1,
+          "숯불구이": 1
+        },
+        "people": [
+          "서태훈 님"
+        ]
+      },
+      "store": {
+        "name": "명성한우실비한우하이원",
+        "url": null,
+        "address": null,
+        "category": "기타",
+        "roadAddress": "강원특별자치도 정선군 사북읍 사북중앙로 23",
+        "jibunAddress": "강원특별자치도 정선군 사북읍 사북리 377-21 8통2반",
+        "phone": "033-592-7161",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.22705680586044,
+          "lng": 128.81725699739215
+        },
+        "licenseDate": "1983-03-14",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '명성한우실비' + '정선군' / 입력 상호로 시작 ('명성한우실비한우하이원')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1114,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1115,
+          "fileId": "AgACAgUAAxUHaytgOSLE-mtsbyQolCNFiiel5lsAAqIWaxv1vllVYgktgkU85S4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20251204_131/17648458364068S5vO_JPEG/IMG_0716.jpeg"
+        },
+        {
+          "no": 2,
+          "messageId": 1116,
+          "fileId": "AgACAgUAAxUHaytgOj9zQsx_YDpAlDH5yK2B6YEAAqMWaxv1vllVDfKRdy31LlwBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20251204_215/1764845546069jrvM8_JPEG/IMG_0762.jpeg"
+        },
+        {
+          "no": 3,
+          "messageId": 1117,
+          "fileId": "AgACAgUAAxUHaytgOkD4EO3wRkDZ69RNu82Az2YAAqQWaxv1vllV3HFSkcB9psoBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20251204_289/1764845546908R9wA5_JPEG/IMG_0764.jpeg"
+        },
+        {
+          "no": 4,
+          "messageId": 1118,
+          "fileId": "AgACAgUAAxUHaytgOqpYV20__3wS-A1mngENVb0AAqUWaxv1vllVFj7cv4NoG6gBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20251211_283/1765453046430TVa43_JPEG/IMG_0726.jpeg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "M650 박물관",
+      "region": "강원 정선군",
+      "name": "나이로비커피 정선 하이원 M650점",
+      "category": "기타",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 'M650' + '정선군' / 상호 불일치 (찾은 것: '나이로비커피 정선 하이원 M650점')"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1446b",
+  "status": "pending",
+  "publishAfter": "2026-12-23T05:46:35.315Z",
+  "preparedAt": "2026-12-23T05:46:35.315Z"
+}
