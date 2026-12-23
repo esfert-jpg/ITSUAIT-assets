@@ -158,7 +158,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1446b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-23T05:46:35.315Z",
-  "preparedAt": "2026-12-23T05:46:35.315Z"
+  "preparedAt": "2026-12-23T05:46:35.315Z",
+  "publishedAt": "2026-12-23T05:47:17.746Z",
+  "result": {
+    "published": [
+      {
+        "id": "1446b-1",
+        "name": "명성한우실비한우하이원",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_845.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-23/naver/1446b-1.html",
+        "naverTitle": "생생정보 해피 벌쓰데이 서태훈 님 강원 정선 한우 숯불구이 맛집 명성한우실비한우하이원 위치",
+        "dish": "한우",
+        "card": "tvmatjip/2026-12-23/photos/1446b-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
