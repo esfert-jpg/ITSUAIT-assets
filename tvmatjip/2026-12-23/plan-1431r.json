@@ -83,7 +83,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1431r",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-23T05:31:27.035Z",
-  "preparedAt": "2026-12-23T05:31:27.035Z"
+  "preparedAt": "2026-12-23T05:31:27.035Z",
+  "publishedAt": "2026-12-23T05:32:09.256Z",
+  "result": {
+    "published": [
+      {
+        "id": "1431r-1",
+        "name": "쌈뜰식당",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_23.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-23/naver/1431r-1.html",
+        "naverTitle": "생생정보 쌍두맛차 대구 서구 평리동 돼지고기 쌈밥 정식 맛집 쌈뜰식당 위치",
+        "dish": "돼지고기 쌈밥 정식",
+        "card": "tvmatjip/2026-12-23/photos/1431r-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
