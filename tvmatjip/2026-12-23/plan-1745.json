@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-23",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=573217",
+    "airDate": "2026-12-23",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573217",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경남 양산 금실 딸기, 단단한 과육과 풍부한 과즙 눈길",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573216",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경북 청도 가볼 만한 곳, 꿈그린농원·청도읍성·크리스마스 명소",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573199",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 고성 아야진해변 맛집, 동해의 풍미를 만나는 횟집",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573195",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 춘천 가볼 만한 곳, 앵무새와 함께하는 특별한 체험",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 0,
+  "skipped": [
+    "딸기당",
+    "꿈그린농원",
+    "칠성농장식육식당",
+    "청도 프로방스",
+    "동해활어자연산전문점",
+    "앵무새마을"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-23T08:45:54.065Z"
+}
