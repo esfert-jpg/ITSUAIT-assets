@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-23",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307932",
+    "airDate": "2026-12-23",
+    "episode": 2672
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307932",
+      "program": "생생정보",
+      "title": "'생생정보' 서태훈의 정선 가볼 만한 곳",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307930",
+      "program": "생생정보",
+      "title": "'생생정보' 대구 쌈밥 정식·돼지고기 모둠 세트 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 1,
+  "skipped": [
+    "명성한우실비",
+    "M650 박물관",
+    "쌈뜰식당"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "하이원리조트 스키장",
+      "region": "강원특별자치도 정선군",
+      "name": "본가 신촌설렁탕 하이원리조트점",
+      "category": "한식",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '하이원리' + '정선군' / 상호 불일치 (찾은 것: '본가 신촌설렁탕 하이원리조트점')"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-23T09:45:54.197Z"
+}
