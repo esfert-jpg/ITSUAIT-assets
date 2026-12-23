@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-23",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307903",
+    "airDate": "2026-12-23",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307903",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 오늘 방송 맛집, 고성 자연산 횟집·청도 소찌개·양산 금실 딸기",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 6,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1731-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-23",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "강원특별자치도 고성군",
+        "place": "동해활어자연산전문점",
+        "description": "강원특별자치도 춘천시 신북읍에서는 앵무새 체험 공간인 '앵무새마을'을 소개한다. 화려한 깃털과 다양한 울음소리를 지닌 앵무새의 특징을 가까이에서 살펴볼 수 있는 이색 체험 공간이다. 강원특별자치도 고성군 토성면에서는 아야진해변 인근에 자리한 '동해활어자연산전문점'을 소개한다. 자연산 활어를 전문으로 하는 식당으로, 동해안의 해안 풍경과 함께 지역 수산물 먹거리에 관한 이야기를 전한다. 경북 청도군 각북면에서는 '꿈그린농원'을 찾아 열대 과일 수확 체험을 소개한다. 과일의 생육 과정과 특징을 살펴보고 직접 수확하는 즐거움을 경험할 수 있는 농촌 체험이다. 청도읍에서는 소찌개 맛집인 '칠성농장식육식당'을 소개한다. 소찌개는 소고기를 주재료로 끓이는 국물 요리로, 고기의 풍미와 국물의 감칠맛을 함께 즐길 수 있어 추운 겨울철에 잘 어울리는 음식이다. 화양읍에서는 지역의 역사적 흔적을 간직한 청도읍성과 크리스마스 분위기를 느낄 수 있는 '청도 프로방스'를 소개한다. 청도 프로방스의 산타마을과 빛테마파크는 다양한 조명 장식과 이국적인 풍경이 어우러진 겨울철 관광 명소이다. 경남 양산시에서는 금실 딸기와 관련해 '딸기당'을 소개한다. 금실 딸기는 매향과 설향을 교배해 개발한 국내 품종으로, 높은 당도와 비교적 단단한 과육, 은은한 복숭아 향이 특징이다. 춘천 앵무새 체험부터 고성 자연산 활어 전문점, 청도 소찌개와 산타마을, 양산 금실 딸기까지 각 지역의 먹거리와 여행 명소에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307903",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "동해활어자연산전문점",
+        "url": null,
+        "address": null,
+        "category": "횟집",
+        "roadAddress": "강원특별자치도 고성군 토성면 아야진해변길 80",
+        "jibunAddress": "강원특별자치도 고성군 토성면 아야진리 49-4 4통2반",
+        "phone": "033-632-5935",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 38.27216874212872,
+          "lng": 128.55599442641284
+        },
+        "licenseDate": "1997-03-21",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '동해활어자연산전문점' + '고성군' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1130,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1131,
+          "fileId": "AgACAgUAAxUHayuHAzmwbW87ApbUaLiGYjiZvkcAAo4Xaxv1vllVYPdhjLe8vbcBAAMCAAN4AAM9BA",
+          "source": "https://i.pinimg.com/originals/d5/95/05/d59505f0f3756aacf0c255746de58850.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1132,
+          "fileId": "AgACAgUAAxUHayuHAp86JsNUFXCZ2U5RnpJk3fkAAowXaxv1vllVznrajCjQKgYBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260218051814135_photo_bd424c7a0149.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 1133,
+          "fileId": "AgACAgUAAxUHayuHA3xMZsGpxvO7VBCqGeC53l0AAo0Xaxv1vllVj1tZaY2Pb98BAAMCAAN4AAM9BA",
+          "source": "https://i.pinimg.com/originals/0d/fa/5a/0dfa5aee483a29949ebbf232fa7faac4.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1134,
+          "fileId": "AgACAgUAAxUHayuHA7HVYc7ZES_84-s6suaw0MsAAo8Xaxv1vllVgFqqU02qWBABAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260410_32/1775809990365akJkq_JPEG/%B5%BF%C7%D8%C8%B0%BE%EE.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [
+    {
+      "place": "앵무새마을",
+      "region": "강원특별자치도 춘천시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '새마을' + '춘천시' / 0건"
+    },
+    {
+      "place": "꿈그린농원",
+      "region": "경북 청도군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '린농원' + '청도군' / 0건"
+    },
+    {
+      "place": "칠성농장식육식당",
+      "region": "경북 청도군",
+      "name": "칠성농장직영식육식당",
+      "category": "식육(숯불구이)",
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '칠성농장' + '청도군' / 상호 불일치 (찾은 것: '칠성농장직영식육식당')"
+    },
+    {
+      "place": "청도 프로방스",
+      "region": "경북 청도군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '로방스' + '청도군' / 0건"
+    },
+    {
+      "place": "딸기당",
+      "region": "경남 양산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '딸기당' + '양산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1731",
+  "status": "pending",
+  "publishAfter": "2026-12-23T08:32:04.259Z",
+  "preparedAt": "2026-12-23T08:32:04.259Z"
+}
