@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-23",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=573231",
+    "airDate": "2026-12-23",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573231",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 삼촌 어디가요, 겨울 제주에서 만난 당근 부부",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573230",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' 이유 있는 맛플리, 담백하고 고소한 두부 요리의 매력",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573229",
+      "program": "생생정보",
+      "title": "'생생정보' 나나랜드, 아내를 위해 마련한 산골 황토집",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573228",
+      "program": "생생정보",
+      "title": "'생생정보' 골든타임 히어로, 바다에서 소중한 생명을 구한 영웅",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573226",
+      "program": "생생정보",
+      "title": "'생생정보' 해피 벌고쓰고데이, 정선 한우 맛집·M650 박물관 탐방",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573225",
+      "program": "생생정보",
+      "title": "'생생정보' 대구 쌈밥 정식 맛집, 돼지고기 모둠 세트까지 푸짐한 한 상",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307950",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 분당 두부 한 상 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 8,
+  "targets": 4,
+  "skipped": [
+    "명성한우실비",
+    "M650 박물관",
+    "쌈뜰식당",
+    "두향",
+    "제주아재마켓"
+  ],
+  "stores": [
+    {
+      "id": "1815-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-23",
+        "episode": null,
+        "corner": "이유 있는 맛플리",
+        "episodeTitle": null,
+        "region": "경기도 성남시",
+        "place": "두향",
+        "description": "이날 방송에서는 경기도 성남시 분당구에 위치한 '두향'을 찾아 두부를 활용한 한 상 차림의 매력을 살펴본다. 두부는 콩을 원료로 만들어 담백하고 고소한 풍미를 느낄 수 있는 대표적인 식재료다. 부드러운 식감이 특징이며 국물 요리부터 다양한 한식 메뉴까지 폭넓게 활용된다. 특히 따뜻하게 즐기는 두부 요리는 추운 겨울철 몸을 녹여주는 식사 메뉴로 제격이다. 자극적이지 않은 담백한 맛을 중심으로 다양한 연령층이 함께 즐길 수 있다는 점도 매력이다. 연말을 맞아 가족이나 친구, 직장 동료들과 함께하는 식사 자리가 늘어나는 가운데 이번 방송에서는 두부를 중심으로 차려낸 따뜻한 밥상을 소개한다. 화려한 음식과는 또 다른 소박한 매력을 지닌 두부 요리를 통해 정겨운 한식 밥상의 가치와 겨울철 먹거리의 즐거움을 조명할 예정이다. 연말 모임에 어울리는 따끈한 두부 한 상은 23일 저녁 SBS '생방송 투데이'에서 공개된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=573230",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "두향",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 성남시 분당구 불곡남로 5 (정자동,2층)",
+        "jibunAddress": "경기도 성남시 분당구 정자동 225 2층",
+        "phone": "031-718-3344",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.358926783954104,
+          "lng": 127.12297861147721
+        },
+        "licenseDate": "2004-05-10",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '두향' + '성남시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1136,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1137,
+          "fileId": "AgACAgUAAxUHayuRgX3VnRfpGtmhlFtFW1Ry6lQAAqoXaxv1vllVWNhsVpN2miABAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEwMjJfMTkw/MDAxNzkyNTk5NDU4MTQw.W7Qq9c3u-IOldnDomRMGCmGRqHAh8tmY-dneGo_ZJbsg.ukInrHnYmO2mneV3yH6tGq-shAVx2NFvFaJ09gA_DJ4g.JPEG/PostEncodingTask.3E2DE51A-8F4D-4096-8395-C881932E9C9F.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1138,
+          "fileId": "AgACAgUAAxUHayuRgSrSL3uaAAHKkZ3E2hYTmAaDAAKpF2sb9b5ZVSeQF--ljRFdAQADAgADbQADPQQ",
+          "source": "https://img.siksinhot.com/place/1465398103833448.png"
+        },
+        {
+          "no": 3,
+          "messageId": 1139,
+          "fileId": "AgACAgUAAxUHayuRglpksGFCmnuS8dUHHseyISYAAqsXaxv1vllVhV7-0mjq4KYBAAMCAAN5AAM9BA",
+          "source": "https://dq-files.gcdn.ntruss.com/contract/01a042b3-5aa9-703c-a406-059ebe38971d.png"
+        },
+        {
+          "no": 4,
+          "messageId": 1140,
+          "fileId": "AgACAgUAAxUHayuRgndiaINqLH6vQlHmcZGsrFYAAqwXaxv1vllVcSJfaqkZqMUBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNTEyMDJfMTMz/MDAxNzY0NjQyNzI2OTQ3.2Tf6JuGkZoey8PYAdadkdiWuP5vleGh_fX1wsZezFoYg.1U4R0HjkWyEZuddRNMluH5ItF0FsI1WsQ-fHNLT9STAg.JPEG/POST_IMAGE_ENCODING_20251202_113202_355.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "제주아재마켓",
+      "region": "제주특별자치도 제주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '재마켓' + '제주시' / 0건"
+    },
+    {
+      "place": "해피 벌(고)쓰(고)데이",
+      "region": "강원특별자치도 정선군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '쓰데이' + '정선군' / 0건"
+    },
+    {
+      "place": "쌍두맛차",
+      "region": "대구광역시 서구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '두맛차' + '서구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1815",
+  "status": "pending",
+  "publishAfter": "2026-12-23T09:16:50.931Z",
+  "preparedAt": "2026-12-23T09:16:50.931Z"
+}
