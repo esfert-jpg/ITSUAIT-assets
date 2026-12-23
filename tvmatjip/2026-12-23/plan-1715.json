@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-22",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=572975",
+    "airDate": "2026-12-22",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572975",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' UDT, 개성 넘치는 서울 창신동 골목 탐방",
+      "corners": 1
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1185837",
+      "program": "생방송 투데이",
+      "title": "두부 한 상 한정식…23일 '생방송 투데이' 경기 성남 맛집 어디?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 2,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1715-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-22",
+        "episode": null,
+        "corner": "UDT",
+        "episodeTitle": null,
+        "region": "서울 종로구",
+        "place": "존앤마크동묘",
+        "description": "이날 방송에서는 창신동과 동묘 일대를 배경으로 저마다의 개성을 지닌 두 곳을 찾아 골목 상권의 다채로운 매력을 살펴본다. 첫 번째로 소개되는 곳은 '존앤마크동묘'다. 창신동 일대에 자리한 이곳을 찾아 지역 특유의 분위기와 어우러진 공간의 매력을 조명할 예정이다. 이어 또 다른 취재 장소인 '팻레그'를 소개한다. 존앤마크동묘와 인접한 곳에 위치한 팻레그를 통해 창신동에서 만날 수 있는 색다른 공간을 살펴본다. 창신동은 오래된 골목과 전통적인 상권, 개성 있는 공간이 공존하는 지역이다. 동묘 일대의 정겨운 분위기와 새로운 감각이 어우러지며 서울 도심 속 색다른 골목 풍경을 만들어낸다. 이번 방송에서는 익숙한 도심 속에서도 새로운 즐거움을 발견할 수 있는 창신동의 매력을 중심으로 골목 탐방에 나선다. 서로 다른 개성을 지닌 두 곳을 통해 지역 상권의 특색과 새로운 방문 소재를 소개할 예정이다. 개성 넘치는 창신동의 이야기를 담은 SBS '생방송 투데이'는 22일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572975",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "존앤마크",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 종로구 종로44길 92 (창신동)",
+        "jibunAddress": "서울특별시 종로구 창신동 403-4",
+        "phone": "02-0745-7645",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": null,
+        "licenseDate": "1989-11-06",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '존앤마크' + '종로구' / 입력 상호의 일부만 상호로 씀 ('존앤마크')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1120,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1121,
+          "fileId": "AgACAgUAAxUHayuDVX0MEcb-l1G5cj0hFxR8mSQAAoEXaxv1vllVn7EErYiXBboBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240215_139/1707954089697IYuEM_JPEG/6.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1122,
+          "fileId": "AgACAgUAAxUHayuDVaflVHrXUvdZUpDRVjDHKGEAAoIXaxv1vllVJEG9pI-pKj8BAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261024113019559_photo_7903a5fdf5e3.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 1123,
+          "fileId": "AgACAgUAAxUHayuDVQpocmMK8dmkMgGLWpyy5KYAAoQXaxv1vllVM9HwnUwjJBYBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEwMDhfMTgw/MDAxNzkxNDEzMDg0MjE5.phKGzCqd8-R9Vzw70JoACdEK0c9Ntcovwa4nZpJAm9wg.c8K4MfLGlmDOl09A-1D0Zpq4ab0156cD6XZSxXlx_Okg.JPEG/PostEncodingTask.606357A4-B719-42B2-B2B8-DC23EFD4EA84.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1124,
+          "fileId": "AgACAgUAAxUHayuDVY-TF7dGBK2sKIf4PTFtyzQAAoMXaxv1vllV0spAuCHCgsIBAAMCAAN4AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/doncEqXCRHqaLke3ySKXBg/ms.jpg?updated=-62167392000"
+        }
+      ],
+      "photoAuto": 4
+    },
+    {
+      "id": "1715-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-22",
+        "episode": null,
+        "corner": "UDT",
+        "episodeTitle": null,
+        "region": "서울 종로구",
+        "place": "팻레그",
+        "description": "이날 방송에서는 창신동과 동묘 일대를 배경으로 저마다의 개성을 지닌 두 곳을 찾아 골목 상권의 다채로운 매력을 살펴본다. 첫 번째로 소개되는 곳은 '존앤마크동묘'다. 창신동 일대에 자리한 이곳을 찾아 지역 특유의 분위기와 어우러진 공간의 매력을 조명할 예정이다. 이어 또 다른 취재 장소인 '팻레그'를 소개한다. 존앤마크동묘와 인접한 곳에 위치한 팻레그를 통해 창신동에서 만날 수 있는 색다른 공간을 살펴본다. 창신동은 오래된 골목과 전통적인 상권, 개성 있는 공간이 공존하는 지역이다. 동묘 일대의 정겨운 분위기와 새로운 감각이 어우러지며 서울 도심 속 색다른 골목 풍경을 만들어낸다. 이번 방송에서는 익숙한 도심 속에서도 새로운 즐거움을 발견할 수 있는 창신동의 매력을 중심으로 골목 탐방에 나선다. 서로 다른 개성을 지닌 두 곳을 통해 지역 상권의 특색과 새로운 방문 소재를 소개할 예정이다. 개성 넘치는 창신동의 이야기를 담은 SBS '생방송 투데이'는 22일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572975",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "팻레그 동묘",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 종로구 종로44길 90-2 (창신동,지상1층)",
+        "jibunAddress": "서울특별시 종로구 창신동 403-6 지상1층",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.5706617787884,
+          "lng": 127.01520146026628
+        },
+        "licenseDate": "2001-09-17",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '팻레그' + '종로구' / 입력 상호로 시작 ('팻레그 동묘')",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1125,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1126,
+          "fileId": "AgACAgUAAxUHayuDYMBoLwABjjqKcI0eSekG9B3DAAKHF2sb9b5ZVQABsXvnvRN2IQEAAwIAA3cAAz0E",
+          "source": "https://ldb-phinf.pstatic.net/20260819_244/1787136054198VkpWI_JPEG/IMG_9568.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1127,
+          "fileId": "AgACAgUAAxUHayuDYARGCVbpXY6rVWAvp7yb6UYAAoYXaxv1vllVwVa88pmsdlUBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260819_111/1787135589624gjWU9_JPEG/IMG_9646.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1128,
+          "fileId": "AgACAgUAAxUHayuDYMpACDQ2DIZgDDVCEyY5qIoAAoUXaxv1vllVSJvb3qrURBMBAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260819_47/1787137806939LaMyI_JPEG/IMG_9588.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "pending",
+  "publishAfter": "2026-12-23T08:16:33.122Z",
+  "preparedAt": "2026-12-23T08:16:33.122Z"
+}
