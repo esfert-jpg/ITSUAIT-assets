@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-24",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=573498",
+    "airDate": "2026-12-24",
+    "episode": null
+  },
+  "programs": [
+    "생생정보",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573498",
+      "program": "생생정보",
+      "title": "'생생정보' 힘쓰니까 청춘이다, 전국을 누비며 성탄절을 밝히는 청년",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573495",
+      "program": "생생정보",
+      "title": "'생생정보' 미스터Lee 부산 여행, 기장시장 먹거리와 낭만 가득한 해안 풍경",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573494",
+      "program": "생생정보",
+      "title": "'생생정보' 음식 X파일, 크리스마스를 더욱 특별하게 만드는 케이크",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573493",
+      "program": "생생정보",
+      "title": "'생생정보' 장사의 신, 차원이 다른 감칠맛의 건식 숙성회",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573489",
+      "program": "생생정보",
+      "title": "'생생정보' 성탄 기획, 김하종 신부와 안나의 집이 전하는 따뜻한 동행",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308767",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 오늘 방송, 안동 전통장·강진 묵은지와 파프리카·완주 김부각",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 6,
+  "targets": 13,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1801-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-24",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "부산 기장군",
+        "place": "할매소피국수",
+        "description": "이날 방송에서는 부산 기장군과 해운대구, 수영구 일대의 전통시장과 해안 명소를 찾아 겨울 바다의 매력과 지역 곳곳의 이야기를 소개한다. 먼저 기장군에 위치한 기장시장을 방문한다. 지역의 생활문화와 먹거리를 만날 수 있는 전통시장을 둘러보고, 인근에 자리한 '할매소피국수'를 찾아 지역 음식도 소개한다. 이어 해운대구 송정동의 송정항 남방파제 등대와 수영구 민락동 방파제 등대를 찾아 부산의 해안 풍경을 살펴본다. 바다와 방파제, 등대가 어우러지는 풍경은 해양도시 부산의 특색을 보여주는 여행 소재다. 수영구에 위치한 남천해변시장과 남천해변마을도 이번 미션에 등장한다. 전통시장과 해안 마을을 중심으로 부산 시민들의 일상과 지역의 정취를 조명할 예정이다. 부산의 대표적인 해안 관광 명소인 해운대블루라인파크도 소개한다. 청사포정거장 일대와 청사포어항 동방파제등대를 비롯해 부산의 아름다운 해안 풍경을 카메라에 담는다. 전통시장부터 지역 먹거리, 해안 마을과 등대까지 다채로운 장소를 찾아 나서는 미스터Lee가 496번째 사진 미션을 수행하는 과정에도 관심이 모인다. 겨울 부산의 풍경을 담은 KBS2 '2TV 생생정보' 2673회는 24일 저녁 방송된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=573495",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "할매소피국수",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "부산광역시 기장군 기장읍 읍내로104번길 16, 기장시장 지하3,지하35호",
+        "jibunAddress": "부산광역시 기장군 기장읍 대라리 72-1 기장시장",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 35.243533113615364,
+          "lng": 129.21520296198284
+        },
+        "licenseDate": "2021-02-04",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '할매소피국수' + '기장군' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1144,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1145,
+          "fileId": "AgACAgUAAxUHayzf8vDPYDx1dQ8NbWmw6YxdTRwAAnYVaxuf32hVMKDqA2ajnlABAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20221129_166/1669714467193itSx1_JPEG/KakaoTalk_20221117_184631996_03.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1146,
+          "fileId": "AgACAgUAAxUHayzf8sva9qINi-TYfO-MaKkG2wgAAnQVaxuf32hVSiGipCbvCs4BAAMCAAN4AAM9BA",
+          "source": "https://fastly.4sqi.net/img/general/600x600/45624773_04jgV6BZwmgEc7TCKzT3HnSuCicu-AOT5i-owXCcdGo.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1147,
+          "fileId": "AgACAgUAAxUHayzf8oaI-Z8iSTWKjDztGxLHIu4AAnUVaxuf32hVqJHHYAs-dTcBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20221129_19/1669714467518BixKF_JPEG/KakaoTalk_20221117_184631996_01.jpg"
+        }
+      ],
+      "photoAuto": 0
+    },
+    {
+      "id": "1801-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-24",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경기도 안양시",
+        "place": "미식공간",
+        "description": "이날 방송에서는 경기도 안양시 동안구 인덕원 일대에 위치한 '미식공간'을 찾아 건식 숙성회를 중심으로 한 해산물 요리의 매력을 살펴본다. 숙성회는 손질한 생선을 일정한 조건에서 숙성해 식감과 풍미의 변화를 이끌어내는 음식이다. 갓 손질한 생선회와는 또 다른 감칠맛과 부드러운 식감을 경험할 수 있다는 특징이 있다. 특히 건식 숙성은 온도와 습도 등을 관리하며 식재료를 숙성하는 방식이다. 숙성 과정에서 나타나는 풍미의 변화가 음식의 개성을 결정하는 중요한 요소로 작용한다. 공개된 방송정보에 따르면 해당 음식점에서는 건식 숙성회 무한리필 메뉴를 4만4000원에 선보인다. 다양한 숙성회를 한자리에서 즐길 수 있는 메뉴 구성에 주목한다. 이번 '장사의 신'에서는 모둠 숙성회의 감칠맛과 무한리필 메뉴를 중심으로 음식점의 차별화된 경쟁력을 조명할 예정이다. 연말 외식 메뉴로도 눈길을 끄는 건식 숙성회 무한리필 한 상은 24일 저녁 KBS2 '2TV 생생정보' 2673회에서 공개된다.",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=573493",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "미식공간",
+        "url": null,
+        "address": null,
+        "category": "일식",
+        "roadAddress": "경기도 안양시 동안구 인덕원로30번길 18, 2층 (관양동)",
+        "jibunAddress": "경기도 안양시 동안구 관양동 1489-9",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.401824301540415,
+          "lng": 126.97531320126119
+        },
+        "licenseDate": "2026-03-03",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(검색 결과 없음) / 인허가 '미식공간' + '안양시' / 상호 완전 일치",
+        "requests": 1,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1148,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1149,
+          "fileId": "AgACAgUAAxUHayzgBJ08pEizQhi43Ifv_hNnr28AAnkVaxuf32hVLX_Vn9Sc-kYBAAMCAAN4AAM9BA",
+          "source": "https://dq-files.gcdn.ntruss.com/contract/019d3c5e-7bb6-73a8-ade1-b488c0fa78ba.jpeg"
+        },
+        {
+          "no": 2,
+          "messageId": 1150,
+          "fileId": "AgACAgUAAxUHayzgBARgXUZrNemwYKy_5ZOl2k4AAngVaxuf32hVJMFhXgvYidABAAMCAAN4AAM9BA",
+          "source": "https://dq-files.gcdn.ntruss.com/contract/019d3c5e-582b-720a-9797-a4b11260e917.jpeg"
+        },
+        {
+          "no": 3,
+          "messageId": 1151,
+          "fileId": "AgACAgUAAxUHayzgBI9DlAOWM7NBl7Cv8HdqUfsAAnoVaxuf32hVWtqA5kHqrboBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MjNfMjc5/MDAxNzgyMjExNTU5Mzc5.wKInDJcKRzPGgBeFfXUxq0ff_Wm4qWOPbOXGcTYmfhQg.Q-MvPEJmvGQTQyFhP744g1SYrf9B7MX4UXOhRY0Bi3gg.JPEG/PostEncodingTask.9C70E589-4365-4254-A133-6D0C8FB53511.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1152,
+          "fileId": "AgACAgUAAxUHayzgBGyY--krfZR6hmkggM_1tOEAAncVaxuf32hV4XfkOT8-RDEBAAMCAANtAAM9BA",
+          "source": "https://dq-files.gcdn.ntruss.com/contract/019d3c57-650d-72f5-8bb9-0a624144fa0a.webp"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "그린필드트리",
+      "region": "부산광역시 동구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '드트리' + '동구' / 0건"
+    },
+    {
+      "place": "힘쓰니까 청춘이다",
+      "region": "부산광역시 동구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '춘이다' + '동구' / 0건"
+    },
+    {
+      "place": "상상빵집",
+      "region": "서울특별시 구로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '상빵집' + '구로구' / 0건"
+    },
+    {
+      "place": "이렇게행복할슈가",
+      "region": "부산광역시 부산진구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '할슈가' + '부산진구' / 0건"
+    },
+    {
+      "place": "음식 X-파일",
+      "region": "부산광역시 부산진구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 'X파일' + '부산진구' / 0건"
+    },
+    {
+      "place": "장사의 신",
+      "region": "경기도 안양시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '사의신' + '안양시' / 0건"
+    },
+    {
+      "place": "안나의 집",
+      "region": "경기도 성남시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '나의집' + '성남시' / 0건"
+    },
+    {
+      "place": "선지농산",
+      "region": "경북 안동시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '지농산' + '안동시' / 0건"
+    },
+    {
+      "place": "황금들 묵은지",
+      "region": "경북 안동시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '묵은지' + '안동시' / 0건"
+    },
+    {
+      "place": "농업회사법인 탐진들 주식회사",
+      "region": "경북 안동시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '식회사' + '안동시' / 0건"
+    },
+    {
+      "place": "완주 만나식품",
+      "region": "전북특별자치도 완주군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '나식품' + '완주군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1801",
+  "status": "pending",
+  "publishAfter": "2026-12-24T09:04:04.889Z",
+  "preparedAt": "2026-12-24T09:04:04.889Z"
+}
