@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1186159",
+    "airDate": "2026-12-24",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1186159",
+      "program": "생생정보",
+      "title": "‘2TV 생생정보’ 맛집…모둠 숙성 회 무한리필",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "기장",
+      "region": "부산 부산진구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '기장' + '부산진구' / 6건이라 자동 선택 안 함: 부전기장칼국수, 원조기장산곰장어, 기장곰장어, 기장멸치전문점, 기장칼국수, 기장산곰장어"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-24T08:45:54.454Z"
+}
