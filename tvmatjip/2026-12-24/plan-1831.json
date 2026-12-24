@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=573504",
+    "airDate": "2026-12-24",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573504",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 전북 완주 김부각, 바삭하고 고소한 전통 먹거리",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573503",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강진 묵은지·파프리카",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573501",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경북 안동 전통장, 오랜 시간 숙성한 고유의 맛",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573500",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 식재료 원정대, 진묵 만두·홍채 묵은지 춘권·파프리카 냉채 레시피",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 0,
+  "skipped": [
+    "완주 만나식품",
+    "선지농산"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1831",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-24T09:31:11.656Z"
+}
