@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-24",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308682",
+    "airDate": "2026-12-24",
+    "episode": 2673
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308682",
+      "program": "생생정보",
+      "title": "'생생정보' 부산 가볼 만한 곳, 겨울 바다 여행",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308664",
+      "program": "생생정보",
+      "title": "'생생정보' 세상에서 가장 따뜻한 동행과 전국에 크리스마스를 선물하는 청춘",
+      "corners": 2
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308655",
+      "program": "생생정보",
+      "title": "'생생정보' 인덕원 숙성 회 무한리필·서울 부산 케이크 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 7,
+  "skipped": [
+    "할매소피국수",
+    "안나의 집",
+    "그린필드트리",
+    "미식공간",
+    "상상빵집",
+    "이렇게행복할슈가"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "기장시장",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '기장시장' + '기장군' / 6건이라 자동 선택 안 함: 기장시장 장군족발, 기장시장국밥족발, 기장시장꼼장어, 기장시장 청해대게, 아덴블랑제리 기장시장점, 기장시장대게"
+    },
+    {
+      "place": "송정항남방파제등대",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '제등대' + '기장군' / 0건"
+    },
+    {
+      "place": "민락동 방파제 등대",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '제등대' + '기장군' / 0건"
+    },
+    {
+      "place": "남천해변시장",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '변시장' + '기장군' / 0건"
+    },
+    {
+      "place": "남천해변마을",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '변마을' + '기장군' / 0건"
+    },
+    {
+      "place": "해운대블루라인파크",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '인파크' + '기장군' / 0건"
+    },
+    {
+      "place": "청사포어항 동방파제등대",
+      "region": "부산 기장군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(검색 결과 없음) / 인허가 '제등대' + '기장군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-24T09:46:58.346Z"
+}
