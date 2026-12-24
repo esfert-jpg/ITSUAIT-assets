@@ -278,7 +278,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1801",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-24T09:04:04.889Z",
-  "preparedAt": "2026-12-24T09:04:04.889Z"
+  "preparedAt": "2026-12-24T09:04:04.889Z",
+  "publishedAt": "2026-12-24T09:05:15.781Z",
+  "result": {
+    "published": [
+      {
+        "id": "1801-1",
+        "name": "할매소피국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-24.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-24/naver/1801-1.html",
+        "naverTitle": "생생정보 12월 24일 부산 기장 맛집 할매소피국수 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-24/photos/1801-1-card.png",
+        "pick": 0,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1801-2",
+        "name": "미식공간",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-24_0866051092.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-24/naver/1801-2.html",
+        "naverTitle": "생생정보 12월 24일 경기 안양 관양동 건식 숙성회 숙성회 모둠 숙성회 맛집 미식공간 위치",
+        "dish": "건식 숙성회",
+        "card": "tvmatjip/2026-12-24/photos/1801-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
