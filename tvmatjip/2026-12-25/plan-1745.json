@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1186400",
+    "airDate": "2026-12-25",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1186400",
+      "program": "생생정보",
+      "title": "'2TV 생생정보' 대게·매운 갈비찜 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 0,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-25T08:45:58.159Z"
+}
