@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-28",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=573862",
+    "airDate": "2026-12-28",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573862",
+      "program": "생생정보",
+      "title": "'생생정보' 달라야 사는 크리에이터, 특수동물 수의사의 진료 이야기",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573861",
+      "program": "생생정보",
+      "title": "'생생정보' 장PD의 AI 여행기, 강화도·교동도 겨울 나들이",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573860",
+      "program": "생생정보",
+      "title": "'생생정보' 핫 플레이스 NOW, 서울 광장시장의 색다른 쇼핑 명소",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573859",
+      "program": "생생정보",
+      "title": "'생생정보' 가격파괴 Why, 닭고기부터 돼지고기까지 7종 무한리필",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573858",
+      "program": "생생정보",
+      "title": "'생생정보' 생생현장, 바다의 우유 통영 굴의 다채로운 매력",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 10,
+  "skipped": [
+    "갯바다 해물 꽃게탕",
+    "청춘부라보",
+    "제일 다방",
+    "광성침구",
+    "갑순네식당",
+    "계돼지 대구동성로점"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "24시이음동물의료센터",
+      "region": "경기도 남양주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '료센터' + '남양주시' / 0건"
+    },
+    {
+      "place": "리프패럿 별내점",
+      "region": "경기도 남양주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '프패럿' + '남양주시' / 0건"
+    },
+    {
+      "place": "특별한동물가게 화성본점",
+      "region": "경기도 화성특례시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '물가게' + '화성특례시' / 0건"
+    },
+    {
+      "place": "달라야 사는 크리에이터",
+      "region": "경기도 화성특례시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '에이터' + '화성특례시' / 0건"
+    },
+    {
+      "place": "강화참숯마을",
+      "region": "인천광역시 강화군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '숯마을' + '강화군' / 0건"
+    },
+    {
+      "place": "88이불집",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '이불집' + '종로구' / 0건"
+    },
+    {
+      "place": "동원수예점",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '원수예' + '종로구' / 0건"
+    },
+    {
+      "place": "나래커튼",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '래커튼' + '종로구' / 0건"
+    },
+    {
+      "place": "핫 플레이스 NOW",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 'NOW' + '종로구' / 0건"
+    },
+    {
+      "place": "가격파괴 Why",
+      "region": "대구광역시 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 'Why' + '중구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1645",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-28T07:47:21.609Z"
+}
