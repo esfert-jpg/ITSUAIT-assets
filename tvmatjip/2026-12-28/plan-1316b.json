@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-28",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224533734146",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 통영 굴 택배, 동백수산에서 더 맛있고 건강하게 즐겨요",
+      "place": "동백수산",
+      "region": "경남 통영시",
+      "dishes": [
+        "굴"
+      ],
+      "corner": "생생현장",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533734146",
+      "postedAt": "2026-12-28T04:03:58.000Z",
+      "dishVotes": {
+        "굴": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224533738871",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ통영 향토집, 신선한 굴요리와 한상차림이 일품인 곳",
+      "place": "향토집",
+      "region": "경남 통영시",
+      "dishes": [
+        "굴요리",
+        "한상차림"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533738871",
+      "postedAt": "2026-12-28T04:07:21.000Z",
+      "dishVotes": {
+        "굴요리": 1,
+        "한상차림": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1316b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-28",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "경남 통영시",
+        "place": "향토집",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224533738871",
+          "title": "2TV 생생정보 ㅣ통영 향토집, 신선한 굴요리와 한상차림이 일품인 곳",
+          "postedAt": "2026-12-28T04:07:21.000Z"
+        },
+        "dishHints": [
+          "굴요리",
+          "한상차림"
+        ],
+        "dishVotes": {
+          "굴요리": 1,
+          "한상차림": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "향토집",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경상남도 통영시 무전5길 37-41 (무전동)",
+        "jibunAddress": "경상남도 통영시 무전동 1061-10",
+        "phone": "055-645-4808",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 34.86088146235528,
+          "lng": 128.42568152019822
+        },
+        "licenseDate": "1994-01-14",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '향토집' + '통영시' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1159,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1160,
+          "fileId": "AgACAgUAAxUHazHizB33-MVxuoqLrFADujGcQEQAAlcUaxtr8JBV5-7xBybYKxUBAAMCAAN4AAM9BA",
+          "source": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e112d820-46bc-4de5-9c3a-48dbf36bb75b"
+        },
+        {
+          "no": 2,
+          "messageId": 1161,
+          "fileId": "AgACAgUAAxUHazHizPoNUPZEHOiUxjm2oS5TSPcAAlUUaxtr8JBVikMzLfc0N5EBAAMCAANtAAM9BA",
+          "source": "http://cfile206.uf.daum.net/image/184A38034BA5A8FD58ACE3"
+        },
+        {
+          "no": 3,
+          "messageId": 1162,
+          "fileId": "AgACAgUAAxUHazHizLEykIE3gLrjPPtmmtXN17gAAlYUaxtr8JBVGK2Bd1oAASy1AQADAgADbQADPQQ",
+          "source": "https://img.siksinhot.com/place/1621579229852150.JPG"
+        },
+        {
+          "no": 4,
+          "messageId": 1163,
+          "fileId": "AgACAgUAAxUHazHizKObkORY_SUZ3e9EcRplfmMAAlgUaxtr8JBVMT3IJ6U9KxABAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260605_162/1780621936988XLOJX_JPEG/ChatGPT_Image_2026%B3%E2_6%BF%F9_5%C0%CF_%BF%C0%C0%FC_10_12_16.jpg"
+        }
+      ],
+      "photoAuto": 4
+    }
+  ],
+  "held": [
+    {
+      "place": "동백수산",
+      "region": "경남 통영시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '백수산' + '통영시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1316b",
+  "status": "pending",
+  "publishAfter": "2026-12-28T04:17:17.319Z",
+  "preparedAt": "2026-12-28T04:17:17.319Z"
+}
