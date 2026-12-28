@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-28",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311975",
+    "airDate": "2026-12-28",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311975",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 대식가, 황제늑간살·통갈비 돌짜장 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 2,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1715-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-28",
+        "episode": null,
+        "corner": "대식가",
+        "episodeTitle": "00를 품은 통파인애플&middot;불판에 납시오, 황제늑간살",
+        "region": "서울특별시 영등포구",
+        "place": "서탑할매 숯불구이",
+        "description": "[대식가] 00를 품은 통파인애플&middot;불판에 납시오, 황제늑간살 서울특별시 영등포구에 위치한 '서탑할매 숯불구이'를 찾아 통파인애플을 활용한 이색 메뉴와 황제늑간살을 소개한다. 이번 방송에서는 통파인애플을 활용한 독특한 음식 구성을 비롯해 불판 위에서 즐기는 황제늑간살의 매력을 살펴본다. 늑간살은 갈비뼈 사이에 위치한 부위로, 특유의 쫄깃한 식감과 고소한 육향을 즐길 수 있는 것이 특징이다. 숯불구이 전문점에서 선보이는 황제늑간살을 중심으로 고기 요리의 풍미를 조명한다. 통파인애플을 활용한 색다른 메뉴와 황제늑간살이 어우러진 한상차림을 통해 기존 고기 요리와는 차별화된 미식의 즐거움을 전할 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311975",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "서탑할매",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 영등포구 대림로 157, 일승빌딩 1층 (대림동)",
+        "jibunAddress": "서울특별시 영등포구 대림동 710-10 일승빌딩",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.49490858122669,
+          "lng": 126.89946525855756
+        },
+        "licenseDate": "2023-05-02",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '서탑할매' + '영등포구' / 입력 상호의 일부만 상호로 씀 ('서탑할매')",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1181,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1182,
+          "fileId": "AgACAgUAAxUHazIa298ZDZDV3ZLVQ94ScLvpj1QAAvoUaxv3VJhVU4c5-glKDC4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230703_98/16883627666476KBNv_JPEG/KakaoTalk_20230630_172943008_10.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1183,
+          "fileId": "AgACAgUAAxUHazIa3Gk1TGscreOKtKiGtsN16qEAAv0Uaxv3VJhVeP1hNzTO9ekBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240104_81/1704342731312SxMqG_JPEG/%DA%B0%E3%E1%F8%B8_20240104122907.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1184,
+          "fileId": "AgACAgUAAxUHazIa3GcuJZrq8hS_8ayzlSjJAicAAvsUaxv3VJhVnrlCd5CFFI4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230703_48/1688362766131RkHV7_JPEG/KakaoTalk_20230630_172943008_05.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1185,
+          "fileId": "AgACAgUAAxUHazIa3OrcFKc5yB12netPdzkOSGwAAvwUaxv3VJhVIwmnkGkwbLQBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230725_14/1690262207456Ykc8Y_JPEG/%BC%D2%BD%BA_%BE%C8%C3%A2%BB%EC_200g20000.jpg"
+        }
+      ],
+      "photoAuto": 4
+    },
+    {
+      "id": "1715-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-28",
+        "episode": null,
+        "corner": "대식가",
+        "episodeTitle": "통 크게 뜯는 갈비 돌짜장&middot;해물 총출동, 갈비 돌짬뽕",
+        "region": "인천광역시 영종구",
+        "place": "영종도돌짜장",
+        "description": "[대식가] 통 크게 뜯는 갈비 돌짜장&middot;해물 총출동, 갈비 돌짬뽕 인천광역시 영종구에 위치한 '영종도돌짜장'을 찾아 갈비와 중식 면 요리를 결합한 이색 메뉴를 소개한다. 이번 방송의 대표 메뉴는 큼직한 갈비를 함께 즐길 수 있는 갈비 돌짜장과 해산물을 곁들인 갈비 돌짬뽕이다. 갈비 돌짜장은 짜장면에 갈비를 더한 메뉴로, 고기와 면 요리를 한자리에서 즐길 수 있다는 점이 특징이다. 이어 갈비 돌짬뽕은 해산물과 갈비가 어우러진 푸짐한 구성으로 색다른 중식 요리의 매력을 선보인다. 뜨거운 돌판을 활용한 중식 요리와 갈비, 해산물의 조화를 중심으로 기존 짜장면과 짬뽕에서 만나기 어려웠던 이색적인 한 끼를 소개할 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311975",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "영종도 돌짜장",
+        "url": null,
+        "address": null,
+        "category": "중국식",
+        "roadAddress": "인천광역시 영종구 마시란로 215, 1층 (덕교동)",
+        "jibunAddress": "인천광역시 영종구 덕교동 675-1 외 1필지(676-2) 1층",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.43850526007513,
+          "lng": 126.40926689470194
+        },
+        "licenseDate": "2021-12-29",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '돌짜장' + '영종구' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1186,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1187,
+          "fileId": "AgACAgUAAxUHazIa7WW6M2rdM6AAAdktXAytVtIDAAL-FGsb91SYVSepGcjsKF4MAQADAgADbQADPQQ",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261031104428_photo1_b75f17b77f41.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 1188,
+          "fileId": "AgACAgUAAxUHazIa7YsC7Q9a4ekk4--PaFrUdJEAAxVrG_dUmFUAAeZ53lB2NHEBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260923_122/1790156537033xM1YX_JPEG/1790155077691.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1189,
+          "fileId": "AgACAgUAAxUHazIa7TgKy4chWxpCjuyCZOpyYSkAAv8Uaxv3VJhVCRDroAABMEGAAQADAgADeQADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MjhfMjk5/MDAxNzg3ODkzMDU4NjQy.k2bG-kGZip6aCk7CVP5rDx9AJGU8yQ_19TK6PiCvRiYg.WTCuZJeD_4qPXqPZS18Z_o9MarFbrrP6904vpqHeJO0g.JPEG/PostEncodingTask.A59EB503-6A2B-4F5F-9548-1A521FDAB0C3.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1190,
+          "fileId": "AgACAgUAAxUHazIa7YAcZyy19l-S5Bm3MTFiqe4AAgEVaxv3VJhVrn7JufCNkzsBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261208_117/1796713270473KJ5Xe_JPEG/50631.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "pending",
+  "publishAfter": "2026-12-28T08:16:46.438Z",
+  "preparedAt": "2026-12-28T08:16:46.438Z"
+}
