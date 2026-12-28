@@ -136,7 +136,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1346b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-28T04:46:33.601Z",
-  "preparedAt": "2026-12-28T04:46:33.601Z"
+  "preparedAt": "2026-12-28T04:46:33.601Z",
+  "publishedAt": "2026-12-28T04:47:13.809Z",
+  "result": {
+    "published": [
+      {
+        "id": "1346b-1",
+        "name": "교동청춘부라보",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_107.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-28/naver/1346b-1.html",
+        "naverTitle": "생생정보 인천 강화 강아지떡 맛집 교동청춘부라보 위치",
+        "dish": "강아지떡",
+        "card": "tvmatjip/2026-12-28/photos/1346b-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
