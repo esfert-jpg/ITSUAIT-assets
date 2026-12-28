@@ -175,7 +175,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1715",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-28T08:16:46.438Z",
-  "preparedAt": "2026-12-28T08:16:46.438Z"
+  "preparedAt": "2026-12-28T08:16:46.438Z",
+  "publishedAt": "2026-12-28T08:18:03.829Z",
+  "result": {
+    "published": [
+      {
+        "id": "1715-1",
+        "name": "서탑할매",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-28.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-28/naver/1715-1.html",
+        "naverTitle": "생방송 투데이 12월 28일 대식가 서울 영등포 대림동 통파인애플 황제늑간살 맛집 서탑할매 위치",
+        "dish": "통파인애플",
+        "card": "tvmatjip/2026-12-28/photos/1715-1-card.png",
+        "pick": 4,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1715-2",
+        "name": "영종도 돌짜장",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-28_01549413857.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-28/naver/1715-2.html",
+        "naverTitle": "생방송 투데이 12월 28일 대식가 인천 영종 덕교동 갈비 돌짜장 갈비 돌짬뽕 맛집 영종도 돌짜장 위치",
+        "dish": "갈비 돌짜장",
+        "card": "tvmatjip/2026-12-28/photos/1715-2-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
