@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-28",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224533750797",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 가격파괴 Why 대구 동성로 무한리필, 계돼지에서 닭과 돼지고기를 한 번에 즐겨요",
+      "place": "계돼지",
+      "region": "대구 중구",
+      "dishes": [
+        "닭",
+        "돼지고기"
+      ],
+      "corner": "가격파괴 Why",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533750797",
+      "postedAt": "2026-12-28T04:16:13.000Z",
+      "dishVotes": {
+        "닭": 1,
+        "돼지고기": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224533757289",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ핫 플레이스 NOW 광장시장 이불, 외국인도 반한 광성침구 방문기",
+      "place": "광성침구",
+      "region": "서울 종로구",
+      "dishes": [],
+      "corner": "핫 플레이스 NOW",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533757289",
+      "postedAt": "2026-12-28T04:21:13.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224533762783",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 종로5가역 맛집, 정겨운 손맛 가득한 갑순네식당 백반 후기",
+      "place": "갑순네식당",
+      "region": "서울 종로구",
+      "dishes": [
+        "백반"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533762783",
+      "postedAt": "2026-12-28T04:25:30.000Z",
+      "dishVotes": {
+        "백반": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224533767474",
+      "program": "생생정보",
+      "title": "2TV 생생정보 l석모도 꽃게탕, 진한 국물과 알찬 게장이 일품인 갯바다 해물 꽃게탕",
+      "place": "갯바다해물꽃게탕",
+      "region": "인천 강화군",
+      "dishes": [
+        "꽃게탕",
+        "게장"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533767474",
+      "postedAt": "2026-12-28T04:29:06.000Z",
+      "dishVotes": {
+        "꽃게탕": 1,
+        "게장": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 4,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1331b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-28",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "인천 강화군",
+        "place": "갯바다해물꽃게탕",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224533767474",
+          "title": "2TV 생생정보 l석모도 꽃게탕, 진한 국물과 알찬 게장이 일품인 갯바다 해물 꽃게탕",
+          "postedAt": "2026-12-28T04:29:06.000Z"
+        },
+        "dishHints": [
+          "꽃게탕",
+          "게장"
+        ],
+        "dishVotes": {
+          "꽃게탕": 1,
+          "게장": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "갯바다 해물 꽃게탕",
+        "url": null,
+        "address": null,
+        "category": "중국식",
+        "roadAddress": "인천광역시 강화군 삼산면 삼산남로 824, 1~2층",
+        "jibunAddress": "인천광역시 강화군 삼산면 매음리 639-54",
+        "phone": "032-933-8253",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.68561388474904,
+          "lng": 126.31796596519102
+        },
+        "licenseDate": "2009-09-17",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '꽃게탕' + '강화군' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1165,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1166,
+          "fileId": "AgACAgUAAxUHazHmSKP0-EueARg5W_BHN24mTnMAAmAUaxtr8JBVs-rVnJkww58BAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20230617_135/1686985751328IRuQv_JPEG/IMG_0677.jpeg"
+        },
+        {
+          "no": 2,
+          "messageId": 1167,
+          "fileId": "AgACAgUAAxUHazHmSKe-BaLQS5iMwMaYM2ljF3YAAmEUaxtr8JBV8hg2CkvBREkBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220803_260/1659499038694bFmlO_JPEG/%BB%E7%C0%CC%C1%EE%BA%AF%B0%E6.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1168,
+          "fileId": "AgACAgUAAxUHazHmSMYvoklr8DiJd5pYj53TY30AAmIUaxtr8JBVp-VQbY5a0SIBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220803_298/1659499039058xb4Sk_JPEG/%C7%D8%B9%B0%BB%FE%BA%EA%C3%A4%B5%B5%BA%B8%C1%A4%B3%A1.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1169,
+          "fileId": "AgACAgUAAxUHazHmSIs_mOKc-oSlRUI75oetfScAAmMUaxtr8JBVkMdFArHTSN8BAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260702_139/1782957359899RlMMa_JPEG/20260702_104500.jpg"
+        }
+      ],
+      "photoAuto": 2
+    }
+  ],
+  "held": [
+    {
+      "place": "계돼지",
+      "region": "대구 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '계돼지' + '중구' / 2건이라 자동 선택 안 함: 계돼지 대구동성로점, 계돼지 동성로점"
+    },
+    {
+      "place": "광성침구",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '성침구' + '종로구' / 0건"
+    },
+    {
+      "place": "갑순네식당",
+      "region": "서울 종로구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '네식당' + '종로구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1331b",
+  "status": "pending",
+  "publishAfter": "2026-12-28T04:32:09.454Z",
+  "preparedAt": "2026-12-28T04:32:09.454Z"
+}
