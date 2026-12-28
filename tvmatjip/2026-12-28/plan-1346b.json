@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224533771734",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 교동도 대룡시장 강아지떡, 청춘부라보의 특별한 이북식 간식 후기",
+      "place": "청춘부라보",
+      "region": "인천 강화군",
+      "dishes": [
+        "강아지떡"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533771734",
+      "postedAt": "2026-12-28T04:32:16.000Z",
+      "dishVotes": {
+        "강아지떡": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224533781108",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 교동도 제일다방, 대룡시장에서 만나는 전통 쌍화차와 레트로 감성",
+      "place": "제일다방",
+      "region": "인천 강화군",
+      "dishes": [
+        "쌍화차"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224533781108",
+      "postedAt": "2026-12-28T04:39:24.000Z",
+      "dishVotes": {
+        "쌍화차": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1346b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-28",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "인천 강화군",
+        "place": "청춘부라보",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224533771734",
+          "title": "2TV 생생정보ㅣ 교동도 대룡시장 강아지떡, 청춘부라보의 특별한 이북식 간식 후기",
+          "postedAt": "2026-12-28T04:32:16.000Z"
+        },
+        "dishHints": [
+          "강아지떡"
+        ],
+        "dishVotes": {
+          "강아지떡": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "교동청춘부라보",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "인천광역시 강화군 교동면 대룡안길54번길 26-1",
+        "jibunAddress": "인천광역시 강화군 교동면 대룡리 516-1",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.78201628497283,
+          "lng": 126.28078890616135
+        },
+        "licenseDate": "2020-12-01",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '청춘부라보' + '강화군' / 입력 상호를 포함 ('교동청춘부라보')",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1171,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1172,
+          "fileId": "AgACAgUAAxkDAAIElGsx6anIEmalJ-uB97IDpIEbT45mAAJrFGsba_CQVb2IKM2w1-K4AQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAyMDlfMTY4/MDAxNzcwNTY0ODYyOTA0.DEEhRqnzDNJRMjapJNtQEJy1JBZfKTPlvy_VUtKDxp4g.zDhDcEYErZV0t7GHp-rK57h89i5CZh5CG-B7q2_31fgg.JPEG/POST_IMAGE_ENCODING_20260209_003420_226.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "제일다방",
+      "region": "인천 강화군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '일다방' + '강화군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1346b",
+  "status": "pending",
+  "publishAfter": "2026-12-28T04:46:33.601Z",
+  "preparedAt": "2026-12-28T04:46:33.601Z"
+}
