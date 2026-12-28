@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-28",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311953",
+    "airDate": "2026-12-28",
+    "episode": 2675
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311953",
+      "program": "생생정보",
+      "title": "'생생정보' 강화도 가볼 만한 곳…먹거리·즐길 거리 한눈에",
+      "corners": 3
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311950",
+      "program": "생생정보",
+      "title": "'생생정보' 통영 제철 굴·대구 계돼지 고기 무한리필 맛집",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 5,
+  "targets": 5,
+  "skipped": [
+    "광성침구",
+    "88이불집",
+    "동원수예점",
+    "나래커튼",
+    "갑순네식당",
+    "강화참숯마을",
+    "갯바다 해물 꽃게탕",
+    "청춘부라보",
+    "제일 다방",
+    "리프패럿 별내점",
+    "동백수산",
+    "향토집",
+    "계돼지 대구동성로점"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "강화 루지",
+      "region": "인천광역시 강화군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '화루지' + '강화군' / 0건"
+    },
+    {
+      "place": "화개정원 모노레일",
+      "region": "인천광역시 강화군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '노레일' + '강화군' / 0건"
+    },
+    {
+      "place": "대룡시장",
+      "region": "인천광역시 강화군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '룡시장' + '강화군' / 0건"
+    },
+    {
+      "place": "특별한동물가게 화성본점",
+      "region": "경기도 남양주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '물가게' + '남양주시' / 0건"
+    },
+    {
+      "place": "굴 수하식수협",
+      "region": "경남 통영시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '식수협' + '통영시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1845",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-28T09:46:31.655Z"
+}
