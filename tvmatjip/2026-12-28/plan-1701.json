@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-28",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311964",
+    "airDate": "2026-12-28",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311964",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 오늘 방송, 강릉 주문진 맛집·천안 레몬 치즈·영천 딸기",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 5,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701-1",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-28",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충남 천안시",
+        "place": "효덕목장 카페",
+        "description": "강원특별자치도 강릉시 주문진읍에서는 식당 '어부한상'을 소개한다. 주문진은 동해안의 대표적인 항구 지역으로, 다양한 수산물과 지역 먹거리를 접할 수 있는 곳이다. 항구와 전통시장, 아름다운 해안 풍경이 어우러져 강릉을 찾는 여행객들의 발길이 이어지는 지역이기도 하다. 충남 천안시 동남구 북면에서는 레몬 체험 농장인 '레모니엘'을 소개한다. 레몬은 특유의 상큼한 향과 산미가 특징인 과일로, 비타민C와 구연산 등을 함유하고 있다. 레몬청과 에이드, 차, 디저트 등 다양한 먹거리의 재료로 활용된다. 천안시 동남구 성남면에서는 치즈와 관련해 '효덕목장 카페'를 소개한다. 치즈는 제조 방식과 숙성 기간에 따라 다양한 식감과 풍미를 지닌 유제품으로, 과일과 채소 등 여러 식재료와도 잘 어우러진다. 천안시 동남구 병천면에서는 토마토와 관련해 '안녕삼촌농부'를 소개한다. 토마토는 풍부한 과즙과 새콤달콤한 맛이 특징으로, 라이코펜과 비타민C 등을 함유하고 있다. 샐러드와 주스, 파스타 등 다양한 요리에 활용되는 식재료이다. 경북 영천시 금호읍에서는 딸기와 관련해 '아딸기'를 소개한다. 딸기는 선명한 붉은색과 달콤한 풍미, 풍부한 과즙을 지닌 겨울철 대표 과일이다. 생과로 즐기는 것은 물론 케이크와 잼, 음료 등 다양한 디저트의 재료로도 활용된다. 강릉 주문진 식당부터 천안 레몬과 치즈, 토마토, 영천 딸기 등 지역 먹거리와 특산물에 관한 자세한 내용은 KBS1 '6시 내고향'을 통해 만나볼 수 있다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311964",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "효덕목장",
+        "url": null,
+        "address": null,
+        "category": "기타",
+        "roadAddress": "충청남도 천안시 동남구 성남면 대흥2길 128, 1-2층",
+        "jibunAddress": "충청남도 천안시 동남구 성남면 대흥리 339-2",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 36.73072882028579,
+          "lng": 127.2397462542632
+        },
+        "licenseDate": "2025-04-24",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '효덕목장' + '천안시' / 입력 상호의 일부만 상호로 씀 ('효덕목장')",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1175,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1176,
+          "fileId": "AgACAgUAAxUHazIXffzM5eOFVhRHxNfCsW627skAAusUaxv3VJhVTSw-KIq3ia4BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250510_33/17468474003462Do9o_JPEG/KakaoTalk_20250509_191727245_03.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1177,
+          "fileId": "AgACAgUAAxUHazIXfUZ5XyfY13vj8S5USEb6QdwAAuwUaxv3VJhVYrcYt__xWr8BAAMCAAN5AAM9BA",
+          "source": "http://imgnews.naver.net/image/5283/2020/04/09/0000283477_001_20200409110624587.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1178,
+          "fileId": "AgACAgUAAxUHazIXfWmrLrTUzVXfcPTiqeJaz2gAAu0Uaxv3VJhV1gvJHpiUAb4BAAMCAAN4AAM9BA",
+          "source": "https://www.chungnam.go.kr/export/media/article_image/20240817/IM0002136489.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1179,
+          "fileId": "AgACAgUAAxUHazIXfaqfJ7SpmjRweDChIgUY1r8AAu4Uaxv3VJhVk72x0hglJXMBAAMCAAN5AAM9BA",
+          "source": "https://www.chungnam.go.kr/export/media/article_image/20240817/IM0002136473.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "어부한상",
+      "region": "강원특별자치도 강릉시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '어부한상' + '강릉시' / 2건이라 자동 선택 안 함: 어부한상, 아리아호 어부한상"
+    },
+    {
+      "place": "레모니엘",
+      "region": "충남 천안시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '모니엘' + '천안시' / 0건"
+    },
+    {
+      "place": "안녕삼촌농부",
+      "region": "충남 천안시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '촌농부' + '천안시' / 0건"
+    },
+    {
+      "place": "아딸기",
+      "region": "경북 영천시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '아딸기' + '영천시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701",
+  "status": "pending",
+  "publishAfter": "2026-12-28T08:02:06.199Z",
+  "preparedAt": "2026-12-28T08:02:06.199Z"
+}
