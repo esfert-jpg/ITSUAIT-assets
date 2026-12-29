@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-29",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312970",
+    "airDate": "2026-12-29",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312970",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 서울 쌍리단길 가볼 만한 곳, 개성 넘치는 맛집 두 곳",
+      "corners": 2
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 2,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1701-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-29",
+        "episode": null,
+        "corner": "UDT",
+        "episodeTitle": "맛의 세계를 넓히는 쌍리단길",
+        "region": "서울 도봉구",
+        "place": "쌍쌍칼국수",
+        "description": "[UDT] 맛의 세계를 넓히는 쌍리단길 서울 도봉구 쌍리단길을 찾아 다양한 먹거리와 골목 상권의 매력을 살펴본다. 이번 방송에서 소개되는 첫 번째 맛집은 '쌍쌍칼국수'다. 겨울철 따뜻한 한 끼로 즐기기 좋은 칼국수를 중심으로 친숙한 면 요리의 매력을 소개한다. 이어 쌍리단길에 위치한 '완니'를 방문한다. 서로 다른 개성을 지닌 두 음식점을 통해 한 골목에서 만나볼 수 있는 다채로운 미식 경험을 조명한다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312970",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "쌍쌍칼국수",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 도봉구 도봉로114길 21, 2층 (창동)",
+        "jibunAddress": "서울특별시 도봉구 창동 657-152 2층",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.647583919269465,
+          "lng": 127.03553354742431
+        },
+        "licenseDate": "2012-04-17",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '쌍쌍칼국수' + '도봉구' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1205,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1206,
+          "fileId": "AgACAgUAAxUHazNo4LbkX2bqgoj9aDOutulUQm0AAqUVaxv3VKBVr4dx7l8WjRIBAAMCAAN5AAM9BA",
+          "source": "https://images.bluer.co.kr/images/es_398eecb466074333b5b90a166f8cab99.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1207,
+          "fileId": "AgACAgUAAxUHazNo4KZ_YsWhMmlZAp26UzqTzwIAAqgVaxv3VKBVhAT-MinJzy0BAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261103_251/1793716771347mgKU1_JPEG/26305.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1208,
+          "fileId": "AgACAgUAAxUHazNo4EK2lIO_lx2jWy8HY8iGieQAAqYVaxv3VKBV51KO8DP3aAoBAAMCAAN5AAM9BA",
+          "source": "https://images.bluer.co.kr/images/es_2b1037d11c474574ad784c78ea1659b9.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1209,
+          "fileId": "AgACAgUAAxUHazNo4J7dbxj18bJzgNx895jasOkAAqcVaxv3VKBVNBwKmYY-vd0BAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA4MTNfMjQ2/MDAxNzg2NjI2Njc3MTI0.4cMzQ0j2uFm57A7TZC8Tor-0i9CXFABwzg6_7YRLqBsg.naDvD2hzjazB4fKeAO7_S4-TS2T9qLI8L7a1rxMuw9Eg.JPEG/POST_IMAGE_ENC_20260813_221037_857.jpg"
+        }
+      ],
+      "photoAuto": 2
+    },
+    {
+      "id": "1701-2",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-29",
+        "episode": null,
+        "corner": "UDT",
+        "episodeTitle": "맛의 세계를 넓히는 쌍리단길",
+        "region": "서울 도봉구",
+        "place": "완니",
+        "description": "[UDT] 맛의 세계를 넓히는 쌍리단길 서울 도봉구 쌍리단길을 찾아 다양한 먹거리와 골목 상권의 매력을 살펴본다. 이번 방송에서 소개되는 첫 번째 맛집은 '쌍쌍칼국수'다. 겨울철 따뜻한 한 끼로 즐기기 좋은 칼국수를 중심으로 친숙한 면 요리의 매력을 소개한다. 이어 쌍리단길에 위치한 '완니'를 방문한다. 서로 다른 개성을 지닌 두 음식점을 통해 한 골목에서 만나볼 수 있는 다채로운 미식 경험을 조명한다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312970",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "완니",
+        "url": null,
+        "address": null,
+        "category": "외국음식전문점(인도,태국등)",
+        "roadAddress": "서울특별시 도봉구 도봉로110바길 18, 1층 (창동)",
+        "jibunAddress": "서울특별시 도봉구 창동 667-117",
+        "phone": "070-8803-1100",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.64714981932339,
+          "lng": 127.03746220203853
+        },
+        "licenseDate": "2022-09-19",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '완니' + '도봉구' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1210,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1211,
+          "fileId": "AgACAgUAAxUHazNo6S4zI7KcPAuyJ_N40-tLJvkAAqoVaxv3VKBVKBMWF5the_IBAAMCAANtAAM9BA",
+          "source": "https://dq-files.gcdn.ntruss.com/deal/019a9b15-2966-758e-89ae-408a45f8aa3c.webp"
+        },
+        {
+          "no": 2,
+          "messageId": 1212,
+          "fileId": "AgACAgUAAxUHazNo6cGWYeEahp-qKlFelSXGOK8AAqsVaxv3VKBV7sjQWRpZt7YBAAMCAANtAAM9BA",
+          "source": "https://blog.kakaocdn.net/dna/vUedI/btsIXmy6arE/AAAAAAAAAAAAAAAAAAAAAKpXz2mOtK8FTxEKJPDxbYVqXVa582KTUpRRC3Lt1oAM/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=Gl2asMzD8Fw2yqBF3CQyS%2F%2F8esE%3D"
+        },
+        {
+          "no": 3,
+          "messageId": 1213,
+          "fileId": "AgACAgUAAxUHazNo6SQZnhivyLNtebLFcsFh3ycAAqkVaxv3VKBV7lMl57LftVYBAAMCAANtAAM9BA",
+          "source": "https://blog.kakaocdn.net/dna/qmaln/btsIXJOqvVP/AAAAAAAAAAAAAAAAAAAAAAKepYdmzAHkEBrqCPgm4wVF9Cm-t_cTs4gNM3V7QKgC/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=BRJp%2BoWLBBZxwbJtQNwPanQP36U%3D"
+        },
+        {
+          "no": 4,
+          "messageId": 1214,
+          "fileId": "AgACAgUAAxUHazNo6caoBnbZAT3ZefSgpAy6GTQAAqwVaxv3VKBV_f_6qX4hl9cBAAMCAANtAAM9BA",
+          "source": "https://blog.kakaocdn.net/dna/yZW2E/btsIYw8Bh0c/AAAAAAAAAAAAAAAAAAAAAHwU9vx2qOZkGuOkcRniTmU_xNy_S1d4ZUC2CqTLo2mq/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=KMjtaovc0IoUcOgo3w%2FvaVnnBDE%3D"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1701",
+  "status": "pending",
+  "publishAfter": "2026-12-29T08:01:46.432Z",
+  "preparedAt": "2026-12-29T08:01:46.432Z"
+}
