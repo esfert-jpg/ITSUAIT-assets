@@ -175,7 +175,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1701",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-29T08:01:46.432Z",
-  "preparedAt": "2026-12-29T08:01:46.432Z"
+  "preparedAt": "2026-12-29T08:01:46.432Z",
+  "publishedAt": "2026-12-29T08:03:15.015Z",
+  "result": {
+    "published": [
+      {
+        "id": "1701-1",
+        "name": "쌍쌍칼국수",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-29.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-29/naver/1701-1.html",
+        "naverTitle": "생방송 투데이 12월 29일 UDT 서울 도봉 창동 칼국수 맛집 쌍쌍칼국수 위치",
+        "dish": "칼국수",
+        "card": "tvmatjip/2026-12-29/photos/1701-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1701-2",
+        "name": "완니",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-29_0905417496.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-29/naver/1701-2.html",
+        "naverTitle": "생방송 투데이 12월 29일 UDT 서울 도봉 창동 맛집 완니 위치",
+        "dish": null,
+        "card": "tvmatjip/2026-12-29/photos/1701-2-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
