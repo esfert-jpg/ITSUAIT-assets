@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-29",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224535392369",
+      "program": "생생정보",
+      "title": "[생생정보 무주 오리백숙]생생정보 결정적한수, 전북 무주 오리백숙, 더덕오리불고기 맛집 위치어디?",
+      "place": "무주오리",
+      "region": "전북 무주군",
+      "dishes": [
+        "오리백숙",
+        "더덕오리불고기"
+      ],
+      "corner": "결정적 한 수",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224535392369",
+      "postedAt": "2026-12-29T06:13:27.000Z",
+      "dishVotes": {
+        "오리백숙": 2,
+        "더덕오리불고기": 2
+      },
+      "votes": {
+        "생생정보": 2
+      },
+      "copies": 2
+    },
+    {
+      "key": "vlclgmd11/224535404499",
+      "program": "생생정보",
+      "title": "생생정보ㅣ 회기역 중식 맛집, 얼큰우동과 탕수육이 일품인 왼손우동짜장탕수육 후기",
+      "place": "왼손우동짜장탕수육",
+      "region": "서울 동대문구",
+      "dishes": [
+        "얼큰우동",
+        "탕수육"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224535404499",
+      "postedAt": "2026-12-29T06:22:24.000Z",
+      "dishVotes": {
+        "얼큰우동": 1,
+        "탕수육": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224535413493",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ엄청난 친구들의 아찔한 재능 서초구 드럼학원, 타임사운드 소개",
+      "place": "타임사운드",
+      "region": "서울 서초구",
+      "dishes": [],
+      "corner": "엄청난 친구들의 아찔한 재능",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224535413493",
+      "postedAt": "2026-12-29T06:28:42.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 3,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1531b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-29",
+        "episode": null,
+        "corner": "결정적 한 수",
+        "episodeTitle": null,
+        "region": "전북 무주군",
+        "place": "무주오리",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "ohs016830",
+          "link": "https://blog.naver.com/ohs016830/224535392369",
+          "title": "[생생정보 무주 오리백숙]생생정보 결정적한수, 전북 무주 오리백숙, 더덕오리불고기 맛집 위치어디?",
+          "postedAt": "2026-12-29T06:13:27.000Z"
+        },
+        "dishHints": [
+          "오리백숙",
+          "더덕오리불고기"
+        ],
+        "dishVotes": {
+          "오리백숙": 2,
+          "더덕오리불고기": 2
+        },
+        "people": []
+      },
+      "store": {
+        "name": "무주오리",
+        "url": null,
+        "address": null,
+        "category": "기타",
+        "roadAddress": "전북특별자치도 무주군 설천면 구천동로 1051, 1층",
+        "jibunAddress": "전북특별자치도 무주군 설천면 심곡리 485-1",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 35.90681818978215,
+          "lng": 127.76093143953447
+        },
+        "licenseDate": "2023-02-23",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '무주오리' + '무주군' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1193,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1194,
+          "fileId": "AgACAgUAAxUHazNT5L0cprY9wnDgv4ieXkgWEmAAAl4Vaxv3VKBV3Es806NSh3MBAAMCAAN5AAM9BA",
+          "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/07/ff/2d/caption.jpg?w=1100&h=600&s=1"
+        },
+        {
+          "no": 2,
+          "messageId": 1195,
+          "fileId": "AgACAgUAAxUHazNT5PM81YZzXQQtLOsa564wpCcAAl8Vaxv3VKBVokXy0QcYUt4BAAMCAAN5AAM9BA",
+          "source": "https://images.bluer.co.kr/images/bluer_9931c08f65cf40cba0d5427fd926ec3e.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1196,
+          "fileId": "AgACAgUAAxUHazNT5e7a1_DocUGZtKQfqkH-igUAAmAVaxv3VKBVKVARiV-16ysBAAMCAAN5AAM9BA",
+          "source": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c7dfeb85-87e3-4c09-bc5f-f1e81a9c2021"
+        },
+        {
+          "no": 4,
+          "messageId": 1197,
+          "fileId": "AgACAgUAAxUHazNT5Zs36npGbCAVOVmWQRqBLgkAAmEVaxv3VKBV85VMg-vZBWIBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240504_162/1714803736816v0fw9_JPEG/KakaoTalk_20240504_095305525_23.jpg"
+        }
+      ],
+      "photoAuto": 1
+    },
+    {
+      "id": "1531b-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-29",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "서울 동대문구",
+        "place": "왼손우동짜장탕수육",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224535404499",
+          "title": "생생정보ㅣ 회기역 중식 맛집, 얼큰우동과 탕수육이 일품인 왼손우동짜장탕수육 후기",
+          "postedAt": "2026-12-29T06:22:24.000Z"
+        },
+        "dishHints": [
+          "얼큰우동",
+          "탕수육"
+        ],
+        "dishVotes": {
+          "얼큰우동": 1,
+          "탕수육": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "왼손우동짜장",
+        "url": null,
+        "address": null,
+        "category": "중국식",
+        "roadAddress": "서울특별시 동대문구 이문로 61, 1층 (이문동)",
+        "jibunAddress": "서울특별시 동대문구 이문동 345-8",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.59286552940861,
+          "lng": 127.05758904952035
+        },
+        "licenseDate": "2015-11-13",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '왼손우동' + '동대문구' / 입력 상호의 일부만 상호로 씀 ('왼손우동짜장')",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1198,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1199,
+          "fileId": "AgACAgUAAxUHazNT84KBUEgVAZs99hnWTt3QmxsAAmQVaxv3VKBVt-4tGX7NQpkBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAyMjJfMTg3/MDAxNzcxNzYxNzc2ODU0.FCsAg_Vh403xPZlVkedVwpx_J9CSTQlD5pbjDQ91YgYg.oAH5WrXlV9RXP8m4DcbR4EqiFFWiiC6PnqDJMSSePy0g.JPEG/5B526E4C-1D6C-497F-9E20-1CC7A0BA89F3.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1200,
+          "fileId": "AgACAgUAAxUHazNT8yKnjqP5LBsarmaI4Qp0wcMAAmMVaxv3VKBVuEVJN5u3WDYBAAMCAAN4AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/xNjJ1dJ4Dp31zaHFInVIkA/ms.jpg?updated=-62167392000"
+        },
+        {
+          "no": 3,
+          "messageId": 1201,
+          "fileId": "AgACAgUAAxUHazNT8-yhHrOTiG8vsnIaQW22ikMAAmIVaxv3VKBVuGjPouKe3fEBAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260826125518666_photo_b8771c7f7935.webp"
+        },
+        {
+          "no": 4,
+          "messageId": 1202,
+          "fileId": "AgACAgUAAxUHazNT8_ZvDLrPcRp9p-d9c8QKDZkAAmUVaxv3VKBVg43SZDPvCHUBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjAzMTBfMjM2/MDAxNzczMTQ2NDg5NTk2.NacrBE0J0e91us4ak3HLCZn93CvU-jz4LPjxMTomKNwg.FPsdR9c9Y92J7n0ai4dhv9ZxhLYgsZ3cxo8fMFludnQg.JPEG/POST_IMAGE_ENCODING_20260310_214129_179.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "타임사운드",
+      "region": "서울 서초구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '사운드' + '서초구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1531b",
+  "status": "pending",
+  "publishAfter": "2026-12-29T06:32:20.124Z",
+  "preparedAt": "2026-12-29T06:32:20.124Z"
+}
