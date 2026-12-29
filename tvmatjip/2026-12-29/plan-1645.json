@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-29",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=574099",
+    "airDate": "2026-12-29",
+    "episode": null
+  },
+  "programs": [
+    "생생정보",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574099",
+      "program": "생생정보",
+      "title": "'생생정보' 가성비 투어, 경동시장·서울한방진흥센터·남산골한옥마을 탐방",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574097",
+      "program": "생생정보",
+      "title": "'생생정보' 결정적 한 수, 겨울철 보양식 오리백숙과 더덕오리불고기",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574075",
+      "program": "생생정보",
+      "title": "'생생정보' 엄청난 친구들의 아찔한 재능, 리듬으로 세상을 표현하는 소년",
+      "corners": 1
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312936",
+      "program": "6시 내고향",
+      "title": "'6시내고향' 오늘 방송, 여주 가지·대구 인쇄골목과 카페·제주 서귀포 감귤 소개",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 8,
+  "skipped": [
+    "왼손 우동짜장탕수육",
+    "무주오리",
+    "타임사운드"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "하늘자리 구내식당",
+      "region": "서울 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '내식당' + '중구' / 0건"
+    },
+    {
+      "place": "결정적 한 수",
+      "region": "전북특별자치도 무주군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '적한수' + '무주군' / 0건"
+    },
+    {
+      "place": "엄청난 친구들의 아찔한 재능",
+      "region": "경기도 안산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '한재능' + '안산시' / 0건"
+    },
+    {
+      "place": "금보라",
+      "region": "경기도 여주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '금보라' + '여주시' / 0건"
+    },
+    {
+      "place": "경북 봉투사",
+      "region": "대구광역시 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '봉투사' + '중구' / 0건"
+    },
+    {
+      "place": "남산동 인쇄전시관",
+      "region": "대구광역시 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '전시관' + '중구' / 0건"
+    },
+    {
+      "place": "롤러커피",
+      "region": "대구 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '러커피' + '중구' / 0건"
+    },
+    {
+      "place": "달콤드림",
+      "region": "제주특별자치도 서귀포시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '콤드림' + '서귀포시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1645",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-29T07:46:50.319Z"
+}
