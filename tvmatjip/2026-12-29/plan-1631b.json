@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224535395439",
+      "program": "생생정보",
+      "title": "[생생정보 국립극장 구내식당] 생생정보 가성비투어, 서울 중구 국립극장 구내식당 7,500원 주차 위치 예약 포장정보",
+      "place": "국립극장 구내식당",
+      "region": "서울 중구",
+      "dishes": [
+        "반찬",
+        "국",
+        "밥"
+      ],
+      "corner": "얼마일까요? 가성비 투어",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/ohs016830/224535395439",
+      "postedAt": "2026-12-29T07:20:00.000Z",
+      "dishVotes": {
+        "반찬": 1,
+        "국": 1,
+        "밥": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "국립극장 구내식당",
+      "region": "서울 중구",
+      "name": "센트럴 윤잇 국립극장점(Central Yunit)",
+      "category": "경양식",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '국립극장' + '중구' / 상호 불일치 (찾은 것: '센트럴 윤잇 국립극장점(Central Yunit)')"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1631b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-29T07:31:17.095Z"
+}
