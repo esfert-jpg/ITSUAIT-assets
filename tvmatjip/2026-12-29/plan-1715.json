@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-29",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=574111",
+    "airDate": "2026-12-29",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이",
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574111",
+      "program": "생방송 투데이",
+      "title": "'생방송 투데이' UDT, 서울 도봉구 쌍리단길에서 만나는 다채로운 맛",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574104",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 제주 서귀포 감귤, 달콤하고 상큼한 겨울 제철 과일 소개",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574103",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 대구 중구 가볼 만한 곳, 인쇄 문화와 골목 카페의 매력",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574100",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 경기 여주 가지 농가, 다양한 요리에 활용되는 건강 먹거리",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 0,
+  "skipped": [
+    "쌍쌍칼국수",
+    "완니",
+    "달콤드림",
+    "경북 봉투사",
+    "남산동 인쇄전시관",
+    "롤러커피",
+    "금보라"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-29T08:15:54.561Z"
+}
