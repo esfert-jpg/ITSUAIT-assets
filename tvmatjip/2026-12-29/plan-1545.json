@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-29",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1187392",
+    "airDate": "2026-12-29",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1187392",
+      "program": "생생정보",
+      "title": "‘2TV 생생정보’ 맛집…오리백숙·더덕오리불고기",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 0,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1545",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-29T06:45:55.341Z"
+}
