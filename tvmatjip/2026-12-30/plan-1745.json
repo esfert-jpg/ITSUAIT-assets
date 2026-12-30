@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-30",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313891",
+    "airDate": "2026-12-30",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313891",
+      "program": "생방송 투데이",
+      "title": "'생방송투데이' 연말연시 보양식 산양삼 한 상부터 한우짝갈비살 맛집",
+      "corners": 3
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 3,
+  "skipped": [
+    "한우짝갈비살"
+  ],
+  "stores": [
+    {
+      "id": "1745-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-30",
+        "episode": null,
+        "corner": "이유 있는 맛플리",
+        "episodeTitle": "연말연시, 기운을 채우는 산양삼 한 상",
+        "region": "경기도 화성시",
+        "place": "기안말 산삼 삼계탕",
+        "description": "[이유 있는 맛플리] 연말연시, 기운을 채우는 산양삼 한 상 경기도 화성시에 위치한 '기안말 산삼 삼계탕'을 찾아 연말연시에 즐기기 좋은 산양삼 보양식을 소개한다. 이번 방송에서는 산양삼을 활용한 한상차림을 중심으로 겨울철 든든하게 즐길 수 있는 보양식의 매력을 조명한다. 따뜻한 국물과 닭고기를 함께 즐기는 삼계탕에 산양삼을 더한 메뉴를 통해 추운 겨울철 몸을 녹이는 특별한 한 끼를 선보일 예정이다.",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313891",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "기안말산삼삼계탕",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "경기도 화성시 효행구 기배로 170 (배양동,  65-137)",
+        "jibunAddress": "경기도 화성시 효행구 배양동 65-137",
+        "phone": "031-898-8381",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.22680866667545,
+          "lng": 126.99254266545371
+        },
+        "licenseDate": "2006-08-28",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '기안말산삼삼계탕' + '화성시' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1224,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1225,
+          "fileId": "AgACAgUAAxUHazTE6NP-Vx4Pdf3Wp0j9jwyadxEAAg4YaxukkahVelKJh2vOXR8BAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjEwMDdfMjY4/MDAxNzkxMzQxMzExODUy.djxr7jPTpbFxopZz-6MdWG5LPAYw9lKTw0UkWzT2KMkg.LOKF1dzJm6a2i75YYz6MsPWCYPy9js1guskFDQAUC24g.JPEG/POST_IMAGE_ENC_20261007_114729_770.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1226,
+          "fileId": "AgACAgUAAxUHazTE6O9goL1Tlvpfw09E-bGUDMQAAg8YaxukkahVlxtYabATj0oBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20261226_99/1798284352107vUQ1N_JPEG/3435.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1227,
+          "fileId": "AgACAgUAAxUHazTE6GL_gBnwiQT1ykhRBMI8AjcAAhAYaxukkahV66KmsVXlaeYBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250711_244/1752244552545EtItx_JPEG/KakaoTalk_20250711_233054449_17.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1228,
+          "fileId": "AgACAgUAAxUHazTE6MQ55hDBQygIZfLCMCuf25IAAhEYaxukkahV8uv_JsBgW0MBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250711_61/1752244476390AjAE9_JPEG/KakaoTalk_20250711_233054449_14.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [
+    {
+      "place": "그린핑거스",
+      "region": "경북 상주시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '핑거스' + '상주시' / 0건"
+    },
+    {
+      "place": "집게집 본점",
+      "region": "경기도 성남시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '집게집' + '성남시' / 5건이라 자동 선택 안 함: 집게집 판교직영점, 집게집하우스, 집게집, 집게집 위례점, 집게집"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1745",
+  "status": "pending",
+  "publishAfter": "2026-12-30T08:46:33.889Z",
+  "preparedAt": "2026-12-30T08:46:33.889Z"
+}
