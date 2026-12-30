@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-30",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=574382",
+    "airDate": "2026-12-30",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574382",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 충남 당진 가볼 만한 곳, 제철 새조개와 일출 명소 왜목마을",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574381",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강릉 사천진항 식당 맛집, 바다의 정취와 향토 음식",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574380",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 영암 다육식물 농가, 다채로운 색상과 독특한 매력",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 3,
+  "targets": 0,
+  "skipped": [
+    "베드로수산물센타",
+    "솔뫼성지",
+    "왜목마을",
+    "왜목종합레저",
+    "전라도집",
+    "꽃보다이쁜다육"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1815",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-30T09:15:59.518Z"
+}
