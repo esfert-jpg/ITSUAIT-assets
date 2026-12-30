@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-30",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224536604575",
+      "program": "생생정보",
+      "title": "[생생정보 인천 안동국시] 생생정보 스타밥집, 가수 은가은 인천 황금수육 안동국수 주차 위치 예약 포장정보",
+      "place": "하순옥 황금안동국시 인천계양점",
+      "region": "인천 계양구",
+      "dishes": [
+        "안동국시",
+        "황금수육",
+        "국물 요리",
+        "면 요리",
+        "수육"
+      ],
+      "corner": "오늘 또 방문: 스타밥집",
+      "people": [
+        "은가은 가수",
+        "가수 은가은"
+      ],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/sambagonh/224536604575",
+      "postedAt": "2026-12-30T04:21:47.000Z",
+      "dishVotes": {
+        "안동국시": 1,
+        "황금수육": 1,
+        "국물 요리": 1,
+        "면 요리": 1,
+        "수육": 1
+      },
+      "votes": {
+        "생생정보": 2
+      },
+      "copies": 2
+    },
+    {
+      "key": "vlclgmd11/224536613646",
+      "program": "생생정보",
+      "title": "2TV 생생정보 가래떡 없는 이색 떡국 울산 중구 명성떡집 방문 후기",
+      "place": "명성떡집",
+      "region": "울산 중구",
+      "dishes": [
+        "떡국"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224536613646",
+      "postedAt": "2026-12-30T04:29:07.000Z",
+      "dishVotes": {
+        "떡국": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "하순옥 황금안동국시 인천계양점",
+      "region": "인천 계양구",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-30",
+        "episode": null,
+        "corner": "오늘 또 방문: 스타밥집",
+        "episodeTitle": null,
+        "region": "인천 계양구",
+        "place": "하순옥 황금안동국시 인천계양점",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "ohs016830",
+          "link": "https://blog.naver.com/sambagonh/224536604575",
+          "title": "[생생정보 인천 안동국시] 생생정보 스타밥집, 가수 은가은 인천 황금수육 안동국수 주차 위치 예약 포장정보",
+          "postedAt": "2026-12-30T04:21:47.000Z"
+        },
+        "dishHints": [
+          "안동국시",
+          "황금수육",
+          "국물 요리",
+          "면 요리",
+          "수육"
+        ],
+        "dishVotes": {
+          "안동국시": 1,
+          "황금수육": 1,
+          "국물 요리": 1,
+          "면 요리": 1,
+          "수육": 1
+        },
+        "people": [
+          "은가은 가수",
+          "가수 은가은"
+        ]
+      },
+      "tries": 1
+    },
+    {
+      "place": "명성떡집",
+      "region": "울산 중구",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-30",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "울산 중구",
+        "place": "명성떡집",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224536613646",
+          "title": "2TV 생생정보 가래떡 없는 이색 떡국 울산 중구 명성떡집 방문 후기",
+          "postedAt": "2026-12-30T04:29:07.000Z"
+        },
+        "dishHints": [
+          "떡국"
+        ],
+        "dishVotes": {
+          "떡국": 1
+        },
+        "people": []
+      },
+      "tries": 1
+    }
+  ],
+  "blocked": null,
+  "batch": "1331b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-30T04:32:28.500Z"
+}
