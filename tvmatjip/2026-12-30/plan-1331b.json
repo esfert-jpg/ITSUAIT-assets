@@ -113,7 +113,8 @@
           "가수 은가은"
         ]
       },
-      "tries": 2
+      "tries": 2,
+      "retriedIn": "1346r"
     },
     {
       "place": "명성떡집",
@@ -144,7 +145,8 @@
         },
         "people": []
       },
-      "tries": 2
+      "tries": 2,
+      "retriedIn": "1346r"
     }
   ],
   "blocked": null,
