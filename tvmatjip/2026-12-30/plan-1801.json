@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-30",
+  "from": "watch",
+  "article": {
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=574379",
+    "airDate": "2026-12-30",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574379",
+      "program": "생생정보",
+      "title": "'생생정보' 어메이징 코리안, 태국 항공사에서 활약하는 한국인 승무원",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574377",
+      "program": "생생정보",
+      "title": "'생생정보' 떠나요 이야기로, 울산에서 만나는 특별한 떡국 이야기",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574376",
+      "program": "생생정보",
+      "title": "'생생정보' 신VJ특공대, 얼음 없는 스케이트장에서 즐기는 겨울 나들이",
+      "corners": 1
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574375",
+      "program": "생생정보",
+      "title": "'생생정보' 은가은 단골 맛집, 인천 계양 황금수육 안동국시 한 상",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 4,
+  "targets": 3,
+  "skipped": [
+    "반도이용원",
+    "명성떡집",
+    "강서 윈터 스케이트장",
+    "보양식 하순옥 황금안동국시 인천계양점"
+  ],
+  "stores": [],
+  "held": [
+    {
+      "place": "신(新)VJ특공대",
+      "region": "서울특별시 강서구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '특공대' + '강서구' / 0건"
+    },
+    {
+      "place": "보양식 황금수육 안동국시",
+      "region": "인천광역시 계양구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '동국시' + '계양구' / 0건"
+    },
+    {
+      "place": "오늘 또 방문: 스타밥집",
+      "region": "인천광역시 계양구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '타밥집' + '계양구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1801",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-30T09:01:52.056Z"
+}
