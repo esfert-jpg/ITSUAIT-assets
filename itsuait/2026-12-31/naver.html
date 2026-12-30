@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>네이버 원고 · itsuait</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2127;--sub:#6b7280;--line:#e3e6ea;--acc:#03c75a;--acc-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1f2226;--ink:#e8eaed;--sub:#9aa0a6;--line:#30343a;--acc:#1ec26b;--acc-ink:#0b1a10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:15px;color:var(--sub);font-weight:600;margin:4px 0 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.head b{font-size:14px;color:var(--sub)}
+.hint{font-size:12px;color:var(--sub);text-align:right}
+.btn{appearance:none;border:0;border-radius:10px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:14px;padding:8px 12px}
+.box{white-space:pre-wrap;word-break:break-all}
+#body p{margin:0}
+.title{font-size:18px;font-weight:700}
+.addr{margin-top:6px;font-size:15px}
+figure{margin:0 0 12px}figure img{display:block;max-width:100%;border-radius:8px;margin-bottom:6px}
+.pick{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.pick label{flex:1;display:flex;gap:10px;align-items:center;cursor:pointer}.pick input{width:20px;height:20px;flex:none;accent-color:var(--acc)}
+.pick small{display:block;color:var(--sub);font-size:12px}.pick a{color:var(--sub);font-size:13px;white-space:nowrap}
+.picks{margin-bottom:12px}
+textarea{width:100%;min-height:96px;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+.steps{font-size:14px;color:var(--sub);margin:0;padding-left:18px}
+</style></head><body><main>
+<h1>네이버 블로그 원고 · itsuait</h1>
+<section><div class="head"><b>① 제목</b><button class="btn" data-copy="title">제목 복사</button></div><div class="box title" id="title">행안부 AI민주정부 2030년 목표, 행정 혁신과 인프라 확충 현황</div></section>
+<section><div class="head"><b>② 사진</b><span class="hint">저장 → 공유 시트에서 '이미지 저장'. 또는 사진을 길게 눌러 '사진에 추가'</span></div><figure><img src="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-31/080104/blog-cover.png" alt="사진 1"><a class="btn ghost" data-img="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-31/080104/blog-cover.png" href="https://esfert-jpg.github.io/ITSUAIT-assets/cards/2026-12-31/080104/blog-cover.png" download="itsuait-1">사진 1 저장</a></figure></section>
+
+
+<section><div class="head"><b>③ 본문 (태그 포함)</b><button class="btn" data-copy="body">본문 복사</button></div><div id="body"><p>행정안전부가 AI를 활용해 2030년까지 국민 생활과 행정을 크게 바꿀 계획이에요. 복지 혜택 자동 신청부터 공무원 업무 자동화, 안전한 AI 인프라 구축까지 포함돼 있어요.</p><p><br></p><p>▶ 어떤 AI 행정서비스가 확대되나</p><p>행안부는 정부24를 중심으로 AI를 활용한 민원 서비스를 1500종으로 늘려 국민이 편리하게 이용할 수 있도록 해요. 복지 자격 요건을 충족하는 국민에게는 동의 시 혜택을 자동 신청하도록 지원해요. 과거 여러 기관에 따로 신청해야 했던 복합민원 30종도 한꺼번에 처리해 불편을 크게 줄여요.</p><p><br></p><p>민간 AI 플랫폼인 카카오, 네이버 등에서도 공공서비스 이용이 가능하도록 정부 모델과 통신하는 프로토콜 인프라를 마련했어요. AI로 행정서비스를 신청하면 법적으로도 인정받을 수 있게 전자정부법 개정을 준비 중이에요. AI 오류 발생 시 기관이 관리 책임을 지고, 국민은 결과에 대해 정정을 요구할 권리를 갖게 돼요.</p><p><br></p><p>▶ 공무원 SW 개발과 AI 업무 확대 지원</p><p>공무원이 직접 필요한 소프트웨어를 만들 수 있게 AI정부실험실을 운영하고 있어요. AI 코딩 도우미와 GPU 같은 연산 자원도 제공해 개발 기간을 기존 수년에서 수일 또는 수주로 줄여 줘요. 이런 SW는 공공 깃랩에 올려 다른 기관도 자유롭게 활용할 수 있어요.</p><p><br></p><p>검증이 끝난 서비스는 AX 혁신스토어를 통해 정부 전반에 보급하고 있어요. 문서 작성, 자료 검색, 건축 인허가, 의약품 심사, 실업급여 지급 같은 업무에 AI 적용을 늘려 재정업무 자동화율을 100%까지 높이는 목표예요. 공무원은 매년 최소 2시간 이상 AI 교육을 받고 AI 전문 인력 2만 명도 양성하는 계획을 세웠어요.</p><p><br></p><p>▶ 안전한 AI 행정환경 조성을 위한 인프라 강화</p><p>행안부는 2030년까지 공공기관과 행정부처를 대상으로 클라우드 이전을 단계적으로 추진해요. 데이터 보안 등급과 중요도에 따라 민간 클라우드도 함께 활용하고 있어요. 재해 발생 시 복구를 위한 범정부 체계도 구축되고 지방자치단체 통합보안관제 대상 기관은 245개에서 1560개로 확대돼요.</p><p><br></p><p>사이버 위협에 대응하기 위해 공격과 방어에 특화된 보안 AI 모델 개발도 진행 중이에요. 공공데이터는 AI 활용에 적합하도록 변환해 고가치 데이터 100종을 개방하며 데이터 파이프라인 구축에 힘쓰고 있어요.</p><p><br></p><p>▶ AI민주정부 실현을 위한 법적·제도적 기반</p><p>AI 행정서비스 신청이 법적 효력을 가지도록 전자정부법 개정을 추진 중이에요. 이로써 AI 오류로 인한 문제 발생 시 관리를 담당하는 기관이 책임을 지고, 국민은 행정 처분 결과를 정정할 권리를 보장받아요.</p><p><br></p><p>이 법적 기반 마련은 국민들이 AI 기반 행정서비스를 신뢰하고 활용할 수 있는 토대를 만드는 데 중요한 역할을 해요.</p><p><br></p><p>출처: ZDNet Korea</p><p><br></p><p>👉 표와 원문 링크까지 정리한 글은 여기 있어요</p><p><a href="https://itsuait.blogspot.com/2026/12/ai-2030.html">https://itsuait.blogspot.com/2026/12/ai-2030.html</a></p><p><br></p><p>#AI뉴스 #IT이슈</p></div></section>
+<section><ol class="steps"><li>네이버 블로그 글쓰기를 연다</li><li>제목 복사 → 제목 칸에 붙여넣기</li><li>사진 저장 → 사진첩에서 본문 맨 위에 첨부</li><li>본문 복사 → 사진 아래에 붙여넣기 (끝의 #태그는 발행할 때 태그로 자동 등록된다)</li><li>발행 또는 예약</li></ol></section>
+</main><div id="toast"></div>
+<script>
+const D={"title":"행안부 AI민주정부 2030년 목표, 행정 혁신과 인프라 확충 현황","body":"행정안전부가 AI를 활용해 2030년까지 국민 생활과 행정을 크게 바꿀 계획이에요. 복지 혜택 자동 신청부터 공무원 업무 자동화, 안전한 AI 인프라 구축까지 포함돼 있어요.\n\n▶ 어떤 AI 행정서비스가 확대되나\n행안부는 정부24를 중심으로 AI를 활용한 민원 서비스를 1500종으로 늘려 국민이 편리하게 이용할 수 있도록 해요. 복지 자격 요건을 충족하는 국민에게는 동의 시 혜택을 자동 신청하도록 지원해요. 과거 여러 기관에 따로 신청해야 했던 복합민원 30종도 한꺼번에 처리해 불편을 크게 줄여요.\n\n민간 AI 플랫폼인 카카오, 네이버 등에서도 공공서비스 이용이 가능하도록 정부 모델과 통신하는 프로토콜 인프라를 마련했어요. AI로 행정서비스를 신청하면 법적으로도 인정받을 수 있게 전자정부법 개정을 준비 중이에요. AI 오류 발생 시 기관이 관리 책임을 지고, 국민은 결과에 대해 정정을 요구할 권리를 갖게 돼요.\n\n▶ 공무원 SW 개발과 AI 업무 확대 지원\n공무원이 직접 필요한 소프트웨어를 만들 수 있게 AI정부실험실을 운영하고 있어요. AI 코딩 도우미와 GPU 같은 연산 자원도 제공해 개발 기간을 기존 수년에서 수일 또는 수주로 줄여 줘요. 이런 SW는 공공 깃랩에 올려 다른 기관도 자유롭게 활용할 수 있어요.\n\n검증이 끝난 서비스는 AX 혁신스토어를 통해 정부 전반에 보급하고 있어요. 문서 작성, 자료 검색, 건축 인허가, 의약품 심사, 실업급여 지급 같은 업무에 AI 적용을 늘려 재정업무 자동화율을 100%까지 높이는 목표예요. 공무원은 매년 최소 2시간 이상 AI 교육을 받고 AI 전문 인력 2만 명도 양성하는 계획을 세웠어요.\n\n▶ 안전한 AI 행정환경 조성을 위한 인프라 강화\n행안부는 2030년까지 공공기관과 행정부처를 대상으로 클라우드 이전을 단계적으로 추진해요. 데이터 보안 등급과 중요도에 따라 민간 클라우드도 함께 활용하고 있어요. 재해 발생 시 복구를 위한 범정부 체계도 구축되고 지방자치단체 통합보안관제 대상 기관은 245개에서 1560개로 확대돼요.\n\n사이버 위협에 대응하기 위해 공격과 방어에 특화된 보안 AI 모델 개발도 진행 중이에요. 공공데이터는 AI 활용에 적합하도록 변환해 고가치 데이터 100종을 개방하며 데이터 파이프라인 구축에 힘쓰고 있어요.\n\n▶ AI민주정부 실현을 위한 법적·제도적 기반\nAI 행정서비스 신청이 법적 효력을 가지도록 전자정부법 개정을 추진 중이에요. 이로써 AI 오류로 인한 문제 발생 시 관리를 담당하는 기관이 책임을 지고, 국민은 행정 처분 결과를 정정할 권리를 보장받아요.\n\n이 법적 기반 마련은 국민들이 AI 기반 행정서비스를 신뢰하고 활용할 수 있는 토대를 만드는 데 중요한 역할을 해요.\n\n출처: ZDNet Korea\n\n👉 표와 원문 링크까지 정리한 글은 여기 있어요\nhttps://itsuait.blogspot.com/2026/12/ai-2030.html\n\n#AI뉴스 #IT이슈","lines":["행정안전부가 AI를 활용해 2030년까지 국민 생활과 행정을 크게 바꿀 계획이에요. 복지 혜택 자동 신청부터 공무원 업무 자동화, 안전한 AI 인프라 구축까지 포함돼 있어요.","","▶ 어떤 AI 행정서비스가 확대되나","행안부는 정부24를 중심으로 AI를 활용한 민원 서비스를 1500종으로 늘려 국민이 편리하게 이용할 수 있도록 해요. 복지 자격 요건을 충족하는 국민에게는 동의 시 혜택을 자동 신청하도록 지원해요. 과거 여러 기관에 따로 신청해야 했던 복합민원 30종도 한꺼번에 처리해 불편을 크게 줄여요.","","민간 AI 플랫폼인 카카오, 네이버 등에서도 공공서비스 이용이 가능하도록 정부 모델과 통신하는 프로토콜 인프라를 마련했어요. AI로 행정서비스를 신청하면 법적으로도 인정받을 수 있게 전자정부법 개정을 준비 중이에요. AI 오류 발생 시 기관이 관리 책임을 지고, 국민은 결과에 대해 정정을 요구할 권리를 갖게 돼요.","","▶ 공무원 SW 개발과 AI 업무 확대 지원","공무원이 직접 필요한 소프트웨어를 만들 수 있게 AI정부실험실을 운영하고 있어요. AI 코딩 도우미와 GPU 같은 연산 자원도 제공해 개발 기간을 기존 수년에서 수일 또는 수주로 줄여 줘요. 이런 SW는 공공 깃랩에 올려 다른 기관도 자유롭게 활용할 수 있어요.","","검증이 끝난 서비스는 AX 혁신스토어를 통해 정부 전반에 보급하고 있어요. 문서 작성, 자료 검색, 건축 인허가, 의약품 심사, 실업급여 지급 같은 업무에 AI 적용을 늘려 재정업무 자동화율을 100%까지 높이는 목표예요. 공무원은 매년 최소 2시간 이상 AI 교육을 받고 AI 전문 인력 2만 명도 양성하는 계획을 세웠어요.","","▶ 안전한 AI 행정환경 조성을 위한 인프라 강화","행안부는 2030년까지 공공기관과 행정부처를 대상으로 클라우드 이전을 단계적으로 추진해요. 데이터 보안 등급과 중요도에 따라 민간 클라우드도 함께 활용하고 있어요. 재해 발생 시 복구를 위한 범정부 체계도 구축되고 지방자치단체 통합보안관제 대상 기관은 245개에서 1560개로 확대돼요.","","사이버 위협에 대응하기 위해 공격과 방어에 특화된 보안 AI 모델 개발도 진행 중이에요. 공공데이터는 AI 활용에 적합하도록 변환해 고가치 데이터 100종을 개방하며 데이터 파이프라인 구축에 힘쓰고 있어요.","","▶ AI민주정부 실현을 위한 법적·제도적 기반","AI 행정서비스 신청이 법적 효력을 가지도록 전자정부법 개정을 추진 중이에요. 이로써 AI 오류로 인한 문제 발생 시 관리를 담당하는 기관이 책임을 지고, 국민은 행정 처분 결과를 정정할 권리를 보장받아요.","","이 법적 기반 마련은 국민들이 AI 기반 행정서비스를 신뢰하고 활용할 수 있는 토대를 만드는 데 중요한 역할을 해요.","","출처: ZDNet Korea","","👉 표와 원문 링크까지 정리한 글은 여기 있어요","https://itsuait.blogspot.com/2026/12/ai-2030.html"],"tagText":"#AI뉴스 #IT이슈","blogUrl":"https://itsuait.blogspot.com/2026/12/ai-2030.html","priceBox":null};
+const toast=(m)=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400)};
+function selectCopy(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();return ok}
+async function copyText(t,el){try{await navigator.clipboard.writeText(t);return true}catch(e){return selectCopy(el)}}
+async function copyRich(el,plain){try{if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);return true}}catch(e){}return selectCopy(el)}
+document.querySelectorAll('[data-copy]').forEach((b)=>b.addEventListener('click',async()=>{const k=b.dataset.copy;const el=document.getElementById(k);const ok=k==='body'?await copyRich(el,D.body):await copyText(D[k],el);toast(ok?({title:'제목',body:'본문',place:'장소 검색어'}[k])+' 복사됨':'복사 실패 — 길게 눌러 직접 복사하세요')}));
+// 메뉴·가격 칸: 적는 대로 본문(화면과 복사할 글자)을 다시 만든다. 읽은 것만 넣는다.
+
+// 사진 저장: 공유 시트 → '이미지 저장' 이 사진첩으로 간다. 사파리는 클릭 뒤 await 가 끼면 share 를 거부해서 미리 받아 둔다.
+// jpg·png 가 아니면(webp 등) 브라우저에서 jpg 로 바꾼다. 네이버가 webp 를 안 받는다 (2026-10-19 사용자 실측).
+// 화면의 <img> 와 PC 내려받기 링크도 바꾼 jpg 로 갈아 끼운다. 길게 눌러 '사진에 추가' 해도 jpg 가 들어간다. 변환이 안 되면 원본 그대로 둔다.
+const IMGS=new Map();
+const toJpg=(b)=>['image/jpeg','image/png'].includes(b.type)?Promise.resolve(b):createImageBitmap(b).then((bm)=>{const c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0);return new Promise((ok,no)=>c.toBlob((j)=>j?ok(j):no(new Error('toBlob')),'image/jpeg',0.92))}).catch(()=>b);
+document.querySelectorAll('[data-img]').forEach((a)=>{const u=a.dataset.img;fetch(u,{cache:'no-store'}).then((r)=>r.ok?r.blob():Promise.reject(r.status)).then(toJpg).then((b)=>{const ext=(b.type.split('/')[1]||'png').replace('jpeg','jpg');IMGS.set(u,new File([b],(a.getAttribute('download')||'photo')+'.'+ext,{type:b.type}));if(!u.endsWith('.'+ext)){const o=URL.createObjectURL(b);const img=a.parentElement.querySelector('img');if(img)img.src=o;a.href=o}}).catch(()=>{});
+a.addEventListener('click',(e)=>{const f=IMGS.get(u);if(f&&navigator.share&&navigator.canShare&&navigator.canShare({files:[f]})){e.preventDefault();navigator.share({files:[f]}).catch((err)=>{if(err&&err.name!=='AbortError')toast('공유 실패 — 사진을 길게 눌러 사진에 추가하세요')})}})});
+</script></body></html>
