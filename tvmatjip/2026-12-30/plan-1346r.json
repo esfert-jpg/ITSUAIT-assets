@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-30",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "하순옥 황금안동국시 인천계양점",
+      "region": "인천 계양구",
+      "name": "보양식 하순옥 황금안동국시",
+      "category": "한식",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '동국시' + '계양구' / 상호 불일치 (찾은 것: '보양식 하순옥 황금안동국시')"
+    },
+    {
+      "place": "명성떡집",
+      "region": "울산 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '성떡집' + '중구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1346r",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-30T04:46:44.681Z"
+}
