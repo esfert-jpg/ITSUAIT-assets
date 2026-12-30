@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-30",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1187767",
+    "airDate": "2026-12-30",
+    "episode": null
+  },
+  "programs": [
+    "생방송 투데이"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1187767",
+      "program": "생방송 투데이",
+      "title": "산양산삼 삼계탕 등 겨울 보양식 줄줄이…30일 '생방송 투데이' 맛집",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1715-1",
+      "source": {
+        "program": "생방송 투데이",
+        "airDate": "2026-12-30",
+        "episode": null,
+        "corner": "맛불작전 - 연말 미식 끝판왕 대결 편",
+        "episodeTitle": "연말 미식 끝판왕 대결 편",
+        "region": "서울 광진구",
+        "place": "한우짝갈비살",
+        "description": "'맛불작전 - 연말 미식 끝판왕 대결 편'에서는 경기 성남에 위치한 '집게집 본점'을 다룬다. 대게와 랍스터, 보일링크랩 등을 즐길 수 있는 곳이다. 일부 방문객들은 네이버 리뷰에서 \"대게도 살이 꽉 차 있고 달달해서 맛있게 먹었다. 손질도 다 되어 나와서 먹기 편하고 마지막 볶음밥이랑 라면까지 배부르게 먹었다\" \"단순히 대게만 즐기는 게 아니라 구성 자체가 알차고 요리 하나하나 전부 맛있다. 대게 수율도 좋은데 가격은 저렴하게 즐길 수 있어서 더욱 좋다\" \"룸이 마련돼 있어서 가족 모임이나 회식, 중요한 약속 장소로 좋을 것 같다\" 등의 후기를 공유했다. '집게집 본점'의 영업시간은 오후 12시부터 오후 9시 30분까지다. 맛불 작전 코너에서 다루는 다른 곳은 서울 광진구의 '한우짝갈비살'이다. 이곳은 늑간살과 살치살, 꽃갈비 모둠과 한우채끝등심 등의 메뉴를 판매한다. 네이버 리뷰에서 방문객들은 \"갈비살, 살치살 그냥 입에서 녹는다. 왜 사람이 많은지 이유를 알 것 같은 곳이다\" \"소고기 퀄리티가 너무 높고 맛있어서 감탄하면서 먹었다\" \"선명한 마블링부터 남다른 고소함까지, 숯불에 구워 먹으니 육향도 진하고 육즙도 풍부해서 정말 맛있게 먹었다\" 등의 후기를 남겼다. '한우짝갈비살'의 영업시간은 오후 4시부터 자정까지다. 산양삼 보양식과 대게, 한우 등 연말 식탁에 어울리는 메뉴를 만나볼 수 있는 '생방송 투데이'는 이날 오후 6시 SBS에서 방송된다. ※ 이 기사는 특정 가게 및 프로그램 홍보를 목적으로 작성된 것이 아닙니다.",
+        "url": "https://www.wikitree.co.kr/articles/1187767",
+        "via": "article",
+        "signal": null,
+        "dishHints": [],
+        "dishVotes": {},
+        "people": []
+      },
+      "store": {
+        "name": "한우짝갈비살",
+        "url": null,
+        "address": null,
+        "category": "한식",
+        "roadAddress": "서울특별시 광진구 아차산로51길 35 (구의동)",
+        "jibunAddress": "서울특별시 광진구 구의동 252-81",
+        "phone": "02-444-9295",
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.53860468926065,
+          "lng": 127.08482202533726
+        },
+        "licenseDate": "1997-06-11",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '한우짝갈비살' + '광진구' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1218,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1219,
+          "fileId": "AgACAgUAAxUHazS91Zehz8ekadHLsy-W6I3gSe4AAvIXaxukkahVrvQhELN-qZABAAMCAAN5AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20240415_273/1713163410970Iu6wz_JPEG/%C7%D1%BF%EC%C2%A6%B0%A5%BA%F12.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1220,
+          "fileId": "AgACAgUAAxUHazS91RfzVUUgB9luNeK8vlebe9IAAvMXaxukkahVBzB1c9IJH_8BAAMCAANtAAM9BA",
+          "source": "https://d12zq4w4guyljn.cloudfront.net/20240401064515_photo2_4f29965b2826.webp"
+        },
+        {
+          "no": 3,
+          "messageId": 1221,
+          "fileId": "AgACAgUAAxUHazS91ScYFaiqkPtI673Kegz90gsAAvEXaxukkahV2XCyHv0wkzkBAAMCAANtAAM9BA",
+          "source": "https://img.siksinhot.com/place/1786616948471027.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1222,
+          "fileId": "AgACAgUAAxUHazS91khE_CxVcV_v0uxM3DEzs-IAAvQXaxukkahVT-IbGwABfgm1AQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20240220_167/1708418978619rpt3O_JPEG/20240220_173516.jpg"
+        }
+      ],
+      "photoAuto": 1
+    }
+  ],
+  "held": [
+    {
+      "place": "집게집 본점",
+      "region": "서울 광진구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '집게집본' + '광진구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1715",
+  "status": "pending",
+  "publishAfter": "2026-12-30T08:16:23.340Z",
+  "preparedAt": "2026-12-30T08:16:23.340Z"
+}
