@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224536619212",
+      "program": "생생정보",
+      "title": "2tv 생생정보 l[신(新)VJ특공대] 얼음 없이 쌩쌩?! 도심 속 이색 스케이트장, '강서 윈터 스케이트장' 이용 안내 ⛸️",
+      "place": "윈터 스케이트장",
+      "region": "서울 강서구",
+      "dishes": [],
+      "corner": "신(新)VJ특공대",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224536619212",
+      "postedAt": "2026-12-30T04:33:26.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224536622896",
+      "program": "생생정보",
+      "title": "[2TV 생생정보] 세월의 흔적이 깃든 정통 이발의 명가, 울산 중구 이용원 반도이용원 방문기",
+      "place": "반도이용원",
+      "region": "울산 중구",
+      "dishes": [],
+      "corner": null,
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224536622896",
+      "postedAt": "2026-12-30T04:36:24.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "윈터 스케이트장",
+      "region": "서울 강서구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '이트장' + '강서구' / 0건"
+    },
+    {
+      "place": "반도이용원",
+      "region": "울산 중구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '이용원' + '중구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1346b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-30T04:46:23.204Z"
+}
