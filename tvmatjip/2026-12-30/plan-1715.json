@@ -111,7 +111,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1715",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-30T08:16:23.340Z",
-  "preparedAt": "2026-12-30T08:16:23.340Z"
+  "preparedAt": "2026-12-30T08:16:23.340Z",
+  "publishedAt": "2026-12-30T08:17:19.278Z",
+  "result": {
+    "published": [
+      {
+        "id": "1715-1",
+        "name": "한우짝갈비살",
+        "url": "https://wherethatplace.blogspot.com/2026/12/12-30.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-30/naver/1715-1.html",
+        "naverTitle": "생방송 투데이 12월 30일 맛불작전 - 연말 미식 끝판왕 대결 편 서울 광진 구의동 늑간살 살치살 꽃갈비 모둠 맛집 한우짝갈비살 위치",
+        "dish": "늑간살",
+        "card": "tvmatjip/2026-12-30/photos/1715-1-card.png",
+        "pick": 1,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
