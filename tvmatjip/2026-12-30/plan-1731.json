@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-30",
+  "from": "watch",
+  "article": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313885",
+    "airDate": "2026-12-30",
+    "episode": null
+  },
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313885",
+      "program": "6시 내고향",
+      "title": "'6시 내고향' 강릉·당진 새조개샤부샤부·창원 홍합, 오늘 맛집 위치는?",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 7,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "꽃보다이쁜다육",
+      "region": "전남광주통합특별시 영암군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '쁜다육' + '영암군' / 0건"
+    },
+    {
+      "place": "전라도집",
+      "region": "강원특별자치도 강릉시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '라도집' + '강릉시' / 0건"
+    },
+    {
+      "place": "베드로수산물센타",
+      "region": "충남 당진시",
+      "name": "베드로수산물조개구이1호점",
+      "category": "횟집",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '베드로수' + '당진시' / 상호 불일치 (찾은 것: '베드로수산물조개구이1호점')"
+    },
+    {
+      "place": "솔뫼성지",
+      "region": "충남 당진시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '뫼성지' + '당진시' / 0건"
+    },
+    {
+      "place": "왜목마을",
+      "region": "충남 당진시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '왜목마을' + '당진시' / 3건이라 자동 선택 안 함: 돈치킨왜목마을점, 황제바지락칼국수.당진.왜목마을, 왜목마을 태공수산횟집"
+    },
+    {
+      "place": "왜목종합레저",
+      "region": "충남 당진시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '합레저' + '당진시' / 0건"
+    },
+    {
+      "place": "삼영수산",
+      "region": "경남 창원시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '영수산' + '창원시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1731",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-30T08:31:53.420Z"
+}
