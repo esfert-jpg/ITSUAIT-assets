@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224537991048",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ망원동맛집 맞수다 연말 고기 대전 돼지갈비 맛집 망원동 망원돈",
+      "place": "망원돈",
+      "region": "서울 마포구",
+      "dishes": [
+        "돼지갈비",
+        "찌개"
+      ],
+      "corner": "맛집 맞수다",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224537991048",
+      "postedAt": "2026-12-31T04:16:07.000Z",
+      "dishVotes": {
+        "돼지갈비": 1,
+        "찌개": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "망원돈",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '망원돈' + '마포구' / 2건이라 자동 선택 안 함: 망원돈, 망원돈까스"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1331b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T04:31:21.686Z"
+}
