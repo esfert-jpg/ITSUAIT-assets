@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보",
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224538115133",
+      "program": "생생정보",
+      "title": "[생생정보 마산 롤케이크] 생생정보 시골빵집, 창원 마산 통딸기 롤케이크 맛집 위치 예약 포장정보",
+      "place": "란롤",
+      "region": "경남 창원시",
+      "dishes": [
+        "통딸기 롤케이크"
+      ],
+      "corner": "시골빵집",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/sambagonh/224538115133",
+      "postedAt": "2026-12-31T05:50:17.000Z",
+      "dishVotes": {
+        "통딸기 롤케이크": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "msu6242/224538122810",
+      "program": "6시 내고향",
+      "title": "[6시내고향 부산 명란] 6시내고향 부산 사하구 명란 구매처 스마트스토어  위치정보",
+      "place": "부산 허명란",
+      "region": "부산 사하구",
+      "dishes": [
+        "명란"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "msu6242",
+      "link": "https://blog.naver.com/msu6242/224538122810",
+      "postedAt": "2026-12-31T05:55:44.000Z",
+      "dishVotes": {
+        "명란": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "란롤"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "부산 허명란",
+      "region": "부산 사하구",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-31",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "부산 사하구",
+        "place": "부산 허명란",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "msu6242",
+          "link": "https://blog.naver.com/msu6242/224538122810",
+          "title": "[6시내고향 부산 명란] 6시내고향 부산 사하구 명란 구매처 스마트스토어  위치정보",
+          "postedAt": "2026-12-31T05:55:44.000Z"
+        },
+        "dishHints": [
+          "명란"
+        ],
+        "dishVotes": {
+          "명란": 1
+        },
+        "people": []
+      },
+      "tries": 1
+    }
+  ],
+  "blocked": null,
+  "batch": "1501b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T06:01:53.700Z"
+}
