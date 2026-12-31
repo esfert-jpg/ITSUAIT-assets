@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보",
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "ohs016830/224538116292",
+      "program": "생생정보",
+      "title": "[생생정보 양평 바베큐] 생생정보 맛집 맞수다, 경기도 양평 텍사스바비큐 모듬 맛집 위치정보",
+      "place": "텍사스프라임 양평점",
+      "region": "경기 양평군",
+      "dishes": [
+        "바비큐 모둠"
+      ],
+      "corner": "맛집 맞수다",
+      "people": [],
+      "blog": "ohs016830",
+      "link": "https://blog.naver.com/sambagonh/224538116292",
+      "postedAt": "2026-12-31T06:30:00.000Z",
+      "dishVotes": {
+        "바비큐 모둠": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "msu6242/224538123862",
+      "program": "6시 내고향",
+      "title": "[6시내고향 서산 감태] 6시내고향 충남 서산 감태 구매처 위치 주차 예약 포장정보",
+      "place": "할매감태서해양반김",
+      "region": "충남 서산시",
+      "dishes": [
+        "감태김",
+        "햇감태구이",
+        "물감태"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "msu6242",
+      "link": "https://blog.naver.com/msu6242/224538123862",
+      "postedAt": "2026-12-31T06:40:00.000Z",
+      "dishVotes": {
+        "감태김": 1,
+        "햇감태구이": 1,
+        "물감태": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [
+    "텍사스프라임 양평점"
+  ],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [
+    {
+      "place": "할매감태서해양반김",
+      "region": "충남 서산시",
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 조회 실패: 인허가 API 30초 넘음",
+      "source": {
+        "program": "6시 내고향",
+        "airDate": "2026-12-31",
+        "episode": null,
+        "corner": null,
+        "episodeTitle": null,
+        "region": "충남 서산시",
+        "place": "할매감태서해양반김",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "msu6242",
+          "link": "https://blog.naver.com/msu6242/224538123862",
+          "title": "[6시내고향 서산 감태] 6시내고향 충남 서산 감태 구매처 위치 주차 예약 포장정보",
+          "postedAt": "2026-12-31T06:40:00.000Z"
+        },
+        "dishHints": [
+          "감태김",
+          "햇감태구이",
+          "물감태"
+        ],
+        "dishVotes": {
+          "감태김": 1,
+          "햇감태구이": 1,
+          "물감태": 1
+        },
+        "people": []
+      },
+      "tries": 1
+    }
+  ],
+  "blocked": null,
+  "batch": "1546b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T06:46:37.853Z"
+}
