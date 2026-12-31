@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224537966875",
+      "program": "생생정보",
+      "title": "2TV 생생정보 시골빵집 창원 마산 통딸기 롤케이크 맛집 마산 란롤",
+      "place": "란롤",
+      "region": "경남 창원시",
+      "dishes": [
+        "통딸기 롤케이크"
+      ],
+      "corner": "시골빵집",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224537966875",
+      "postedAt": "2026-12-31T03:55:59.000Z",
+      "dishVotes": {
+        "통딸기 롤케이크": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "란롤",
+      "region": "경남 창원시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '란롤' + '창원시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1301b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T04:01:30.477Z"
+}
