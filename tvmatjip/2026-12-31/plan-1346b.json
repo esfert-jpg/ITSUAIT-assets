@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224538014003",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ골든타임 히어로 순직 영웅들 사진관 홍대 바이스원",
+      "place": "바이스원",
+      "region": "서울 마포구",
+      "dishes": [],
+      "corner": "골든타임 히어로",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224538014003",
+      "postedAt": "2026-12-31T04:34:15.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "바이스원",
+      "region": "서울 마포구",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '이스원' + '마포구' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1346b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T04:46:07.679Z"
+}
