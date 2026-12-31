@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "msu6242/224538125101",
+      "program": "6시 내고향",
+      "title": "[6시내고향 서산 달래] 6시내고향 충남 서산 달래 농장 구매처 위치정보 확인",
+      "place": "서산마음달래농장",
+      "region": "충남 서산시",
+      "dishes": [
+        "달래"
+      ],
+      "corner": null,
+      "people": [],
+      "blog": "msu6242",
+      "link": "https://blog.naver.com/msu6242/224538125101",
+      "postedAt": "2026-12-31T08:00:00.000Z",
+      "dishVotes": {
+        "달래": 1
+      },
+      "votes": {
+        "6시 내고향": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "서산마음달래농장",
+      "region": "충남 서산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '래농장' + '서산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1716b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T08:16:16.544Z"
+}
