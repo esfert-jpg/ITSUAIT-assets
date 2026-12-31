@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "from": "watch",
+  "article": {
+    "url": "https://www.wikitree.co.kr/articles/1188062",
+    "airDate": "2026-12-31",
+    "episode": null
+  },
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [
+    {
+      "url": "https://www.wikitree.co.kr/articles/1188062",
+      "program": "생생정보",
+      "title": "‘2TV 생생정보’ 맛집 란롤·텍사스프라임 양평점·망원돈·몽실식당 2678회",
+      "corners": 1
+    }
+  ],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 1,
+  "targets": 0,
+  "skipped": [],
+  "stores": [],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1601",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T07:01:09.954Z"
+}
