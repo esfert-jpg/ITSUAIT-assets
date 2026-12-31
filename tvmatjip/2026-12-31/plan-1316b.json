@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-31",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224537974563",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ해피 벌고쓰고데이 양평오일장 장터 맛집 양평 몽실식당",
+      "place": "몽실식당",
+      "region": "경기 양평군",
+      "dishes": [],
+      "corner": "해피 벌고쓰고데이",
+      "people": [
+        "서태훈 님"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224537974563",
+      "postedAt": "2026-12-31T04:02:40.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    },
+    {
+      "key": "vlclgmd11/224537982948",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 맛집 맞수다 바비큐 모둠 세트 양평 텍사스프라임",
+      "place": "텍사스프라임",
+      "region": "경기 양평군",
+      "dishes": [
+        "바비큐 모둠 세트"
+      ],
+      "corner": "맛집 맞수다",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224537982948",
+      "postedAt": "2026-12-31T04:09:37.000Z",
+      "dishVotes": {
+        "바비큐 모둠 세트": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 2,
+  "skipped": [],
+  "stores": [
+    {
+      "id": "1316b-1",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-31",
+        "episode": null,
+        "corner": "해피 벌고쓰고데이",
+        "episodeTitle": null,
+        "region": "경기 양평군",
+        "place": "몽실식당",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224537974563",
+          "title": "2TV 생생정보 ㅣ해피 벌고쓰고데이 양평오일장 장터 맛집 양평 몽실식당",
+          "postedAt": "2026-12-31T04:02:40.000Z"
+        },
+        "dishHints": [],
+        "dishVotes": {},
+        "people": [
+          "서태훈 님"
+        ]
+      },
+      "store": {
+        "name": "몽실식당",
+        "url": null,
+        "address": null,
+        "category": "기타",
+        "roadAddress": "경기도 양평군 양평읍 양평장터길 9-1",
+        "jibunAddress": "경기도 양평군 양평읍 양근리 167-27",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.490281898407645,
+          "lng": 127.49295492065067
+        },
+        "licenseDate": "2007-12-05",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '몽실식당' + '양평군' / 상호 완전 일치",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1232,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1233,
+          "fileId": "AgACAgUAAxUHazXXKRZNqE_zqJneZeU6xmTlHt0AAsQYaxukkbBVDiVV2Ueld6oBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20220407_173/1649303552327J0om3_JPEG/IMG_8227.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1234,
+          "fileId": "AgACAgUAAxUHazXXKeJ22UrY5_0rslnhUH7yLekAAsEYaxukkbBVivVXrfP9sFIBAAMCAAN5AAM9BA",
+          "source": "https://d2uja84sd90jmv.cloudfront.net/posts/Cm78WiFFpD7-JICQvea-rg/m.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1235,
+          "fileId": "AgACAgUAAxUHazXXKfX1VdE6atkOJenAaRbKQ58AAsMYaxukkbBVzMbGdn86g0IBAAMCAAN3AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MjJfMTY0/MDAxNzgyMDk3MDcyNzcz.T4nbxq_fC2EwtnrRsL93Avk4-MMqZWnyarasVct1v7Mg.wL8nFvgS1e_oqFcJ5zZIADOJLpEhC-YIDJk-CqMWSZsg.JPEG/POST_IMAGE_ENC_20260622_115702_797.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1236,
+          "fileId": "AgACAgUAAxUHazXXKRDp_eAmB6KGlazOE5twAAGpAALCGGsbpJGwVaIwddVJf2YqAQADAgADdwADPQQ",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjA2MjJfMjk3/MDAxNzgyMDk3MDc0NzI4.XF5-wM5z-sxQVrlM9LygxGtlyCpPaQ_lneojPVNKAaAg.s7aQHTizXm18edtPxm5wIfneB36GIyY1Iplva-7_gh0g.JPEG/POST_IMAGE_ENC_20260622_115703_026.jpg"
+        }
+      ],
+      "photoAuto": 3
+    },
+    {
+      "id": "1316b-2",
+      "source": {
+        "program": "생생정보",
+        "airDate": "2026-12-31",
+        "episode": null,
+        "corner": "맛집 맞수다",
+        "episodeTitle": null,
+        "region": "경기 양평군",
+        "place": "텍사스프라임",
+        "description": null,
+        "url": null,
+        "via": "blog",
+        "signal": {
+          "blog": "vlclgmd11",
+          "link": "https://blog.naver.com/vlclgmd11/224537982948",
+          "title": "2TV 생생정보ㅣ 맛집 맞수다 바비큐 모둠 세트 양평 텍사스프라임",
+          "postedAt": "2026-12-31T04:09:37.000Z"
+        },
+        "dishHints": [
+          "바비큐 모둠 세트"
+        ],
+        "dishVotes": {
+          "바비큐 모둠 세트": 1
+        },
+        "people": []
+      },
+      "store": {
+        "name": "텍사스프라임 양평점",
+        "url": null,
+        "address": null,
+        "category": "기타",
+        "roadAddress": "경기도 양평군 강하면 강남로 267, 1층",
+        "jibunAddress": "경기도 양평군 강하면 전수리 1027-14 외 5필지",
+        "phone": null,
+        "safePhone": null,
+        "hours": null,
+        "breakTime": null,
+        "closedDays": null,
+        "menu": null,
+        "coordinates": {
+          "lat": 37.49959111821262,
+          "lng": 127.4154112391677
+        },
+        "licenseDate": "2016-09-27",
+        "source": "data.go.kr",
+        "matjip": true,
+        "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '텍사스프라임' + '양평군' / 입력 상호로 시작 ('텍사스프라임 양평점')",
+        "requests": 0,
+        "regionRequests": 0
+      },
+      "hasPhoto": false,
+      "messageId": 1237,
+      "photoCandidates": [
+        {
+          "no": 1,
+          "messageId": 1238,
+          "fileId": "AgACAgUAAxUHazXXOcfeewRpoNAXvUDQs0fvkx8AAsUYaxukkbBVTjVV-wkbYecBAAMCAAN4AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20250324_140/1742815471835fRx3u_JPEG/KakaoTalk_20250320_092324332.jpg"
+        },
+        {
+          "no": 2,
+          "messageId": 1239,
+          "fileId": "AgACAgUAAxUHazXXOddefAGo1itXdXurVr-t_ecAAsYYaxukkbBVTvk5bY85hUYBAAMCAAN5AAM9BA",
+          "source": "https://pup-post-phinf.pstatic.net/MjAyNjExMjJfMjkz/MDAxNzk1MjkyNDk0OTY2.kRBizFM1Fid8PkVfiqeWAPI9zebM-T0uo4CEHj-tm1og.HTk0keHGNI53sVr6YEUYni87xzD89POtXg07FdMskzog.JPEG/PostEncodingTask.0C741AED-E3FD-400E-BF62-D97A8982F893.jpg"
+        },
+        {
+          "no": 3,
+          "messageId": 1240,
+          "fileId": "AgACAgUAAxUHazXXOXH5nOUkzRnRF_Olr-GpZ2wAAscYaxukkbBVA057fEEDJXkBAAMCAAN3AAM9BA",
+          "source": "https://ldb-phinf.pstatic.net/20260717_243/1784274294538UaIfi_JPEG/%BB%F5%BF%EC.jpg"
+        },
+        {
+          "no": 4,
+          "messageId": 1241,
+          "fileId": "AgACAgUAAxUHazXXOcRMso-Lk2b4Bj3rCna1N1kAAsgYaxukkbBVxnfkc3JG8gABAQADAgADdwADPQQ",
+          "source": "https://ldb-phinf.pstatic.net/20250402_189/17435764743466jlxM_JPEG/IMG_6767_Facetune_15-10-2023-07-46-59.jpg"
+        }
+      ],
+      "photoAuto": 3
+    }
+  ],
+  "held": [],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1316b",
+  "status": "pending",
+  "publishAfter": "2026-12-31T04:16:58.798Z",
+  "preparedAt": "2026-12-31T04:16:58.798Z"
+}
