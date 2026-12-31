@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "from": "retry",
+  "article": null,
+  "programs": [
+    "6시 내고향"
+  ],
+  "articles": [],
+  "signals": [],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "할매감태서해양반김",
+      "region": "충남 서산시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '양반김' + '서산시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1601r",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2026-12-31T07:01:32.884Z"
+}
