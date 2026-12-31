@@ -223,7 +223,38 @@
   "retry": [],
   "blocked": null,
   "batch": "1316b",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-31T04:16:58.798Z",
-  "preparedAt": "2026-12-31T04:16:58.798Z"
+  "preparedAt": "2026-12-31T04:16:58.798Z",
+  "publishedAt": "2026-12-31T04:18:10.295Z",
+  "result": {
+    "published": [
+      {
+        "id": "1316b-1",
+        "name": "몽실식당",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_31.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-31/naver/1316b-1.html",
+        "naverTitle": "생생정보 해피 벌고쓰고데이 서태훈 님 경기 양평 맛집 몽실식당 위치 영업시간",
+        "dish": null,
+        "card": "tvmatjip/2026-12-31/photos/1316b-1-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      },
+      {
+        "id": "1316b-2",
+        "name": "텍사스프라임 양평점",
+        "url": "https://wherethatplace.blogspot.com/2026/12/blog-post_168.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-31/naver/1316b-2.html",
+        "naverTitle": "생생정보 맛집 맞수다 경기 양평 바비큐 모둠 세트 맛집 텍사스프라임 양평점 위치",
+        "dish": "바비큐 모둠 세트",
+        "card": "tvmatjip/2026-12-31/photos/1316b-2-card.png",
+        "pick": 3,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
