@@ -101,7 +101,26 @@
   "retry": [],
   "blocked": null,
   "batch": "1515r",
-  "status": "pending",
+  "status": "published",
   "publishAfter": "2026-12-31T06:16:19.762Z",
-  "preparedAt": "2026-12-31T06:16:19.762Z"
+  "preparedAt": "2026-12-31T06:16:19.762Z",
+  "publishedAt": "2026-12-31T06:17:02.111Z",
+  "result": {
+    "published": [
+      {
+        "id": "1515r-1",
+        "name": "부산허명란",
+        "url": "https://wherethatplace.blogspot.com/2026/12/6_0917385372.html",
+        "skipped": false,
+        "naverUrl": "https://esfert-jpg.github.io/ITSUAIT-assets/tvmatjip/2026-12-31/naver/1515r-1.html",
+        "naverTitle": "6시 내고향 부산 사하 감천동 명란 맛집 부산허명란 위치",
+        "dish": "명란",
+        "card": "tvmatjip/2026-12-31/photos/1515r-1-card.png",
+        "pick": 2,
+        "pickBy": "auto"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  }
 }
