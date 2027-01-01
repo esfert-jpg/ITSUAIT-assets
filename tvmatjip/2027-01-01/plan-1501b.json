@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224539365095",
+      "program": "생생정보",
+      "title": "2TV 생생정보ㅣ 장사의 신 의정부맛집 육개장칼국수 맛집 무해정생국수칼국수",
+      "place": "무해정생국수칼국수",
+      "region": "경기 의정부시",
+      "dishes": [
+        "육개장칼국수"
+      ],
+      "corner": "장사의 신",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224539365095",
+      "postedAt": "2027-01-01T05:55:22.000Z",
+      "dishVotes": {
+        "육개장칼국수": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "무해정생국수칼국수",
+      "region": "경기 의정부시",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '칼국수' + '의정부시' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1501b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2027-01-01T06:01:33.299Z"
+}
