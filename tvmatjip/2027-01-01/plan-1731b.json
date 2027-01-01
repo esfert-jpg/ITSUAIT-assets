@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-01",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224539516246",
+      "program": "생생정보",
+      "title": "2tv생생정보 ㅣ미스터Lee의 사진 한 컷 대한민국 남해 푸른 초원 체험, 남해양떼목장 양마르뜨언덕",
+      "place": "남해양떼목장 양마르뜨언덕",
+      "region": "경남 남해군",
+      "dishes": [],
+      "corner": "미스터Lee의 사진 한 컷",
+      "people": [],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224539516246",
+      "postedAt": "2027-01-01T08:29:08.000Z",
+      "dishVotes": {},
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "남해양떼목장 양마르뜨언덕",
+      "region": "경남 남해군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '뜨언덕' + '남해군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1731b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2027-01-01T08:31:19.168Z"
+}
