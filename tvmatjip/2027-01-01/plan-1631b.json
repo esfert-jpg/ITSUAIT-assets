@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-01",
+  "from": "blog",
+  "article": null,
+  "programs": [
+    "생생정보"
+  ],
+  "articles": [],
+  "signals": [
+    {
+      "key": "vlclgmd11/224539458367",
+      "program": "생생정보",
+      "title": "2TV 생생정보 ㅣ해남 전복, 땅끝 청정 바다 품은 용가네 전복 솔직 후기",
+      "place": "용가네 전복",
+      "region": "전남 해남군",
+      "dishes": [
+        "전복"
+      ],
+      "corner": "힘쓰니까 청춘이다",
+      "people": [
+        "27세 젊은 청년 어부"
+      ],
+      "blog": "vlclgmd11",
+      "link": "https://blog.naver.com/vlclgmd11/224539458367",
+      "postedAt": "2027-01-01T07:30:50.000Z",
+      "dishVotes": {
+        "전복": 1
+      },
+      "votes": {
+        "생생정보": 1
+      },
+      "copies": 1
+    }
+  ],
+  "articleFailed": [],
+  "recaps": [],
+  "corners": 0,
+  "targets": 1,
+  "skipped": [],
+  "stores": [],
+  "held": [
+    {
+      "place": "용가네 전복",
+      "region": "전남 해남군",
+      "name": null,
+      "category": null,
+      "reason": "당근 보류(당근 봇 확인에 막힘) / 인허가 '네전복' + '해남군' / 0건"
+    }
+  ],
+  "excluded": [],
+  "failed": [],
+  "retry": [],
+  "blocked": null,
+  "batch": "1631b",
+  "status": "done",
+  "publishAfter": null,
+  "preparedAt": "2027-01-01T07:31:14.011Z"
+}
